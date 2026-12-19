@@ -1,0 +1,10 @@
+# Core scientific stack used by the notebook
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+
+# Notebook interface
+ipython
+jupyterlab
