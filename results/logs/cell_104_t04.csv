@@ -1,0 +1,6 @@
+Unnamed: 0,eps,measured_min_insiders_for_80pct_of_odt,best_retention_vs_odt,best_AP,predicted_support_s3_T40
+0,1,>130,0.166,0.01,83.6
+1,2,>130,0.206,0.0121,42.8
+2,4,>130,0.332,0.0208,22.4
+3,8,>130,0.558,0.035,12.0
+4,16,>130,0.671,0.0421,6.8

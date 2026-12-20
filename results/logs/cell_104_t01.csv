@@ -1,0 +1,6 @@
+method n_insiders,dp_eps1 Unnamed: 1_level_1,dp_eps16 Unnamed: 2_level_1,dp_eps2 Unnamed: 3_level_1,dp_eps4 Unnamed: 4_level_1,dp_eps8 Unnamed: 5_level_1,hgb_nonprivate Unnamed: 6_level_1,odt_nonprivate Unnamed: 7_level_1
+10,0.134,0.439,0.206,0.238,0.279,8.1,1.0
+20,0.114,0.258,0.14,0.191,0.178,8.096,1.0
+40,0.126,0.59,0.148,0.234,0.302,11.386,1.0
+80,0.147,0.671,0.181,0.332,0.558,9.583,1.0
+130,0.166,0.582,0.201,0.275,0.444,11.3,1.0

@@ -1,0 +1,7 @@
+Unnamed: 0,release,defense,train_s,infer_us_per_window,model_MB
+0,r5.2,hgb_base,5.515,2.292,1.102
+1,r5.2,hgb_r2reg,4.93,1.346,0.329
+2,r5.2,nb_r2reg,16.69,3.363,0.632
+3,r5.2,nbc_L4,16.101,2.17,0.617
+4,r5.2,sbb_e4,18.31,3.116,0.632
+5,r5.2,sbb_e8,16.316,2.252,0.616

@@ -1,0 +1,7 @@
+Unnamed: 0,release,protocol,AP,AUC,recall_at_0.001_FPR,recall_at_0.005_FPR,recall_at_0.01_FPR,recall_at_0.02_FPR
+0,r4.2,employee_disjoint,0.8552,0.9972,0.7186,0.8716,0.9617,0.9781
+1,r4.2,random_window,0.9817,0.9998,0.9781,0.9973,0.9973,0.9973
+2,r4.2,random_window+employee_id,0.9834,0.9999,0.9727,0.9973,0.9973,1.0
+3,r5.2,employee_disjoint,0.8419,0.9929,0.7493,0.8718,0.8948,0.9207
+4,r5.2,random_window,0.9643,0.9989,0.9438,0.9741,0.9798,0.9885
+5,r5.2,random_window+employee_id,0.9691,0.999,0.9597,0.9769,0.9827,0.9899

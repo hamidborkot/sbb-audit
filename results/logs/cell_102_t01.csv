@@ -1,0 +1,24 @@
+Unnamed: 0,check,passed,detail
+0,r4.2: negative control at chance,True,1.000 of 174 games within 0.46-0.54
+1,r4.2: nb_r2reg seeds >= 5,True,8 seeds
+2,r4.2: sbb_e4 seeds >= 5,True,8 seeds
+3,r4.2: nbc_L4 seeds >= 5,True,8 seeds
+4,r4.2: no NaN in per-seed table,True,ok
+5,r4.2: >=30 insiders for employee-level CIs,True,70 insiders
+6,r5.2: negative control at chance,True,1.000 of 174 games within 0.46-0.54
+7,r5.2: nb_r2reg seeds >= 5,True,8 seeds
+8,r5.2: sbb_e4 seeds >= 5,True,8 seeds
+9,r5.2: nbc_L4 seeds >= 5,True,8 seeds
+10,r5.2: no NaN in per-seed table,True,ok
+11,r5.2: >=30 insiders for employee-level CIs,True,99 insiders
+12,lanl: negative control at chance,True,1.000 of 174 games within 0.46-0.54
+13,lanl: nb_r2reg seeds >= 5,True,8 seeds
+14,lanl: sbb_e4 seeds >= 5,True,8 seeds
+15,lanl: nbc_L4 seeds >= 5,True,8 seeds
+16,lanl: no NaN in per-seed table,True,ok
+17,lanl: >=30 insiders for employee-level CIs,True,87 insiders
+18,r6.2: negative control at chance,True,1.000 of 6 games within 0.46-0.54
+19,r6.2: nb_r2reg seeds >= 5,False,2 seeds
+20,r6.2: sbb_e4 seeds >= 5,False,2 seeds
+21,r6.2: no NaN in per-seed table,True,ok
+22,r6.2: >=30 insiders for employee-level CIs,False,5 insiders (descriptive only)
