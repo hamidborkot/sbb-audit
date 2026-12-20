@@ -1,0 +1,602 @@
+cell_003_t01  [3x8]  COLS: Unnamed: 0|release|status|csv|rows|positives|employees|features
+    R1: 0|r4.2|loaded|C:\Users\HamidTulla\Down|66166|366|1000|40
+cell_004_t01  [6x9]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|repeat Unnamed: 2_level_1|seconds Unnamed: 3_level_1|AP Unnamed: 4_level_1|AUC Unnamed: 5_level_1|recall_at_1pct_FPR Unnamed: 
+    R1: r4.2|base|0.5|53.261|0.867658|0.997038|0.949454|0.793963|0.92115
+cell_005_t01  [2x9]  COLS: Unnamed: 0|release|defense|negctl_ok|pooled_le_0_51|insider_emp_auc|twins_auc|ordinary_emp_auc|AP_out
+    R1: 0|r4.2|base|True|False|0.907679|0.624355|0.553468|0.754549
+cell_005_t02  [2x9]  COLS: Unnamed: 0|release|defense|negctl_ok|pooled_le_0_51|insider_emp_auc|twins_auc|ordinary_emp_auc|AP_out
+    R1: 0|r5.2|base|True|False|0.927206|0.539448|0.527515|0.803393
+cell_006_t01  [3x9]  COLS: Unnamed: 0|release|defense|negctl_ok|pooled_le_0_51|insider_emp_auc|twins_auc|ordinary_emp_auc|AP_out
+    R1: 0|r4.2|r2reg_cap4|True|False|0.808992|0.572125|0.526617|0.758609
+cell_006_t02  [3x9]  COLS: Unnamed: 0|release|defense|negctl_ok|pooled_le_0_51|insider_emp_auc|twins_auc|ordinary_emp_auc|AP_out
+    R1: 0|r5.2|r2reg_cap4|True|False|0.780375|0.511321|0.509127|0.760938
+cell_007_t01  [36x6]  COLS: Unnamed: 0|eps|C|lr|AP|AUC
+    R1: 0.0|inf|3.0|1.0|0.133302|0.940378
+cell_007_t02  [36x6]  COLS: Unnamed: 0|eps|C|lr|AP|AUC
+    R1: 0.0|inf|3.0|1.0|0.220519|0.942884
+cell_009_t01  [3x12]  COLS: Unnamed: 0|source|target|defense|seed|source_rows|target_rows|target_positives|target_employees|AP|AUC|TPR_at_1pct_FPR
+    R1: 0|r5.2|r6.2|r2reg|2026|138125|279248|25|4000|0.040435|0.807126|0.04
+cell_023_t01  [2x12]  COLS: Unnamed: 0|release|rows|positives|employees|insiders|features|prevalence|windows_per_emp_median|windows_per_emp_min|pooled_AUC_ceiling|sha
+    R1: 0|r4.2|66166|366|1000|70|40|0.005532|71.0|4.0|0.50552|15687a486d7a
+cell_024_t01  [8x8]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|repeat Unnamed: 2_level_1|AP Unnamed: 3_level_1|AUC Unnamed: 4_level_1|recall_at_1pct_FPR Unnamed: 5_level_1|AP_ci_lo Unnamed:
+    R1: r4.2|hgb_base|0.5|0.867658|0.997038|0.949454|0.793963|0.92115
+cell_025_t01  [4x8]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|0.7908|0.9211|0.5606|0.5502|0.9272|0.5041
+cell_025_t02  [2x8]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|nb_base|nan|nan|nan|0.5046|0.9156|0.5004
+cell_025_t03  [18x4]  COLS: Unnamed: 0_level_0 defense|metric scope|auc Unnamed: 2_level_1|tpr1 Unnamed: 3_level_1
+    R1: nb_base|attack_lira_insider_wind|0.939|0.4317
+cell_025_t04  [4x8]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|0.8015|0.9202|0.5307|0.5274|0.8986|0.5021
+cell_025_t05  [2x8]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|nb_base|nan|nan|nan|0.5028|0.8668|0.4998
+cell_025_t06  [18x4]  COLS: Unnamed: 0_level_0 defense|metric scope|auc Unnamed: 2_level_1|tpr1 Unnamed: 3_level_1
+    R1: nb_base|attack_lira_insider_wind|0.8634|0.264
+cell_026_t01  [20x7]  COLS: Unnamed: 0_level_0 defense|Unnamed: 1_level_0 kind|Unnamed: 2_level_0 m|Unnamed: 3_level_0 k|canary_emp_auc Unnamed: 4_level_1|canary_emp_tpr1 Unnamed: 5_level_1|AP_out_natural Unn
+    R1: nb_base|L|10|25|0.8494|0.2333|0.3058
+cell_026_t02  [4x10]  COLS: Unnamed: 0|release|defense|kind|most_concentrated|least|gap|ci_lo|ci_hi|passes_gap_0p10
+    R1: 0|r4.2|nb_base|U|10x25|250x1|0.1163|0.0976|0.1366|True
+cell_026_t03  [20x7]  COLS: Unnamed: 0_level_0 defense|Unnamed: 1_level_0 kind|Unnamed: 2_level_0 m|Unnamed: 3_level_0 k|canary_emp_auc Unnamed: 4_level_1|canary_emp_tpr1 Unnamed: 5_level_1|AP_out_natural Unn
+    R1: nb_base|L|25|20|0.77|0.2933|0.2998
+cell_026_t04  [4x10]  COLS: Unnamed: 0|release|defense|kind|most_concentrated|least|gap|ci_lo|ci_hi|passes_gap_0p10
+    R1: 0|r5.2|nb_base|U|25x20|500x1|0.2007|0.1782|0.22|True
+cell_027_t01  [18x14]  COLS: Unnamed: 0|release|defense|subset|n|focus|R2_controls|R2_full|delta_R2|delta_R2_lo|delta_R2_hi|partial_spearman|ps_lo|ps_hi
+    R1: 0|r4.2|nb_base|insiders|70|I|0.2574|0.3819|0.1244|0.0338|0.2578|0.5135|0.2699|0.7513
+cell_027_t02  [18x14]  COLS: Unnamed: 0|release|defense|subset|n|focus|R2_controls|R2_full|delta_R2|delta_R2_lo|delta_R2_hi|partial_spearman|ps_lo|ps_hi
+    R1: 0|r5.2|nb_base|insiders|99|I|0.413|0.5182|0.1052|0.0473|0.1625|0.5162|0.3465|0.5952
+cell_028_t01  [11x8]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 2|nb_r2reg_cap1|0.3647|0.6449|0.5066|0.5083|0.6659|0.5016
+cell_028_t02  [4x9]  COLS: Unnamed: 0|ecgb|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|passes
+    R1: 0|nb_r2reg_ecgb10|0.515|0.7619|nb_r2reg_cap4|0.5007|0.7635|0.0016|False
+cell_028_t03  [11x8]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 2|nb_r2reg_cap1|0.5009|0.6|0.506|0.5043|0.6289|0.5023
+cell_028_t04  [4x9]  COLS: Unnamed: 0|ecgb|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|passes
+    R1: 0|nb_r2reg_ecgb10|0.5098|0.6512|nb_r2reg_cap1|0.5009|0.6|-0.0512|False
+cell_029_t01  [12x9]  COLS: Unnamed: 0|defense|shared_features|dst_positives|AP|AUC|recall_at_1pct_FPR|src_rel|dst_rel
+    R1: 0|nb_r2reg|40|694|0.0852|0.7693|0.2911|r4.2|r5.2
+cell_029_t02  [5x6]  COLS: Unnamed: 0|release|defense|train_s|infer_us_per_window|model_MB
+    R1: 0|r5.2|hgb_base|11.322|2.3102|1.1022
+cell_031_t01  [5x5]  COLS: Unnamed: 0|item|r4.2|r5.2|lanl
+    R1: 0|E1 detection|done|done|-
+cell_035_t01  [2x12]  COLS: Unnamed: 0|release|rows|positives|employees|insiders|features|prevalence|windows_per_emp_median|windows_per_emp_min|pooled_AUC_ceiling|sha
+    R1: 0|r4.2|66166|366|1000|70|40|0.005532|71.0|4.0|0.50552|15687a486d7a
+cell_035_t02  [3x6]  COLS: Unnamed: 0|rounds|lr|AP|AP_hgb|secs
+    R1: 0.0|100.0|0.1|0.4188|0.5287|8.4728
+cell_036_t01  [6x7]  COLS: Unnamed: 0_level_0 defense|repeat Unnamed: 1_level_1|AP Unnamed: 2_level_1|AUC Unnamed: 3_level_1|recall_at_1pct_FPR Unnamed: 4_level_1|AP_ci_lo Unnamed: 5_level_1|AP_ci_hi Unnamed
+    R1: hgb_base|0.5|0.8677|0.997|0.9495|0.794|0.9212
+cell_036_t02  [6x7]  COLS: Unnamed: 0_level_0 defense|repeat Unnamed: 1_level_1|AP Unnamed: 2_level_1|AUC Unnamed: 3_level_1|recall_at_1pct_FPR Unnamed: 4_level_1|AP_ci_lo Unnamed: 5_level_1|AP_ci_hi Unnamed
+    R1: hgb_base|0.5|0.8494|0.992|0.9013|0.7843|0.9085
+cell_037_t01  [4x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|0.7908|0.9211|0.0066|0.5606|0.5502|0.9272|0.5041
+cell_037_t02  [2x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|nan|nan|nan|nan|0.5046|0.9096|0.5005
+cell_037_t03  [18x4]  COLS: Unnamed: 0_level_0 defense|metric scope|auc Unnamed: 2_level_1|tpr1 Unnamed: 3_level_1
+    R1: hgb_base|attack_lira_insider_wind|0.9326|0.4085
+cell_037_t04  [4x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|0.8015|0.9202|0.014|0.5307|0.5274|0.8986|0.5021
+cell_037_t05  [2x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|nan|nan|nan|nan|0.5038|0.8487|0.4996
+cell_037_t06  [18x4]  COLS: Unnamed: 0_level_0 defense|metric scope|auc Unnamed: 2_level_1|tpr1 Unnamed: 3_level_1
+    R1: hgb_base|attack_lira_insider_wind|0.9084|0.3696
+cell_038_t01  [24x8]  COLS: Unnamed: 0_level_0 defense|Unnamed: 1_level_0 kind|Unnamed: 2_level_0 k|observed Unnamed: 3_level_1|null Unnamed: 4_level_1|excess Unnamed: 5_level_1|lo Unnamed: 6_level_1|hi Unnam
+    R1: hgb_base|L|2|0.5817|0.5685|0.0132|-0.059|0.0767
+cell_038_t02  [6x8]  COLS: Unnamed: 0|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|hgb_base|L|6|0.0932|-0.037|0.2249|False
+cell_038_t03  [24x8]  COLS: Unnamed: 0_level_0 defense|Unnamed: 1_level_0 kind|Unnamed: 2_level_0 k|observed Unnamed: 3_level_1|null Unnamed: 4_level_1|excess Unnamed: 5_level_1|lo Unnamed: 6_level_1|hi Unnam
+    R1: hgb_base|L|2|0.5196|0.5306|-0.011|-0.0574|0.0301
+cell_038_t04  [6x8]  COLS: Unnamed: 0|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|hgb_base|L|6|0.0291|-0.0816|0.1417|False
+cell_039_t01  [27x14]  COLS: Unnamed: 0|release|defense|subset|n|focus|R2_controls|R2_full|delta_R2|delta_R2_lo|delta_R2_hi|partial_spearman|ps_lo|ps_hi
+    R1: 0|r4.2|nb_base|insiders|70|I|0.4149|0.4878|0.0729|0.014|0.2037|0.4026|0.1055|0.6766
+cell_039_t02  [3x6]  COLS: Unnamed: 0|defense|insider_mean_I|ordinary_mean_I|insider_mean_adv|insider_mean_maxshare
+    R1: 0|nb_base|55.848499|2.6879|3.1955|0.8538
+cell_039_t03  [27x14]  COLS: Unnamed: 0|release|defense|subset|n|focus|R2_controls|R2_full|delta_R2|delta_R2_lo|delta_R2_hi|partial_spearman|ps_lo|ps_hi
+    R1: 0|r5.2|nb_base|insiders|99|I|0.3603|0.3994|0.0391|0.0081|0.1361|0.5488|0.2443|0.6299
+cell_039_t04  [3x6]  COLS: Unnamed: 0|defense|insider_mean_I|ordinary_mean_I|insider_mean_adv|insider_mean_maxshare
+    R1: 0|nb_base|55.7262|1.7388|6.0129|0.6759
+cell_040_t01  [20x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 9|nb_r2reg_cap1|0.5329|0.6236|0.0065|0.5201|0.5141|0.6577|0.5037
+cell_040_t02  [6x12]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|gain_sd|gain_lo95|seeds|passes
+    R1: 0|nb_r2reg_ecgb25|0.7492|0.8597|nb_r2reg_wt5|0.7449|0.8621|0.0023|0.0145|-0.014|3|False
+cell_040_t03  [20x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 2|hgb_r2reg_cap1|0.6912|0.6403|0.0043|0.5101|0.5094|0.6629|0.5007
+cell_040_t04  [6x12]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|gain_sd|gain_lo95|seeds|passes
+    R1: 0|nb_r2reg_ecgb25|0.7172|0.8449|nb_r2reg_cap4|0.7047|0.7972|-0.0477|0.0274|-0.0788|3|False
+cell_041_t01  [12x9]  COLS: Unnamed: 0|defense|shared_features|dst_positives|AP|AUC|recall_at_1pct_FPR|src_rel|dst_rel
+    R1: 0|hgb_r2reg|40|694|0.2209|0.7286|0.3718|r4.2|r5.2
+cell_041_t02  [5x6]  COLS: Unnamed: 0|release|defense|train_s|infer_us_per_window|model_MB
+    R1: 0|r5.2|hgb_base|11.2537|2.3593|1.1022
+cell_042_t01  [4x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|0.0008|1.0|0.0|0.4979|0.499|1.0|0.5001
+cell_042_t02  [12x7]  COLS: Unnamed: 0|defense|kind|k|canary_emp_auc|null|excess
+    R1: 0|nb_base|L|1|0.5255|0.5255|0.0
+cell_044_t01  [6x7]  COLS: Unnamed: 0_level_0 defense|repeat Unnamed: 1_level_1|AP Unnamed: 2_level_1|AUC Unnamed: 3_level_1|recall_at_1pct_FPR Unnamed: 4_level_1|AP_ci_lo Unnamed: 5_level_1|AP_ci_hi Unnamed
+    R1: hgb_base|0.5|0.1519|0.9631|0.5645|0.0957|0.2297
+cell_044_t02  [4x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|0.1224|0.9945|0.004|0.5045|0.5038|0.9999|0.4999
+cell_044_t03  [2x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|hgb_base|nan|nan|nan|nan|0.5007|0.9982|0.4992
+cell_044_t04  [18x4]  COLS: Unnamed: 0_level_0 defense|metric scope|auc Unnamed: 2_level_1|tpr1 Unnamed: 3_level_1
+    R1: hgb_base|attack_lira_insider_wind|0.9999|1.0
+cell_044_t05  [24x8]  COLS: Unnamed: 0_level_0 defense|Unnamed: 1_level_0 kind|Unnamed: 2_level_0 k|observed Unnamed: 3_level_1|null Unnamed: 4_level_1|excess Unnamed: 5_level_1|lo Unnamed: 6_level_1|hi Unnam
+    R1: hgb_base|L|2|0.5536|0.5263|0.0274|-0.0286|0.0874
+cell_044_t06  [5x8]  COLS: Unnamed: 0|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|hgb_base|L|6|0.1679|0.0429|0.2894|True
+cell_044_t07  [27x14]  COLS: Unnamed: 0|release|defense|subset|n|focus|R2_controls|R2_full|delta_R2|delta_R2_lo|delta_R2_hi|partial_spearman|ps_lo|ps_hi
+    R1: 0|lanl|nb_base|insiders|87|I|0.5754|0.6402|0.0648|0.0144|0.235|0.4903|0.2284|0.6984
+cell_044_t08  [3x6]  COLS: Unnamed: 0|defense|insider_mean_I|ordinary_mean_I|insider_mean_adv|insider_mean_maxshare
+    R1: 0|nb_base|51.2565|0.3669|7.6152|0.9313
+cell_044_t09  [20x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 2|hgb_r2reg_cap1|0.0936|0.868|0.0178|0.5005|0.5018|0.8621|0.4993
+cell_044_t10  [6x12]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|gain_sd|gain_lo95|seeds|passes
+    R1: 0|nb_r2reg_ecgb25|0.1179|0.9811|nb_r2reg_cap2|0.1131|0.9632|-0.0179|0.0105|-0.0298|3|False
+cell_046_t01  [5x5]  COLS: Unnamed: 0|item|r4.2|r5.2|lanl
+    R1: 0|E1 detection|done|done|done
+cell_048_t01  [24x7]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|Unnamed: 2_level_0 cohort|share_windows Unnamed: 3_level_1|TPR Unnamed: 4_level_1|FPR Unnamed: 5_level_1|contribution_exact Un
+    R1: r4.2|hgb_base|insider_benign|0.0411|0.0864|0.0303|0.0023
+cell_048_t02  [8x5]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|pooled_excess_TPR_minus_FPR Unnamed: 2_level_1|identity_residual Unnamed: 3_level_1|common_weight_residual Unnamed: 4_level_1
+    R1: r4.2|hgb_base|0.02306|0.0|0.0
+cell_049_t01  [24x6]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 target|Unnamed: 2_level_0 attack|insider_emp_auc Unnamed: 3_level_1|insider_emp_tpr1 Unnamed: 4_level_1|insider_window_auc Unnamed: 5_
+    R1: r4.2|hgb_r2reg|matched_shadows|0.8156|0.1702|0.8612
+cell_049_t02  [20x9]  COLS: Unnamed: 0|shadows|insider_emp_auc|ci_lo|ci_hi|insider_emp_tpr1|n_insiders|release|defense
+    R1: 0|4|0.8457|0.795|0.8934|0.0143|70|r4.2|hgb_base
+cell_050_t01  [60x8]  COLS: Unnamed: 0|block|cumulative_R2|increment|n|release|defense|subset
+    R1: 0|structure|0.2029|0.2029|70|r4.2|nb_base|insiders
+cell_050_t02  [36x15]  COLS: Unnamed: 0|release|defense|subset|n|focus|controls|R2_controls|R2_full|delta_R2|delta_lo|delta_hi|partial_spearman|ps_lo|ps_hi
+    R1: 0|r4.2|nb_base|insiders|70|I|log_n+pos_win+loss+struc|0.443|0.5233|0.0804|0.0155|0.214|0.4502|0.1471|0.6783
+cell_056_t01  [8x12]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|gain_lo95|seeds|passes
+    R1: 0|r4.2|sbb_s50|0.7093|0.7615|nb_r2reg_cap4|0.6976|0.8089|0.0474|-0.1236|3.0|False
+cell_056_t02  [21x6]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc|on_pareto_front
+    R1: 2|r4.2|nb_r2reg_cap1|0.5329|0.6236|True
+cell_056_t03  [8x12]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|gain_lo95|seeds|passes
+    R1: 0|r5.2|sbb_s50|0.7025|0.7326|nb_r2reg_cap4|0.7047|0.7972|0.0645|0.0076|3.0|True
+cell_056_t04  [21x6]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc|on_pareto_front
+    R1: 15|r5.2|sbb_s20|0.6479|0.6141|True
+cell_056_t05  [8x12]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc|matched_baseline|base_AP_out|base_insider_emp_auc|gain|gain_lo95|seeds|passes
+    R1: 0|lanl|sbb_s50|0.1159|0.929|nb_r2reg_cap2|0.1131|0.9632|0.0342|-0.0069|3|False
+cell_056_t06  [21x6]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc|on_pareto_front
+    R1: 15|lanl|sbb_s20|0.0727|0.5346|True
+cell_057_t01  [12x7]  COLS: Unnamed: 0|release|defense|insider_mean_maxshare|insider_mean_I|insider_mean_adv|ordinary_mean_adv
+    R1: 0|r4.2|nb_r2reg|0.4369|22.2293|1.4713|0.1386
+cell_058_t01  [2x9]  COLS: Unnamed: 0|release|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|r4.2|nb_r2reg|L|6|0.189|0.0534|0.3231|True
+cell_058_t02  [2x9]  COLS: Unnamed: 0|release|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|r5.2|nb_r2reg|L|6|0.1121|0.0131|0.2156|True
+cell_058_t03  [2x9]  COLS: Unnamed: 0|release|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|lanl|nb_r2reg|L|6|0.2073|0.1031|0.3259|True
+cell_059_t01  [7x8]  COLS: policy defense|alerts@0.001 Unnamed: 1_level_1|alerts@0.01 Unnamed: 2_level_1|clamp@0.001 Unnamed: 3_level_1|clamp@0.01 Unnamed: 4_level_1|clamp@0.02 Unnamed: 5_level_1|scores Unna
+    R1: hgb_base|0.835|0.702|0.814|0.746|0.721|0.921|0.827
+cell_059_t02  [7x8]  COLS: policy defense|alerts@0.001 Unnamed: 1_level_1|alerts@0.01 Unnamed: 2_level_1|clamp@0.001 Unnamed: 3_level_1|clamp@0.01 Unnamed: 4_level_1|clamp@0.02 Unnamed: 5_level_1|scores Unna
+    R1: hgb_base|0.816|0.726|0.8|0.74|0.692|0.92|0.817
+cell_059_t03  [7x8]  COLS: policy defense|alerts@0.001 Unnamed: 1_level_1|alerts@0.01 Unnamed: 2_level_1|clamp@0.001 Unnamed: 3_level_1|clamp@0.01 Unnamed: 4_level_1|clamp@0.02 Unnamed: 5_level_1|scores Unna
+    R1: hgb_base|0.975|0.866|0.931|0.85|0.822|0.994|0.974
+cell_060_t01  [30x7]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|Unnamed: 2_level_0 target_fpr|tpr_insiders_IN Unnamed: 3_level_1|rate_ordinary_IN Unnamed: 4_level_1|n_out_ordinary Unnamed: 5
+    R1: lanl|hgb_base|0.001|0.5936|0.0014|5149.0|0.0
+cell_062_t01  [3x9]  COLS: Unnamed: 0|release|defense|seeds|skipped|gain|gain_lo95|p|passes
+    R1: 0|r4.2|sbb_s34|5|0|0.0476|0.0103|0.1304|True
+cell_062_t02  [3x9]  COLS: Unnamed: 0|release|defense|seeds|skipped|gain|gain_lo95|p|passes
+    R1: 0|r5.2|sbb_s34|5|0|0.0515|0.021|0.0611|True
+cell_062_t03  [3x9]  COLS: Unnamed: 0|release|defense|seeds|skipped|gain|gain_lo95|p|passes
+    R1: 0|lanl|sbb_s34|3|2|0.0894|-0.0213|0.0737|False
+cell_062_t04  [9x10]  COLS: Unnamed: 0|release|defense|seeds|skipped|gain|gain_lo95|p|passes|p_holm_9tests
+    R1: 0|r4.2|sbb_s34|5|0|0.0476|0.0103|0.1304|True|0.5215
+cell_062_t05  [12x5]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|AP Unnamed: 2_level_1|AUC Unnamed: 3_level_1|recall_at_1pct_FPR Unnamed: 4_level_1
+    R1: lanl|nb_r2reg|0.1269|0.9626|0.5484
+cell_066_t01  [3x9]  COLS: Unnamed: 0|defense|corpora|mean_gain|min_gain|z_combined|p_combined|corpora_passing|p_holm
+    R1: 0|sbb_e4|3|0.0595|0.05|3.1727|0.0008|2|0.0023
+cell_067_t01  [28x12]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|repeat Unnamed: 2_level_1|AP Unnamed: 3_level_1|AUC Unnamed: 4_level_1|recall_at_1pct_FPR Unnamed: 5_level_1|AP_ci_lo Unnamed:
+    R1: lanl|hgb_base|0.5|0.1519|0.9631|0.5645|0.0957|0.2297|0.2581|0.4806|0.5645|0.671
+cell_068_t01  [10x3]  COLS: Unnamed: 0_level_0 defense|AP_out Unnamed: 1_level_1|insider_emp_auc Unnamed: 2_level_1
+    R1: nb_r2reg|0.7322|0.8408
+cell_068_t02  [10x3]  COLS: Unnamed: 0_level_0 defense|AP_out Unnamed: 1_level_1|insider_emp_auc Unnamed: 2_level_1
+    R1: nb_r2reg|0.7283|0.8355
+cell_068_t03  [10x3]  COLS: Unnamed: 0_level_0 defense|AP_out Unnamed: 1_level_1|insider_emp_auc Unnamed: 2_level_1
+    R1: nb_r2reg|0.1035|0.9829
+cell_068_t04  [18x10]  COLS: Unnamed: 0|release|frontier|defense|seeds|skipped|gain|gain_lo95|p|passes
+    R1: 0|r4.2|caps + capacity|sbb_e4|5|0|0.0574|0.0349|0.014|True
+cell_068_t05  [3x10]  COLS: Unnamed: 0|frontier|defense|corpora|mean_gain|min_gain|z_combined|p_combined|corpora_passing|p_holm
+    R1: 0|capacity only|sbb_e4|2|0.0553|0.0452|1.6839|0.0461|1|0.0834
+cell_068_t06  [3x10]  COLS: Unnamed: 0|frontier|defense|corpora|mean_gain|min_gain|z_combined|p_combined|corpora_passing|p_holm
+    R1: 0|caps + capacity|sbb_e4|3|0.0369|0.0087|0.5743|0.2829|1|0.2829
+cell_069_t01  [6x11]  COLS: Unnamed: 0|release|defense|seeds|skipped|gain|gain_lo95|p|passes|AP_out|insider_emp_auc
+    R1: 0|r4.2|sbb_e2|3|0|0.0014|-0.0474|0.9359|False|0.7289|0.8397
+cell_069_t02  [6x11]  COLS: Unnamed: 0|release|defense|seeds|skipped|gain|gain_lo95|p|passes|AP_out|insider_emp_auc
+    R1: 0|r5.2|sbb_e2|3|0|-0.0085|-0.1163|0.8679|False|0.7165|0.8141
+cell_069_t03  [6x11]  COLS: Unnamed: 0|release|defense|seeds|skipped|gain|gain_lo95|p|passes|AP_out|insider_emp_auc
+    R1: 0|lanl|sbb_e2|3|0|0.0042|-0.0677|0.8684|False|0.1151|0.9516
+cell_069_t04  [18x7]  COLS: Unnamed: 0|release|defense|insider_mean_maxshare|insider_mean_I|insider_mean_adv|ordinary_mean_adv
+    R1: 0|r4.2|nb_r2reg|0.4369|22.2293|1.4713|0.1386
+cell_070_t01  [12x5]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc
+    R1: 0|r4.2|nb_r2reg|0.7523|0.8644
+cell_071_t01  [12x5]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc
+    R1: 0|r4.2|nb_r2reg|0.7523|0.8644
+cell_073_t01  [6x5]  COLS: Unnamed: 0_level_0 release|shadows target|nb_base Unnamed: 2_level_1|nb_r2reg Unnamed: 3_level_1|sbb_e4 Unnamed: 4_level_1
+    R1: lanl|nb_r2reg|0.7308|0.983|0.9252
+cell_074_t01  [6x9]  COLS: Unnamed: 0|release|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|r4.2|hgb_base|L|9|0.1076|-0.0173|0.2398|False
+cell_074_t02  [6x9]  COLS: Unnamed: 0|release|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|r5.2|hgb_base|L|9|0.038|-0.0693|0.1471|False
+cell_074_t03  [5x9]  COLS: Unnamed: 0|release|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|lanl|hgb_base|L|9|0.17|0.0439|0.2907|True
+cell_075_t01  [15x9]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|seed Unnamed: 2_level_1|AUC_ceiling_benign_null Unnamed: 3_level_1|pooled_excess_TPR_minus_FPR Unnamed: 4_level_1|sum_exact Un
+    R1: lanl|hgb_base|2.0|0.50035|0.00157|0.00157|0.00157|0.0|0.0
+cell_076_t01  [4x14]  COLS: Unnamed: 0|release|windows|positives|employees|insiders|features|prevalence|windows_per_employee_median|windows_per_employee_min|positives_per_insider_mean|positives_per_insider_me
+    R1: 0|r4.2|66166|366|1000|70|40|0.00553|71.0|4|5.22857|3.0|0.50552|True
+cell_076_t02  [12x6]  COLS: Unnamed: 0|release|defense|pooled_auc|insider_emp_auc|ceiling
+    R1: 0|r4.2|hgb_base|0.5502|0.9211|0.5055
+cell_081_t01  [10x5]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|metric scope|auc Unnamed: 3_level_1|tpr1 Unnamed: 4_level_1
+    R1: lanl|hgb_base|attack_lira_insider_wind|0.9999|1.0
+cell_082_t01  [3x9]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|nb_r2reg|0.0011|1.0|0.0|0.5032|0.504|1.0|0.4994
+cell_082_t02  [6x15]  COLS: Unnamed: 0_level_0 policy defense|insider_emp_auc alerts@0.001 Unnamed: 1_level_2|insider_emp_auc alerts@0.01 Unnamed: 2_level_2|insider_emp_auc clamp@0.001 Unnamed: 3_level_2|insi
+    R1: hgb_base|1.0|0.986|0.99|0.952|0.934|1.0|1.0|0.0|0.0|0.001|0.001|0.001|0.001|0.0
+cell_082_t03  [6x8]  COLS: Unnamed: 0_level_0 defense|seed Unnamed: 1_level_1|AUC_ceiling_benign_null Unnamed: 2_level_1|pooled_excess_TPR_minus_FPR Unnamed: 3_level_1|sum_exact Unnamed: 4_level_1|sum_common
+    R1: hgb_base|1.5|0.50004|-0.0009|-0.0009|-0.0009|0.0|0.0
+cell_083_t01  [8x13]  COLS: Unnamed: 0|release|prevalence|insiders|ceiling|defense|AP_out|insider_emp_auc|insider_emp_auc_sd|ordinary_emp_auc|pooled_auc|insider_win_auc|negctl
+    R1: 0|r5.2_pi0p05|0.05|99|0.5488|hgb_base|0.9055|0.962|0.0003|0.5389|0.558|0.8924|0.5018
+cell_084_t01  [10x6]  COLS: Unnamed: 0_level_0 release|scenario defense|1 Unnamed: 2_level_1|2 Unnamed: 3_level_1|3 Unnamed: 4_level_1|4 Unnamed: 5_level_1
+    R1: r4.2|hgb_r2reg|0.881|0.959|0.909|nan
+cell_085_t01  [12x3]  COLS: Unnamed: 0_level_0 defense|AP_out Unnamed: 1_level_1|insider_emp_auc Unnamed: 2_level_1
+    R1: nb_r2reg|0.7322|0.8408
+cell_085_t02  [12x3]  COLS: Unnamed: 0_level_0 defense|AP_out Unnamed: 1_level_1|insider_emp_auc Unnamed: 2_level_1
+    R1: nb_r2reg|0.7283|0.8355
+cell_085_t03  [12x3]  COLS: Unnamed: 0_level_0 defense|AP_out Unnamed: 1_level_1|insider_emp_auc Unnamed: 2_level_1
+    R1: nb_r2reg|0.1035|0.9829
+cell_085_t04  [18x10]  COLS: Unnamed: 0|release|frontier|defense|seeds|skipped|gain|gain_lo95|p|passes
+    R1: 0|r4.2|caps + capacity|sbb_e4|5|0|0.0574|0.0349|0.014|True
+cell_085_t05  [3x10]  COLS: Unnamed: 0|frontier|defense|corpora|mean_gain|min_gain|z_combined|p_combined|corpora_passing|p_holm
+    R1: 0|capacity only|sbb_e4|2|0.0553|0.0452|1.6839|0.0461|1|0.0922
+cell_085_t06  [3x10]  COLS: Unnamed: 0|frontier|defense|corpora|mean_gain|min_gain|z_combined|p_combined|corpora_passing|p_holm
+    R1: 0|caps + capacity|sbb_e4|3|0.0369|0.0087|0.5743|0.2829|1|0.2829
+cell_086_t01  [9x8]  COLS: policy defense|alerts@0.001 Unnamed: 1_level_1|alerts@0.01 Unnamed: 2_level_1|clamp@0.001 Unnamed: 3_level_1|clamp@0.01 Unnamed: 4_level_1|clamp@0.02 Unnamed: 5_level_1|scores Unna
+    R1: hgb_base|0.835|0.702|0.814|0.746|0.721|0.921|0.827
+cell_086_t02  [9x8]  COLS: policy defense|alerts@0.001 Unnamed: 1_level_1|alerts@0.01 Unnamed: 2_level_1|clamp@0.001 Unnamed: 3_level_1|clamp@0.01 Unnamed: 4_level_1|clamp@0.02 Unnamed: 5_level_1|scores Unna
+    R1: hgb_base|0.816|0.726|0.8|0.74|0.692|0.92|0.817
+cell_086_t03  [9x8]  COLS: policy defense|alerts@0.001 Unnamed: 1_level_1|alerts@0.01 Unnamed: 2_level_1|clamp@0.001 Unnamed: 3_level_1|clamp@0.01 Unnamed: 4_level_1|clamp@0.02 Unnamed: 5_level_1|scores Unna
+    R1: hgb_base|0.975|0.866|0.931|0.85|0.822|0.994|0.974
+cell_086_t04  [6x8]  COLS: policy defense|alerts@0.001 Unnamed: 1_level_1|alerts@0.01 Unnamed: 2_level_1|clamp@0.001 Unnamed: 3_level_1|clamp@0.01 Unnamed: 4_level_1|clamp@0.02 Unnamed: 5_level_1|scores Unna
+    R1: hgb_base|1.0|0.986|0.99|0.952|0.934|1.0|1.0
+cell_089_t01  [48x14]  COLS: Unnamed: 0|release|defense|AP_out|AP_sd|insider_AUC|AUC_sd|seeds|detect_AP|detect_R1|AUC_K24|canary_L_excess|AUC_alerts1pct|AUC_clamp2pct
+    R1: 79|lanl|nb_base|0.1117|0.0143|0.9951|0.0033|3|nan|nan|nan|nan|0.8636|0.83
+cell_093_t01  [6x9]  COLS: Unnamed: 0|release|protocol|AP|AUC|recall_at_0.001_FPR|recall_at_0.005_FPR|recall_at_0.01_FPR|recall_at_0.02_FPR
+    R1: 0|r4.2|employee_disjoint|0.8552|0.9972|0.7186|0.8716|0.9617|0.9781
+cell_094_t01  [12x7]  COLS: Unnamed: 0|release|defense|AP_out|AUC_K10|AUC_K24|rise
+    R1: 0|r4.2|nb_r2reg|0.7523|0.8644|0.8688|0.0044
+cell_095_t01  [24x9]  COLS: Unnamed: 0|release|baseline|new|seeds|range_ap|mean_auc_reduction|lo95|p_signflip
+    R1: 0|r4.2|capacity_only|sbb_e4|5|0.525-0.732|0.0298|0.0146|0.0312
+cell_096_t01  [6x6]  COLS: Unnamed: 0|release|defense|train_s|infer_us_per_window|model_MB
+    R1: 0|r5.2|hgb_base|5.515|2.292|1.102
+cell_099_t01  [6x7]  COLS: Unnamed: 0|paper|contribution|data and models|evaluation breadth|threat model|what we borrow or differ
+    R1: 0|Yazdinejad et al., TIFS |Poisoning-robust PPFL wi|MNIST, KDDCup, Amazon; l|7 baselines; attack rati|States threat model and |Copy: explicit threat-mo
+cell_102_t01  [23x4]  COLS: Unnamed: 0|check|passed|detail
+    R1: 0|r4.2: negative control a|True|1.000 of 174 games withi
+cell_103_t01  [5x6]  COLS: Unnamed: 0|eps|rho|T40_s3|T20_s3|T10_s3
+    R1: 0.0|1.0|0.03|83.59|59.11|41.79
+cell_104_t01  [5x8]  COLS: method n_insiders|dp_eps1 Unnamed: 1_level_1|dp_eps16 Unnamed: 2_level_1|dp_eps2 Unnamed: 3_level_1|dp_eps4 Unnamed: 4_level_1|dp_eps8 Unnamed: 5_level_1|hgb_nonprivate Unnamed: 6_
+    R1: 10.0|0.134|0.439|0.206|0.238|0.279|8.1|1.0
+cell_104_t02  [5x8]  COLS: method n_insiders|dp_eps1 Unnamed: 1_level_1|dp_eps16 Unnamed: 2_level_1|dp_eps2 Unnamed: 3_level_1|dp_eps4 Unnamed: 4_level_1|dp_eps8 Unnamed: 5_level_1|hgb_nonprivate Unnamed: 6_
+    R1: 10.0|0.016|0.054|0.025|0.029|0.034|1.0|0.123
+cell_104_t03  [5x8]  COLS: method n_insiders|dp_eps1 Unnamed: 1_level_1|dp_eps16 Unnamed: 2_level_1|dp_eps2 Unnamed: 3_level_1|dp_eps4 Unnamed: 4_level_1|dp_eps8 Unnamed: 5_level_1|hgb_nonprivate Unnamed: 6_
+    R1: 10.0|0.0037|0.0122|0.0058|0.0066|0.0078|0.2261|0.0279
+cell_104_t04  [5x6]  COLS: Unnamed: 0|eps|measured_min_insiders_for_80pct_of_odt|best_retention_vs_odt|best_AP|predicted_support_s3_T40
+    R1: 0|1|>130|0.166|0.01|83.6
+cell_109_t01  [7x4]  COLS: method eps|public_floor_eps0 Unnamed: 1_level_1|public_prior_dp Unnamed: 2_level_1|scratch_dp Unnamed: 3_level_1
+    R1: 0.0|0.6104|nan|nan
+cell_109_t02  [7x4]  COLS: method eps|public_floor_eps0 Unnamed: 1_level_1|public_prior_dp Unnamed: 2_level_1|scratch_dp Unnamed: 3_level_1
+    R1: 0.0|0.3315|nan|nan
+cell_110_t01  [6x5]  COLS: Unnamed: 0|release|defense|AP_out|insider_emp_auc
+    R1: 0|r4.2|ppdp_e2_tr42|0.6095|0.5
+cell_111_t01  [38x6]  COLS: Unnamed: 0|release|defense|AP_out|AUC|seeds
+    R1: 8|r4.2|nb_r2reg|0.7397|0.8497|8
+cell_114_t01  [18x13]  COLS: Unnamed: 0|release|defense|subset|focus|leverage_control|n|R2_controls|R2_full|delta_R2|delta_lo|delta_hi|partial_spearman
+    R1: 0|lanl|nb_base|insiders|I|False|87|0.5627|0.632|0.0693|0.0163|0.2475|0.5675
+cell_115_t01  [5x10]  COLS: shadows target|nb_base Unnamed: 1_level_1|nb_r2reg Unnamed: 2_level_1|nb_r2reg_cap2 Unnamed: 3_level_1|nb_r2reg_cap4 Unnamed: 4_level_1|nbc_L4 Unnamed: 5_level_1|sbb_e4 Unnamed: 6_
+    R1: nb_r2reg|0.569|0.85|0.675|0.776|0.706|0.719|0.577|0.582|0.646
+cell_115_t02  [5x10]  COLS: shadows target|nb_base Unnamed: 1_level_1|nb_r2reg Unnamed: 2_level_1|nb_r2reg_cap2 Unnamed: 3_level_1|nb_r2reg_cap4 Unnamed: 4_level_1|nbc_L4 Unnamed: 5_level_1|sbb_e4 Unnamed: 6_
+    R1: nb_r2reg|0.581|0.84|0.633|0.735|0.706|0.725|0.609|0.605|0.649
+cell_115_t03  [5x10]  COLS: shadows target|nb_base Unnamed: 1_level_1|nb_r2reg Unnamed: 2_level_1|nb_r2reg_cap2 Unnamed: 3_level_1|nb_r2reg_cap4 Unnamed: 4_level_1|nbc_L4 Unnamed: 5_level_1|sbb_e4 Unnamed: 6_
+    R1: nb_r2reg|0.731|0.983|0.964|0.981|0.907|0.922|0.753|0.704|0.856
+cell_115_t04  [36x8]  COLS: Unnamed: 0|release|target|attacker|seeds|benefit_vs_nb_r2reg|lo95|passes_0p02
+    R1: 0|r4.2|sbb_e4|matched (worst case)|8|0.1517|0.1128|True
+cell_116_t01  [9x9]  COLS: Unnamed: 0|release|defense|fit_seconds|infer_us_per_window|attack_cost_K4_min|attack_cost_K8_min|attack_cost_K12_min|attack_cost_K24_min
+    R1: 0|r4.2|hgb_r2reg|3.135|2.082|0.209|0.418|0.627|1.254
+cell_117_t01  [24x9]  COLS: Unnamed: 0|release|defense|games|prevalence|auc_ceiling|pooled_excess|max_identity_residual|max_common_weight_residual
+    R1: 0|lanl|hgb_base|3|0.0007|0.5007|0.00157|0.0|0.0
+cell_118_t01  [5x3]  COLS: Unnamed: 0|bin|max_influence_in_share_bin
+    R1: 0|(0.0, 0.05]|3.67079
+cell_120_t01  [8x13]  COLS: Unnamed: 0|paper|venue_year|CERT_release|label_construction|split_type|scenario_coverage|privacy_claim|audit_unit|DP_used|reported_metric|reported_value|status
+    R1: 0|THIS WORK (measured)|r4.2|r4.2|official answer key, 14-|employee-disjoint vs ran|all scenarios|none|employee|no|AP|0.855 vs 0.982 (random-w|measured
+cell_123_t01  [4x7]  COLS: Unnamed: 0|release|games|prevalence|auc_ceiling|max_abs_identity_residual|max_abs_common_weight_residual
+    R1: 0|lanl|41|0.000699|0.500699|0.0|0.0
+cell_124_t01  [9x9]  COLS: Unnamed: 0|release|defense|train_s|infer_us_per_window|shadows|targets|audit_cost_min|audit_cost_K24_min
+    R1: 0|r4.2|hgb_r2reg|3.32|2.11|12|8|1.11|1.77
+cell_125_t01  [6x9]  COLS: Unnamed: 0|release|target|matched_auc|strongest_mismatch_auc|strongest_shadow|nb_r2reg_matched_auc|benefit_vs_nb_r2reg|passes_0p02
+    R1: 0|r4.2|sbb_e4|0.6979|0.7091|nbc_L4|0.8497|0.1406|True
+cell_127_t01  [13x6]  COLS: Unnamed: 0|paper|cert_release|audit_unit|dp_used|verified_from_full_text
+    R1: 0|Alrawili & Allafi (IJAIM|CERT v6.2-inspired synth|pooled|yes|False
+cell_132_t01  [24x10]  COLS: Unnamed: 0|release|baseline|new|seeds|range_ap|mean_auc_reduction|lo95|p_signflip|min_possible_p
+    R1: 0|r4.2|capacity_only|sbb_e4|8|0.543-0.740|0.0443|0.0236|0.0039|0.0039
+cell_132_t02  [8x8]  COLS: Unnamed: 0|baseline|new|corpora|mean_auc_reduction|min_corpus_reduction|stouffer_p|corpora_with_lo95_above_0
+    R1: 0|all_baselines|sbb_all|3|0.0722|0.0332|0.0|3
+cell_133_t01  [24x8]  COLS: Unnamed: 0|release|defense|AP_out|insider_auc|seeds|strongest_mismatch_auc|adaptive_gain_for_attacker
+    R1: 0|r4.2|nb_base|0.7169|0.9283|3|nan|nan
+cell_133_t02  [3x5]  COLS: Unnamed: 0|release|sbb_e4_minus_best_capacity_auc|sbb_e4_minus_best_capacity_ap|sbb_e4_minus_nb_r2reg_auc
+    R1: 0|r4.2|-0.0728|-0.0057|-0.1517
+cell_134_t01  [17x9]  COLS: Unnamed: 0|release|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|r4.2|hgb_base|L|6|0.0932|-0.037|0.2249|False
+cell_134_t02  [4x7]  COLS: Unnamed: 0|release|defense|n|delta_R2|delta_lo|delta_hi
+    R1: 0|r4.2|nb_base|70|0.0804|0.0155|0.214
+cell_136_t01  [9x13]  COLS: Unnamed: 0|source|model|window_AP|window_chance|window_AUC|window_recall_1pct_FPR|employee_AUC|insiders_in_top1pct|insiders_in_top5pct|insiders_in_top10pct|median_insider_rank_pct|
+    R1: 0|r4.2|hgb_r2reg|0.0215|0.0001|0.9092|0.48|0.935|2|3|3|0.025|5.3897
+cell_137_t01  [6x7]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|pooled_auc|ordinary_emp_auc|negctl
+    R1: 0|hgb_base|0.0008|1.0|0.499|0.4979|0.5001
+cell_137_t02  [12x7]  COLS: Unnamed: 0|defense|kind|k|canary_emp_auc|null|excess
+    R1: 0|nb_base|L|1|0.5255|0.5255|0.0
+cell_139_t01  [6x8]  COLS: Unnamed: 0|release|defense|n|delta_R2|delta_lo|delta_hi|leverage_source
+    R1: 0|r4.2|nb_base|70|0.182|0.0595|0.3165|FALLBACK ridge-leverage 
+cell_139_t02  [6x9]  COLS: Unnamed: 0|release|defense|n|delta_R2|delta_lo|delta_hi|leverage_source|delta_R2_previous_run
+    R1: 0|r4.2|nb_base|70|0.182|0.0595|0.3165|FALLBACK ridge-leverage |0.0804
+cell_140_t01  [4x5]  COLS: Unnamed: 0|defense|largest_recall_drop|worst_cell|side_condition_met
+    R1: 0|hgb_r2reg|-0.015|('r5.2', np.int64(4))|True
+cell_141_t01  [22x8]  COLS: Unnamed: 0|release|defense|kind|draws|gap|gap_lo95|saturated
+    R1: 0|r4.2|hgb_base|L|2|0.3083|nan|False
+cell_142_t01  [3x6]  COLS: Unnamed: 0|prevalence|simulated_worst_case_auc|se|ceiling_formula|within_3se
+    R1: 0|0.05|0.54873|0.00031|0.54875|True
+cell_149_t01  [18x9]  COLS: Unnamed: 0|release|defense|kind|draws|gap_mean|gap_min_draw|all_draws_ge_0p10|saturated
+    R1: 0|lanl|hgb_base|L|3|0.3189|0.2303|True|False
+cell_151_t01  [24x6]  COLS: Unnamed: 0|release|defense|AP_out|insider_auc|seeds
+    R1: 0|r4.2|nb_base|0.7169|0.9283|3
+cell_151_t02  [9x6]  COLS: Unnamed: 0|release|config|AP_out|insider_auc|dominates
+    R1: 0|r4.2|sbb_e4|0.6661|0.6979|nbc_L4, sbb_s34, sbb_s25
+cell_153_t01  [8x8]  COLS: Unnamed: 0|release|defense|controls|n|delta_R2|delta_lo|delta_hi
+    R1: 0|r4.2|nb_base|logn+pos_win+loss+struct|70|0.0804|0.0155|0.214
+cell_154_t01  [14x6]  COLS: Unnamed: 0_level_0 release|scenario defense|1 Unnamed: 2_level_1|2 Unnamed: 3_level_1|3 Unnamed: 4_level_1|4 Unnamed: 5_level_1
+    R1: r4.2|hgb_r2reg|0.881|0.959|0.909|nan
+cell_154_t02  [6x5]  COLS: Unnamed: 0|defense|largest_recall_drop|worst_cell|side_condition_met
+    R1: 0|hgb_r2reg|-0.015|('r5.2', '4')|True
+cell_155_t01  [6x7]  COLS: Unnamed: 0|defense|AP_out|insider_emp_auc|pooled_auc|ordinary_emp_auc|negctl
+    R1: 0|hgb_base|0.001|1.0|0.4994|0.499|0.4995
+cell_155_t02  [12x20]  COLS: Unnamed: 0|source|model|fit_seeds|employee_AUC_mean|employee_AUC_sd|top1_mean|top1_min|top1_max|top5_mean|window_AP_mean|window_AUC_mean|ensemble_employee_AUC|ensemble_top1|ensembl
+    R1: 0|r4.2|hgb_base|5|0.923|0.0|2.0|2|2|3.0|0.007|0.867|0.923|2|3|3|0.05|0.25|0.5|26.419
+cell_155_t03  [4x9]  COLS: Unnamed: 0|release|insiders|insiders_in_training_fold|need_2_employees_per_leaf(s=0.5)|need_3_employees_per_leaf(s=0.34)|need_4_employees_per_leaf(s=0.25)|in_release_SBB_detection_
+    R1: 0|r4.2|70|56|True|True|True|0.992736|0.807453
+cell_156_t01  [18x9]  COLS: Unnamed: 0|release|defense|kind|draws|gap_mean|gap_min_draw|all_draws_ge_0p10|saturated
+    R1: 0|lanl|hgb_base|L|3|0.3189|0.2303|True|False
+cell_157_t01  [24x6]  COLS: Unnamed: 0|release|defense|AP_out|insider_auc|seeds
+    R1: 0|r4.2|nb_base|0.7169|0.9283|3
+cell_157_t02  [9x6]  COLS: Unnamed: 0|release|config|AP_out|insider_auc|dominates
+    R1: 0|r4.2|sbb_e4|0.6661|0.6979|sbb_s34, sbb_s25
+cell_161_t01  [10x7]  COLS: Unnamed: 0|release|defense|AP_out|insider_auc|pooled_auc|seeds
+    R1: 0|r4.2|hgb_base|0.7908|0.9211|0.5502|3
+cell_161_t02  [27x5]  COLS: Unnamed: 0|release|defense|seeds|complete
+    R1: 0|r4.2|nb_r2reg|8|True
+cell_161_t03  [9x6]  COLS: Unnamed: 0|release|config|AP_out|insider_auc|dominates
+    R1: 0|r4.2|sbb_e4|0.6661|0.6979|nb_r2reg_cap2, sbb_s25, 
+cell_162_t01  [18x10]  COLS: Unnamed: 0|release|defense|kind|draws|gap_mean|gap_lo95|gap_hi95|gap_ge_0p10_all_draws|saturated
+    R1: 0|lanl|hgb_base|L|3|0.3189|0.1276|0.5102|True|False
+cell_163_t01  [4x9]  COLS: Unnamed: 0|family|new|corpora|mean_auc_reduction|min_corpus_reduction|stouffer_p|corpora_with_lo95_above_0|p_holm_family
+    R1: 0|primary: capacity_only|sbb_e4|3|0.0352|0.0169|<1e-4|3|<1e-4
+cell_164_t01  [8x7]  COLS: Unnamed: 0|release|leaves|leaf_employee_pairs|violations|max_measured_over_bound|max_employee_share
+    R1: 0|r4.2|8|1437|0|0.9952|0.2308
+cell_166_t01  [11x4]  COLS: Unnamed: 0|check|passed|detail
+    R1: 0|8 seeds for headline + c|True|27/27 complete; gaps: []
+cell_168_t01  [11x4]  COLS: Unnamed: 0|check|passed|detail
+    R1: 0|8 seeds for headline+cap|True|27/27 (corpus, defense) 
+cell_170_t01  [2x7]  COLS: Unnamed: 0|release|defense|AP_out|AUC_K10|AUC_K24|rise
+    R1: 0|lanl|sbb_s25|0.0956|0.7056|0.7146|0.009
+cell_182_t01  [27x6]  COLS: Unnamed: 0|release|defense|n_seeds|seeds|complete_8
+    R1: 0|r4.2|nb_r2reg|8|[1, 2, 3, 4, 5, 6, 7, 8]|True
+cell_185_t01  [4x9]  COLS: Unnamed: 0|release|windows|insiders|insider_owned_windows|pi|q|ceiling_pi|ceiling_q
+    R1: 0|r4.2|66166|70|3083|0.00553|0.04659|0.50552|0.54551
+cell_185_t02  [6x6]  COLS: Unnamed: 0|release|grouping|pooled_auc|reconstructed|residual
+    R1: 0|r4.2|label|0.538398|0.538398|-1.110223e-16
+cell_185_t03  [3x10]  COLS: Unnamed: 0|release|total|grid|realised_totals|eligible_ord_k1|eligible_ord_k2|eligible_ord_k5|eligible_ord_k10|eligible_ord_k20
+    R1: 0|r4.2|250|[(250, 1), (125, 2), (50|[250, 250, 250, 250, 240|930|924|911|896|859
+cell_185_t04  [6x8]  COLS: Unnamed: 0|release|model|n_trees|root_only_trees|max_leaf_share|cap|secs
+    R1: 0|r4.2|sbb_e4|200|151|0.434601|nan|4.7
+cell_186_t01  [12x5]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|pooled_obs_auc Unnamed: 2_level_1|mean_per_target_auc Unnamed: 3_level_1|diff Unnamed: 4_level_1
+    R1: lanl|nb_r2reg|0.9829|0.9834|-0.0004
+cell_186_t02  [48x7]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|Unnamed: 2_level_0 target_fpr|tpr Unnamed: 3_level_1|observed_fpr Unnamed: 4_level_1|n_cal_out_obs Unnamed: 5_level_1|resolved
+    R1: lanl|nb_r2reg|0.01|0.707|0.018|129.0|0.0
+cell_186_t03  [12x20]  COLS: Unnamed: 0_level_0 Unnamed: 0_level_1 release|scope metric defense|attack_lira_insider_windows auc Unnamed: 2_level_2|attack_lira_insider_windows tpr1 Unnamed: 3_level_2|attack_lir
+    R1: lanl|nb_r2reg|0.996|0.895|0.966|0.801|0.983|0.697|0.957|0.154|0.432|0.009|0.49|0.006|0.956|0.684|0.958|0.849|0.934|0.805
+cell_186_t04  [40x10]  COLS: Unnamed: 0|defense|kind|draw|k|observed|null|excess|lo|hi
+    R1: 0|hgb_base|L|0|2|0.5994|0.5569|0.0425|-0.0211|0.0989
+cell_186_t05  [6x8]  COLS: Unnamed: 0|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|hgb_base|L|6|0.0932|-0.037|0.2249|False
+cell_186_t06  [40x10]  COLS: Unnamed: 0|defense|kind|draw|k|observed|null|excess|lo|hi
+    R1: 0|hgb_base|L|0|2|0.5284|0.5428|-0.0145|-0.0581|0.0231
+cell_186_t07  [6x8]  COLS: Unnamed: 0|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|hgb_base|L|6|0.0291|-0.0816|0.1417|False
+cell_186_t08  [40x10]  COLS: Unnamed: 0|defense|kind|draw|k|observed|null|excess|lo|hi
+    R1: 0|hgb_base|L|0|2|0.5553|0.5308|0.0246|-0.0291|0.0841
+cell_186_t09  [5x8]  COLS: Unnamed: 0|defense|kind|cells|mean_excess|mean_lo|mean_hi|passes
+    R1: 0|hgb_base|L|6|0.1679|0.0429|0.2894|True
+cell_186_t10  [12x13]  COLS: Unnamed: 0|release|baselines|new|lo|hi|n_games|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion|note
+    R1: 0|r4.2|capacity_only|e4|0.5918|0.6317|8.0|0.0701|0.0415|0.0988|8.0|0.0701|nan
+cell_193_t01  [15x9]  COLS: Unnamed: 0|n|dMSE_mean|dMSE_sd_over_repeats|rel_gain_mean|rank|release|mechanism|scope
+    R1: 0|70|3.1099|0.2494|0.5529|False|r4.2|i|insiders
+cell_197_t01  [3x6]  COLS: Unnamed: 0|release|defense|n_seeds|seeds|complete_8
+    R1: 0|r4.2|nb_r2reg|8|[1, 2, 3, 4, 5, 6, 7, 8]|True
+cell_200_t01  [4x9]  COLS: Unnamed: 0|release|windows|insiders|insider_owned_windows|pi|q|ceiling_pi|ceiling_q
+    R1: 0|r4.2|66166|70|3083|0.00553|0.04659|0.50552|0.54551
+cell_200_t02  [6x6]  COLS: Unnamed: 0|release|grouping|pooled_auc|reconstructed|residual
+    R1: 0|r4.2|label|0.538398|0.538398|-1.110223e-16
+cell_200_t03  [3x10]  COLS: Unnamed: 0|release|total|grid|realised_totals|eligible_ord_k1|eligible_ord_k2|eligible_ord_k5|eligible_ord_k10|eligible_ord_k20
+    R1: 0|r4.2|250|[(250, 1), (125, 2), (50|[250, 250, 250, 250, 240|930|924|911|896|859
+cell_200_t04  [6x10]  COLS: Unnamed: 0|release|model|n_trees|root_only_trees|root_only_frac|effective_split_trees|max_leaf_share|cap|secs
+    R1: 0|r4.2|sbb_e4|200|151|0.755|49|0.434601|nan|4.3
+cell_201_t01  [4x9]  COLS: Unnamed: 0|release|windows|insiders|insider_owned_windows|pi|q|ceiling_pi|ceiling_q
+    R1: 0|r4.2|66166|70|3083|0.00553|0.04659|0.50552|0.54551
+cell_201_t02  [6x6]  COLS: Unnamed: 0|release|grouping|pooled_auc|reconstructed|residual
+    R1: 0|r4.2|label|0.538398|0.538398|-1.110223e-16
+cell_201_t03  [3x10]  COLS: Unnamed: 0|release|total|grid|realised_totals|eligible_ord_k1|eligible_ord_k2|eligible_ord_k5|eligible_ord_k10|eligible_ord_k20
+    R1: 0|r4.2|250|[(250, 1), (125, 2), (50|[250, 250, 250, 250, 240|930|924|911|896|859
+cell_201_t04  [6x10]  COLS: Unnamed: 0|release|model|n_trees|root_only_trees|root_only_frac|effective_split_trees|max_leaf_share|cap|secs
+    R1: 0|r4.2|sbb_e4|200|151|0.755|49|0.434601|nan|4.5
+cell_208_t01  [15x9]  COLS: Unnamed: 0|n|dMSE_mean|dMSE_sd_over_repeats|rel_gain_mean|rank|release|mechanism|scope
+    R1: 0|70|3.1099|0.2494|0.5529|False|r4.2|i|insiders
+cell_209_t01  [6x4]  COLS: Unnamed: 0|experiment|done|note
+    R1: 0|Phase 0 + reanalyses (RA|False|no training; takes ~2 mi
+cell_215_t01  [4x9]  COLS: Unnamed: 0|release|windows|insiders|insider_owned_windows|pi|q|ceiling_pi|ceiling_q
+    R1: 0|r4.2|66166|70|3083|0.00553|0.04659|0.50552|0.54551
+cell_215_t02  [6x6]  COLS: Unnamed: 0|release|grouping|pooled_auc|reconstructed|residual
+    R1: 0|r4.2|label|0.538398|0.538398|-1.110223e-16
+cell_215_t03  [6x10]  COLS: Unnamed: 0|release|model|n_trees|root_only_trees|root_only_frac|effective_split_trees|max_leaf_share|cap|secs
+    R1: 0|r4.2|sbb_e4|200|151|0.755|49|0.434601|nan|4.0
+cell_216_t01  [12x5]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|pooled_obs_auc Unnamed: 2_level_1|mean_per_target_auc Unnamed: 3_level_1|diff Unnamed: 4_level_1
+    R1: lanl|nb_r2reg|0.9829|0.9834|-0.0004
+cell_216_t02  [48x7]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 defense|Unnamed: 2_level_0 target_fpr|tpr Unnamed: 3_level_1|observed_fpr Unnamed: 4_level_1|n_cal_out_obs Unnamed: 5_level_1|resolved
+    R1: lanl|nb_r2reg|0.01|0.707|0.018|129.0|0.0
+cell_216_t03  [12x20]  COLS: Unnamed: 0_level_0 Unnamed: 0_level_1 release|scope metric defense|attack_lira_insider_windows auc Unnamed: 2_level_2|attack_lira_insider_windows tpr1 Unnamed: 3_level_2|attack_lir
+    R1: lanl|nb_r2reg|0.996|0.895|0.966|0.801|0.983|0.697|0.957|0.154|0.432|0.009|0.49|0.006|0.956|0.684|0.958|0.849|0.934|0.805
+cell_216_t04  [36x15]  COLS: Unnamed: 0|release|baselines|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|capacity_only|e4|0.5918|0.6288|0.85|8|8|0|0.0701|0.0415|0.0988|8|0.0701
+cell_225_t01  [1x5]  COLS: Unnamed: 0|defense|seed|AP|AUC
+    R1: 0|nb_r2reg|99|0.767743|0.851678
+cell_225_t02  [5x4]  COLS: Unnamed: 0|model|AP_heldout|secs_per_fit
+    R1: 0|nb_r2reg|0.723763|4.9
+cell_225_t03  [48x17]  COLS: Unnamed: 0|release|baselines|new|frac|tau|B_choice|N_choice|n|dAUC_mean|dAUC_ci_lo|dAUC_ci_hi|n_positive|B_AP|N_AP|B_meets_tau|N_meets_tau
+    R1: 0|r4.2|capacity_only|e4|0.95|0.7027|nb_r2reg|nan|nan|nan|nan|nan|nan|nan|nan|nan|nan
+cell_225_t04  [36x15]  COLS: Unnamed: 0|release|baselines|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|capacity_only|e4|0.5918|0.6288|0.85|5|5|0|0.0522|0.0268|0.0776|5|0.0522
+cell_225_t05  [39x9]  COLS: Unnamed: 0|defense|release|AP_mean|AP_std|AP_count|AUC_mean|AUC_std|AUC_count
+    R1: 0|nb_r2reg|r4.2|0.7393|0.0347|5|0.8501|0.0181|5
+cell_225_t06  [36x15]  COLS: Unnamed: 0|release|control_family|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|rounds_matched|e4|0.5918|0.6288|0.85|5|5|0|0.0615|0.0407|0.0823|5|0.0615
+cell_225_t07  [48x17]  COLS: Unnamed: 0|release|baselines|new|frac|tau|B_choice|N_choice|n|dAUC_mean|dAUC_ci_lo|dAUC_ci_hi|n_positive|B_AP|N_AP|B_meets_tau|N_meets_tau
+    R1: 0|r4.2|capacity_only|e4|0.95|0.7027|nb_r2reg|nan|nan|nan|nan|nan|nan|nan|nan|nan|nan
+cell_225_t08  [36x15]  COLS: Unnamed: 0|release|baselines|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|capacity_only|e4|0.5918|0.6288|0.85|5|5|0|0.0522|0.0268|0.0776|5|0.0522
+cell_225_t09  [49x9]  COLS: Unnamed: 0|defense|release|AP_mean|AP_std|AP_count|AUC_mean|AUC_std|AUC_count
+    R1: 0|ctb_c25|r4.2|0.734|0.0365|5|0.8525|0.0136|5
+cell_225_t10  [60x15]  COLS: Unnamed: 0|release|control_family|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|rounds_matched|e4|0.5918|0.6288|0.85|5|5|0|0.0615|0.0407|0.0823|5|0.0615
+cell_225_t11  [4x10]  COLS: Unnamed: 0|defense|n_cells|emp_AUC_k1|emp_AUC_k20|emp_slope_per_doubling|win_AUC_k1|win_AUC_k20|win_slope_per_doubling|aggregation_gain_k20
+    R1: 0|hgb_r2reg|15|0.5337|0.8768|0.0859|0.5894|0.8451|0.0689|0.0317
+cell_225_t12  [48x17]  COLS: Unnamed: 0|release|baselines|new|frac|tau|B_choice|N_choice|n|dAUC_mean|dAUC_ci_lo|dAUC_ci_hi|n_positive|B_AP|N_AP|B_meets_tau|N_meets_tau
+    R1: 0|r4.2|capacity_only|e4|0.95|0.7027|nb_r2reg|nan|nan|nan|nan|nan|nan|nan|nan|nan|nan
+cell_225_t13  [36x15]  COLS: Unnamed: 0|release|baselines|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|capacity_only|e4|0.5918|0.6288|0.85|5|5|0|0.0522|0.0268|0.0776|5|0.0522
+cell_225_t14  [49x9]  COLS: Unnamed: 0|defense|release|AP_mean|AP_std|AP_count|AUC_mean|AUC_std|AUC_count
+    R1: 0|ctb_c25|r4.2|0.734|0.0365|5|0.8525|0.0136|5
+cell_225_t15  [60x15]  COLS: Unnamed: 0|release|control_family|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|rounds_matched|e4|0.5918|0.6288|0.85|5|5|0|0.0615|0.0407|0.0823|5|0.0615
+cell_225_t16  [4x10]  COLS: Unnamed: 0|defense|n_cells|emp_AUC_k1|emp_AUC_k20|emp_slope_per_doubling|win_AUC_k1|win_AUC_k20|win_slope_per_doubling|aggregation_gain_k20
+    R1: 0|hgb_r2reg|15|0.5337|0.8768|0.0859|0.5894|0.8451|0.0689|0.0317
+cell_225_t17  [48x17]  COLS: Unnamed: 0|release|baselines|new|frac|tau|B_choice|N_choice|n|dAUC_mean|dAUC_ci_lo|dAUC_ci_hi|n_positive|B_AP|N_AP|B_meets_tau|N_meets_tau
+    R1: 0|r4.2|capacity_only|e4|0.95|0.7027|nb_r2reg|nan|nan|nan|nan|nan|nan|nan|nan|nan|nan
+cell_225_t18  [36x15]  COLS: Unnamed: 0|release|baselines|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|capacity_only|e4|0.5918|0.6288|0.85|5|5|0|0.0522|0.0268|0.0776|5|0.0522
+cell_225_t19  [49x9]  COLS: Unnamed: 0|defense|release|AP_mean|AP_std|AP_count|AUC_mean|AUC_std|AUC_count
+    R1: 0|ctb_c25|r4.2|0.734|0.0365|5|0.8525|0.0136|5
+cell_225_t20  [60x15]  COLS: Unnamed: 0|release|control_family|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|rounds_matched|e4|0.5918|0.6288|0.85|5|5|0|0.0615|0.0407|0.0823|5|0.0615
+cell_225_t21  [18x9]  COLS: Unnamed: 0|release|defense|n|AUC_K10|AUC_K24|rise|AP_K10|AP_K24
+    R1: 0|r4.2|nb_r2reg|5|0.8501|0.8708|0.0207|0.7393|0.7569
+cell_225_t22  [4x10]  COLS: Unnamed: 0|defense|n_cells|emp_AUC_k1|emp_AUC_k20|emp_slope_per_doubling|win_AUC_k1|win_AUC_k20|win_slope_per_doubling|aggregation_gain_k20
+    R1: 0|hgb_r2reg|15|0.5337|0.8768|0.0859|0.5894|0.8451|0.0689|0.0317
+cell_225_t23  [48x17]  COLS: Unnamed: 0|release|baselines|new|frac|tau|B_choice|N_choice|n|dAUC_mean|dAUC_ci_lo|dAUC_ci_hi|n_positive|B_AP|N_AP|B_meets_tau|N_meets_tau
+    R1: 0|r4.2|capacity_only|e4|0.95|0.7027|nb_r2reg|nan|nan|nan|nan|nan|nan|nan|nan|nan|nan
+cell_225_t24  [36x15]  COLS: Unnamed: 0|release|baselines|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|capacity_only|e4|0.5918|0.6288|0.85|5|5|0|0.0522|0.0268|0.0776|5|0.0522
+cell_225_t25  [49x9]  COLS: Unnamed: 0|defense|release|AP_mean|AP_std|AP_count|AUC_mean|AUC_std|AUC_count
+    R1: 0|ctb_c25|r4.2|0.734|0.0365|5|0.8525|0.0136|5
+cell_225_t26  [60x15]  COLS: Unnamed: 0|release|control_family|new|lo|hi|hi_frac|n_games|n_feasible|n_infeasible|signed_gain|ci_lo|ci_hi|n_positive|union_gain_menu_expansion
+    R1: 0|r4.2|rounds_matched|e4|0.5918|0.6288|0.85|5|5|0|0.0615|0.0407|0.0823|5|0.0615
+cell_225_t27  [18x9]  COLS: Unnamed: 0|release|defense|n|AUC_K10|AUC_K24|rise|AP_K10|AP_K24
+    R1: 0|r4.2|nb_r2reg|5|0.8501|0.8708|0.0207|0.7393|0.7569
+cell_225_t28  [4x10]  COLS: Unnamed: 0|defense|n_cells|emp_AUC_k1|emp_AUC_k20|emp_slope_per_doubling|win_AUC_k1|win_AUC_k20|win_slope_per_doubling|aggregation_gain_k20
+    R1: 0|hgb_r2reg|15|0.5337|0.8768|0.0859|0.5894|0.8451|0.0689|0.0317
+cell_225_t29  [15x9]  COLS: Unnamed: 0|n|dMSE_mean|dMSE_sd_over_repeats|rel_gain_mean|rank|release|mechanism|scope
+    R1: 0|70|3.1099|0.2494|0.5529|False|r4.2|i|insiders
+cell_225_t30  [6x6]  COLS: Unnamed: 0|held_out|n|dMSE|rel_gain|mechanism
+    R1: 0|r4.2|70|0.0506|0.5714|i
+cell_225_t31  [7x4]  COLS: Unnamed: 0|experiment|done|note
+    R1: 0|Phase 0 + reanalyses (RA|True|nan
+cell_238_t01  [10x10]  COLS: Unnamed: 0|release|arm|n_trees|root_only_frac|mean_leaves|rejected_splits|max_leaf_share|binds|secs
+    R1: 0|r4.2|sbb_e4|200|0.755|2.505|nan|0.434601|nan|4.0
+cell_238_t02  [13x5]  COLS: Unnamed: 0_level_0 release|auc_mode control_family|logged Unnamed: 2_level_1|per_target Unnamed: 3_level_1|same_sign Unnamed: 4_level_1
+    R1: lanl|all_controls|0.0229|0.0203|True
+cell_244_t01  [15x8]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 control_family|gain_mean_devref Unnamed: 2_level_1|n_positive_devref Unnamed: 3_level_1|n_feasible_devref Unnamed: 4_level_1|gain_mean
+    R1: r4.2|capacity|0.0577|5|5|0.0606|5|5
+cell_244_t02  [4x10]  COLS: Unnamed: 0|defense|emp_slope|win_slope|win_slope_draw_min|win_slope_draw_max|emp_AUC_k1|emp_AUC_k20|win_AUC_k20|n_draws
+    R1: 0|hgb_r2reg|0.0859|0.0689|0.0539|0.0792|0.5337|0.8768|0.8451|3
+cell_244_t03  [3x10]  COLS: Unnamed: 0|defense|emp_slope|win_slope|win_slope_draw_min|win_slope_draw_max|emp_AUC_k1|emp_AUC_k20|win_AUC_k20|n_draws
+    R1: 0|nb_r2reg|0.0816|0.0673|0.0467|0.081|0.5324|0.8829|0.8759|5
+cell_244_t04  [15x5]  COLS: Unnamed: 0_level_0 release|auc_mode control_family|logged Unnamed: 2_level_1|per_target Unnamed: 3_level_1|same_sign Unnamed: 4_level_1
+    R1: lanl|all_controls|0.0229|0.0203|True
+cell_245_t01  [15x8]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 control_family|gain_mean_devref Unnamed: 2_level_1|n_positive_devref Unnamed: 3_level_1|n_feasible_devref Unnamed: 4_level_1|gain_mean
+    R1: r4.2|capacity|0.0577|5|5|0.0606|5|5
+cell_245_t02  [4x10]  COLS: Unnamed: 0|defense|emp_slope|win_slope|win_slope_draw_min|win_slope_draw_max|emp_AUC_k1|emp_AUC_k20|win_AUC_k20|n_draws
+    R1: 0|hgb_r2reg|0.0859|0.0689|0.0539|0.0792|0.5337|0.8768|0.8451|3
+cell_245_t03  [3x10]  COLS: Unnamed: 0|defense|emp_slope|win_slope|win_slope_draw_min|win_slope_draw_max|emp_AUC_k1|emp_AUC_k20|win_AUC_k20|n_draws
+    R1: 0|nb_r2reg|0.0816|0.0673|0.0467|0.081|0.5324|0.8829|0.8759|5
+cell_245_t04  [15x5]  COLS: Unnamed: 0_level_0 release|auc_mode control_family|logged Unnamed: 2_level_1|per_target Unnamed: 3_level_1|same_sign Unnamed: 4_level_1
+    R1: lanl|all_controls|0.0229|0.0203|True
+cell_245_t05  [3x11]  COLS: Unnamed: 0|release|windows_per_employee|positives_per_insider|leaves|top_employee_gradient_share|top_employee_count_share|insider_gradient_share|insider_count_share|insider_gradien
+    R1: 0|r4.2|66.166|5.229|48|0.187|0.097|0.522|0.158|6.024|37.0
+cell_245_t06  [15x8]  COLS: Unnamed: 0_level_0 release|Unnamed: 1_level_0 control_family|gain_mean_devref Unnamed: 2_level_1|n_positive_devref Unnamed: 3_level_1|n_feasible_devref Unnamed: 4_level_1|gain_mean
+    R1: r4.2|capacity|0.0577|5|5|0.0606|5|5
+cell_245_t07  [4x10]  COLS: Unnamed: 0|defense|emp_slope|win_slope|win_slope_draw_min|win_slope_draw_max|emp_AUC_k1|emp_AUC_k20|win_AUC_k20|n_draws
+    R1: 0|hgb_r2reg|0.0859|0.0689|0.0539|0.0792|0.5337|0.8768|0.8451|3
+cell_245_t08  [3x10]  COLS: Unnamed: 0|defense|emp_slope|win_slope|win_slope_draw_min|win_slope_draw_max|emp_AUC_k1|emp_AUC_k20|win_AUC_k20|n_draws
+    R1: 0|nb_r2reg|0.0816|0.0673|0.0467|0.081|0.5324|0.8829|0.8759|5
+cell_245_t09  [15x5]  COLS: Unnamed: 0_level_0 release|auc_mode control_family|logged Unnamed: 2_level_1|per_target Unnamed: 3_level_1|same_sign Unnamed: 4_level_1
+    R1: lanl|all_controls|0.0229|0.0203|True
+cell_246_t01  [4x5]  COLS: Unnamed: 0|pos_cap|insider_gradient_over_count|insider_gradient_share|insider_count_share
+    R1: 0.0|5.0|9.8|0.592|0.141
+cell_246_t02  [4x13]  COLS: Unnamed: 0|pos_cap|ratio|ref_AP|ref_AUC|n_games|n_feasible|gain_mean|gain_min|gain_max|n_positive|count_arms_AP_AUC|share_arms_AP_AUC
+    R1: 0|5|9.8004|0.7408|0.8286|5|5|0.0124|-0.0415|0.0633|3|c15:0.734/0.826 | c10:0.|s50:0.718/0.751 | s34:0.
+cell_247_t01  [4x10]  COLS: Unnamed: 0|pos_cap|ratio_mean|ratio_min|ratio_max|gain_mean|gain_min|gain_max|n_positive|n_feasible
+    R1: 0.0|5.0|9.44|6.977|12.068|0.012|-0.041|0.063|3.0|5.0
+cell_247_t02  [3x4]  COLS: Unnamed: 0|file|bytes|sha256
+    R1: 20|CONFIRM_FROZEN.json|1306|c652915b515d18e9119ad3bb
+cell_248_t01  [3x6]  COLS: Unnamed: 0|release|ratio_mean|ratio_min|ratio_max|n_splits
+    R1: 0|r4.2|8.77|6.28|12.1|5
+cell_249_t01  [2x7]  COLS: Unnamed: 0|defense|n_draws|emp_slope|win_slope|emp_k1|emp_k20
+    R1: 0|ctb_c12|5|0.041|0.0526|0.5006|0.6917
+cell_249_t02  [3x7]  COLS: Unnamed: 0|defense|n_draws|emp_slope|win_slope|emp_k1|emp_k20
+    R1: 0|nb_r2reg|3|0.0482|0.0408|0.5168|0.7307
+cell_249_t03  [4x8]  COLS: Unnamed: 0|defense|metric|n_paired|reduction_mean|reduction_min|reduction_max|n_positive
+    R1: 0|nbc_L4|emp_slope|3|0.0026|-0.0025|0.0057|2
+cell_250_t01  [5x7]  COLS: Unnamed: 0|defense|n_draws|emp_slope|win_slope|emp_k1|emp_k20
+    R1: 0|ctb_c12|5|0.041|0.0526|0.5006|0.6917
+cell_250_t02  [8x8]  COLS: Unnamed: 0|defense|metric|n_paired|reduction_mean|reduction_min|reduction_max|n_positive
+    R1: 0|ctb_c12|emp_slope|5|0.0405|0.0257|0.0562|5
+cell_251_t01  [8x6]  COLS: Unnamed: 0|defense|n_games|AP_mean|AUC_mean|meets_AP_target
+    R1: 0|ctb_c12K24|5|0.6863|0.7948|5
+cell_251_t02  [4x4]  COLS: Unnamed: 0|file|bytes|sha256
+    R1: 0|CELL11_PREREG.json|696|4d932f178728088bf6104314
+cell_252_t01  [15x9]  COLS: Unnamed: 0|sbb|vs|n_games|n_feasible|gain_mean|gain_min|gain_max|n_positive
+    R1: 0|sbb_s34|capacity|5|2|0.1051|0.0625|0.1478|2
+cell_253_t01  [8x9]  COLS: Unnamed: 0|corpus|defense|n_draws|emp_gap_mean|lo95|hi95|win_gap_mean|passes_gap_ge_0p10_and_lo95_gt_0
+    R1: 0|r4.2|ctb_c12|5|0.1911|0.103|0.2792|0.2244|True
+cell_253_t02  [3x7]  COLS: Unnamed: 0|defense|n_games|AP_mean|AUC_mean|AUC_min|AUC_max
+    R1: 0|ctb_s34|3|0.0001|0.74|0.585|0.9175
+cell_253_t03  [4x4]  COLS: Unnamed: 0|file|bytes|sha256
+    R1: 0|CELL11_PREREG.json|696|4d932f178728088bf6104314
+cell_258_t01  [10x11]  COLS: Unnamed: 0|release|defense|n_seeds|seeds|AP|POOL|AUC_logged|AUC_used|n_per_target|flag
+    R1: 0|lanl|hgb_base|3|123|0.1224|0.5038|0.9945|0.9945|0|False
+cell_259_t01  [0x7]  COLS: Unnamed: 0_level_0 release|scope defense|insideremployeesmeanllr Unnamed: 2_level_1|insiderpositivewindows Unnamed: 3_level_1|negativecontrolpooled Unnamed: 4_level_1|ordinaryemplo
+    R1: (empty)
+cell_259_t02  [0x9]  COLS: Unnamed: 0|release|block|defense|n_games|AUC|lo95|hi95|AP
+    R1: (empty)
+cell_259_t03  [15x11]  COLS: Unnamed: 0|corpus|sbb|family|n_feasible|mean_gain|min_gain|max_gain|n_positive|lo95|hi95
+    R1: 0|lanl|sbb_s25|capacity|5|0.234|0.153|0.317|5|0.183|0.285
+cell_260_t01  [12x9]  COLS: Unnamed: 0|source|model|employeeaucmean|windowap|windowauc|ensembletop1|ensembletop5|ensembletop10
+    R1: 0|r4.2|hgb_base|0.923|0.007|0.867|2|3|3
+cell_260_t02  [3x3]  COLS: Unnamed: 0_level_0 source|min Unnamed: 1_level_1|max Unnamed: 2_level_1
+    R1: r4.2|0.912|0.935
+cell_260_t03  [7x5]  COLS: Unnamed: 0_level_0 defense|ap Unnamed: 1_level_1|auc Unnamed: 2_level_1|recallat1pctfpr Unnamed: 3_level_1|recallat001fpr Unnamed: 4_level_1
+    R1: hgb_base|0.152|0.963|0.565|0.565
+cell_260_t04  [4x4]  COLS: Unnamed: 0_level_0 defense|ap Unnamed: 1_level_1|auc Unnamed: 2_level_1|recallat1pctfpr Unnamed: 3_level_1
+    R1: nb_r2reg|0.127|0.963|0.548
+cell_260_t05  [6x5]  COLS: Unnamed: 0|defense|largestrecalldrop|worstcell|sideconditionmet
+    R1: 0|hgb_r2reg|-0.015|('r5.2', '4')|True
+cell_262_t01  [26x14]  COLS: Unnamed: 0|release|role|sbb|family|control|n_games|n_feasible|mean_gain|min_gain|max_gain|n_positive|lo95|hi95
+    R1: 0|r4.2|PRIMARY|sbbe4|capacity|nbcL4|5|5|0.038|-0.024|0.08|4|0.004|0.071
+cell_263_t01  [8x8]  COLS: Unnamed: 0|corpus|defense|n_draws|gap|lo95|hi95|min_draw
+    R1: 0|r5.2|nb_r2reg|3|0.214|0.087|0.341|0.18
+cell_264_t01  [3x12]  COLS: Unnamed: 0|release|hybrid|n_games|AP|AUC|feasible_vs_menu|gain_vs_all_controls|pos_vs_all_controls|feasible_vs_sbb|gain_vs_sbb_alone|pos_vs_sbb_alone
+    R1: 0|r4.2|sbbs25cap4|5|0.518|0.687|0|nan|0|0|nan|0
