@@ -1,0 +1,7 @@
+Unnamed: 0_level_0 release,Unnamed: 1_level_0 defense,repeat Unnamed: 2_level_1,seconds Unnamed: 3_level_1,AP Unnamed: 4_level_1,AUC Unnamed: 5_level_1,recall_at_1pct_FPR Unnamed: 6_level_1,AP_ci_lo Unnamed: 7_level_1,AP_ci_hi Unnamed: 8_level_1
+r4.2,base,0.5,53.261,0.867658,0.997038,0.949454,0.793963,0.92115
+r4.2,r2reg,0.5,42.2955,0.878013,0.996613,0.935792,0.813707,0.928063
+r5.2,base,0.5,80.488,0.849424,0.992036,0.901297,0.784326,0.908453
+r5.2,r2reg,0.5,70.999,0.797519,0.991848,0.863833,0.713133,0.863609
+r6.2,base,0.5,36.4785,0.00052,0.761203,0.0,7.9e-05,0.001686
+r6.2,r2reg,0.5,34.0365,0.000419,0.740624,0.0,6.8e-05,0.001496

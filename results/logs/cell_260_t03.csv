@@ -1,0 +1,8 @@
+Unnamed: 0_level_0 defense,ap Unnamed: 1_level_1,auc Unnamed: 2_level_1,recallat1pctfpr Unnamed: 3_level_1,recallat001fpr Unnamed: 4_level_1
+hgb_base,0.152,0.963,0.565,0.565
+hgb_r2reg,0.164,0.965,0.581,0.581
+lr_base,0.071,0.913,0.565,0.565
+mlp_base,0.042,0.817,0.326,0.326
+nb_r2reg,0.127,0.963,0.548,0.548
+rf_base,0.073,0.869,0.51,0.51
+sbb_e4,0.132,0.961,0.542,0.542

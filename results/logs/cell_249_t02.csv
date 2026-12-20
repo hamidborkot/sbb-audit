@@ -1,0 +1,4 @@
+Unnamed: 0,defense,n_draws,emp_slope,win_slope,emp_k1,emp_k20
+0,nb_r2reg,3,0.0482,0.0408,0.5168,0.7307
+1,nbc_L4,3,0.0456,0.034,0.5086,0.7069
+2,sbb_s34,3,0.0355,0.0313,0.5073,0.6436

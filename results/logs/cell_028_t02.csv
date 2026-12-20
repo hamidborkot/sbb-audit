@@ -1,0 +1,5 @@
+Unnamed: 0,ecgb,AP_out,insider_emp_auc,matched_baseline,base_AP_out,base_insider_emp_auc,gain,passes
+0,nb_r2reg_ecgb10,0.515,0.7619,nb_r2reg_cap4,0.5007,0.7635,0.0016,False
+1,nb_r2reg_ecgb25,0.537,0.7781,nb_r2reg_wt5,0.5365,0.7751,-0.0031,False
+2,nb_r2reg_ecgb5,0.5216,0.7632,nb_r2reg_wt5,0.5365,0.7751,0.0119,False
+3,nb_r2reg_ecgb50,0.5458,0.7834,nb_r2reg_wt5,0.5365,0.7751,-0.0083,False

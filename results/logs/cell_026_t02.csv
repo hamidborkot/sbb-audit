@@ -1,0 +1,5 @@
+Unnamed: 0,release,defense,kind,most_concentrated,least,gap,ci_lo,ci_hi,passes_gap_0p10
+0,r4.2,nb_base,U,10x25,250x1,0.1163,0.0976,0.1366,True
+1,r4.2,nb_base,L,10x25,250x1,0.3232,0.1697,0.4157,True
+2,r4.2,nb_r2reg,U,10x25,250x1,0.2818,0.2549,0.3135,True
+3,r4.2,nb_r2reg,L,10x25,250x1,0.3225,0.1612,0.4299,True

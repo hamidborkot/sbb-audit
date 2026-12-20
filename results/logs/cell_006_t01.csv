@@ -1,0 +1,4 @@
+Unnamed: 0,release,defense,negctl_ok,pooled_le_0_51,insider_emp_auc,twins_auc,ordinary_emp_auc,AP_out
+0,r4.2,r2reg_cap4,True,False,0.808992,0.572125,0.526617,0.758609
+1,r4.2,r2reg_cap2,True,False,0.744945,0.562066,0.524321,0.698122
+2,r4.2,r2reg_cap1,True,False,0.666322,0.549125,0.51842,0.575852

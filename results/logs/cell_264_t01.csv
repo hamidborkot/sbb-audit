@@ -1,0 +1,4 @@
+Unnamed: 0,release,hybrid,n_games,AP,AUC,feasible_vs_menu,gain_vs_all_controls,pos_vs_all_controls,feasible_vs_sbb,gain_vs_sbb_alone,pos_vs_sbb_alone
+0,r4.2,sbbs25cap4,5,0.518,0.687,0,,0,0,,0
+1,r5.2,sbbs25cap4,5,0.668,0.654,5,0.0,2,5,0.03,4
+2,lanl,sbbs25cap4,5,0.118,0.816,5,0.08,5,5,0.043,4

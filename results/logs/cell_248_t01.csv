@@ -1,0 +1,4 @@
+Unnamed: 0,release,ratio_mean,ratio_min,ratio_max,n_splits
+0,r4.2,8.77,6.28,12.1,5
+1,r5.2,16.05,8.61,24.13,5
+2,lanl,28.98,18.88,35.42,5

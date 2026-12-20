@@ -1,0 +1,4 @@
+Unnamed: 0,source,target,defense,seed,source_rows,target_rows,target_positives,target_employees,AP,AUC,TPR_at_1pct_FPR
+0,r5.2,r6.2,r2reg,2026,138125,279248,25,4000,0.040435,0.807126,0.04
+0,r4.2,r5.2,r2reg,2026,66166,138125,694,2000,0.220948,0.7286,0.371758
+0,r5.2,r4.2,r2reg,2026,138125,66166,366,1000,0.538287,0.977309,0.663934

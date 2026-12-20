@@ -1,0 +1,19 @@
+Unnamed: 0_level_0 defense,metric scope,auc Unnamed: 2_level_1,tpr1 Unnamed: 3_level_1
+nb_base,attack_lira_insider_windows,0.939,0.4317
+nb_base,attack_lira_max_insider_emp,0.8372,0.2107
+nb_base,attack_lira_mean_insider_emp,0.8994,0.1464
+nb_base,attack_loss_insider_windows,0.8559,0.0376
+nb_base,attack_loss_max_insider_emp,0.5006,0.0
+nb_base,attack_loss_mean_insider_emp,0.5973,0.0536
+nb_base,attack_rmia_insider_windows,0.7759,0.2821
+nb_base,attack_rmia_max_insider_emp,0.7549,0.4
+nb_base,attack_rmia_mean_insider_emp,0.718,0.4
+nb_r2reg,attack_lira_insider_windows,0.8378,0.1913
+nb_r2reg,attack_lira_max_insider_emp,0.7601,0.1643
+nb_r2reg,attack_lira_mean_insider_emp,0.7792,0.1
+nb_r2reg,attack_loss_insider_windows,0.7229,0.0348
+nb_r2reg,attack_loss_max_insider_emp,0.4938,0.0214
+nb_r2reg,attack_loss_mean_insider_emp,0.5127,0.0143
+nb_r2reg,attack_rmia_insider_windows,0.7657,0.1783
+nb_r2reg,attack_rmia_max_insider_emp,0.6949,0.2071
+nb_r2reg,attack_rmia_mean_insider_emp,0.6268,0.175

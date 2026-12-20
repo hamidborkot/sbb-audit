@@ -1,0 +1,4 @@
+Unnamed: 0,defense,emp_slope,win_slope,win_slope_draw_min,win_slope_draw_max,emp_AUC_k1,emp_AUC_k20,win_AUC_k20,n_draws
+0,nb_r2reg,0.0816,0.0673,0.0467,0.081,0.5324,0.8829,0.8759,5
+1,sbb_e4,0.0629,0.0558,0.0431,0.067,0.5138,0.7915,0.8093,5
+2,sbb_s34,0.0625,0.0546,0.0385,0.0773,0.5064,0.7838,0.787,5

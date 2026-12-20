@@ -1,0 +1,3 @@
+Unnamed: 0,defense,AP_out,insider_emp_auc,ordinary_emp_auc,pooled_auc,insider_win_auc,negctl
+0,nb_base,,,,0.5046,0.9156,0.5004
+1,nb_r2reg,,,,0.5018,0.7802,0.4993

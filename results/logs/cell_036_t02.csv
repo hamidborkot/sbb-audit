@@ -1,0 +1,7 @@
+Unnamed: 0_level_0 defense,repeat Unnamed: 1_level_1,AP Unnamed: 2_level_1,AUC Unnamed: 3_level_1,recall_at_1pct_FPR Unnamed: 4_level_1,AP_ci_lo Unnamed: 5_level_1,AP_ci_hi Unnamed: 6_level_1
+hgb_base,0.5,0.8494,0.992,0.9013,0.7843,0.9085
+hgb_r2reg,0.5,0.7975,0.9918,0.8638,0.7131,0.8636
+nb_base,0.5,0.7964,0.9917,0.8631,0.7053,0.8627
+nb_r2reg,0.5,0.7452,0.9905,0.8271,0.6477,0.8261
+nb_r2reg_ecgb10,0.5,0.737,0.9903,0.8242,0.6452,0.811
+nb_r2reg_ecl2,0.5,0.7417,0.9908,0.8213,0.6458,0.8191

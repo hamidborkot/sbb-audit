@@ -1,0 +1,7 @@
+Unnamed: 0,defense,largestrecalldrop,worstcell,sideconditionmet
+0,hgb_r2reg,-0.015,"('r5.2', '4')",True
+1,nbc_L4,0.088,"('r5.2', '1')",True
+2,sbb_e4,0.05,"('r5.2', '1')",True
+3,sbb_e8,0.274,"('r4.2', '1')",False
+4,sbb_s25,0.286,"('r4.2', '1')",False
+5,sbb_s34,0.088,"('r5.2', '1')",True

@@ -1,0 +1,8 @@
+Unnamed: 0,experiment,done,note
+0,"Phase 0 + reanalyses (RA,RB,RC,RD,RG,RH,RJ,A0,A4)",True,
+1,N1 fresh seeds 9-13,True,27/27 jobs
+2,A1 locked policy + signed frontier on fresh seeds,True,
+3,"EXP2 fast controls (rounds-matched, s25)",True,
+4,"EXP2 slow controls (distinct floor, count share)",True,
+5,N2 canary r4.2 W=240 (+A5),True,60/60 cells
+6,N3 K=24 on fresh seeds (+A2),True,12/12 jobs

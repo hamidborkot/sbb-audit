@@ -1,0 +1,4 @@
+Unnamed: 0,defense,n_games,AP_mean,AUC_mean,AUC_min,AUC_max
+0,ctb_s34,3,0.0001,0.74,0.585,0.9175
+1,ctb_s50,3,0.0002,0.7358,0.5575,0.9
+2,nb_r2reg,3,0.0008,1.0,1.0,1.0
