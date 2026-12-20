@@ -1,0 +1,11 @@
+Unnamed: 0_level_0 release,Unnamed: 1_level_0 defense,metric scope,auc Unnamed: 3_level_1,tpr1 Unnamed: 4_level_1
+lanl,hgb_base,attack_lira_insider_windows,0.9999,1.0
+lanl,hgb_base,attack_lira_max_insider_emp,0.9972,0.9511
+lanl,hgb_base,attack_lira_mean_insider_emp,0.9991,0.9943
+lanl,hgb_base,attack_loss_insider_windows,0.9984,0.9919
+lanl,hgb_base,attack_loss_max_insider_emp,0.4521,0.0
+r6.2,nb_r2reg,attack_loss_max_insider_emp,0.3925,0.0
+r6.2,nb_r2reg,attack_loss_mean_insider_emp,0.4275,0.0
+r6.2,nb_r2reg,attack_rmia_insider_windows,1.0,1.0
+r6.2,nb_r2reg,attack_rmia_max_insider_emp,1.0,1.0
+r6.2,nb_r2reg,attack_rmia_mean_insider_emp,1.0,1.0

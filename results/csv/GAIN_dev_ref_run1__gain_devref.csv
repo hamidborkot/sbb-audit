@@ -1,0 +1,16 @@
+Unnamed: 0_level_0 release,Unnamed: 1_level_0 control_family,gain_mean_devref Unnamed: 2_level_1,n_positive_devref Unnamed: 3_level_1,n_feasible_devref Unnamed: 4_level_1,gain_mean_pergame Unnamed: 5_level_1,n_positive_pergame Unnamed: 6_level_1,n_feasible_pergame Unnamed: 7_level_1
+r4.2,capacity,0.0577,5,5,0.0606,5,5
+r4.2,rounds_matched,0.0697,5,5,0.0738,5,5
+r4.2,distinct_floor,0.031,4,5,0.0267,4,5
+r4.2,count_share,-0.0337,1,5,-0.017,2,5
+r4.2,all_controls,-0.0346,1,5,-0.0215,2,5
+r5.2,capacity,0.0562,5,5,0.0562,5,5
+r5.2,rounds_matched,0.049,5,5,0.049,5,5
+r5.2,distinct_floor,0.0013,3,5,0.0156,3,5
+r5.2,count_share,0.0256,4,5,0.0236,4,5
+r5.2,all_controls,-0.013,1,5,-0.0045,3,5
+lanl,capacity,0.0595,5,5,0.0595,5,5
+lanl,rounds_matched,0.0203,4,5,0.0203,4,5
+lanl,distinct_floor,0.1048,5,5,0.1048,5,5
+lanl,count_share,0.1138,5,5,0.1138,5,5
+lanl,all_controls,0.0203,4,5,0.0203,4,5

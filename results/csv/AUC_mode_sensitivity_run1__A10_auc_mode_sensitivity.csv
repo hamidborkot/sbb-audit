@@ -1,0 +1,16 @@
+Unnamed: 0_level_0 release,auc_mode control_family,logged Unnamed: 2_level_1,per_target Unnamed: 3_level_1,same_sign Unnamed: 4_level_1
+lanl,all_controls,0.0229,0.0203,True
+lanl,capacity,0.0627,0.0595,True
+lanl,count_share,0.1171,0.1138,True
+lanl,distinct_floor,0.1096,0.1048,True
+lanl,rounds_matched,0.0229,0.0203,True
+r4.2,all_controls,-0.033,-0.0346,True
+r4.2,capacity,0.0695,0.0577,True
+r4.2,count_share,-0.031,-0.0337,True
+r4.2,distinct_floor,0.0222,0.031,True
+r4.2,rounds_matched,0.0788,0.0697,True
+r5.2,all_controls,-0.0183,-0.013,True
+r5.2,capacity,0.0598,0.0562,True
+r5.2,count_share,0.0285,0.0256,True
+r5.2,distinct_floor,-0.0046,0.0013,False
+r5.2,rounds_matched,0.0535,0.049,True

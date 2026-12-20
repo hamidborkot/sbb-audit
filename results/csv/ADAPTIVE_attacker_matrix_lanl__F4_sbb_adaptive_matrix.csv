@@ -1,0 +1,6 @@
+shadows target,nb_base Unnamed: 1_level_1,nb_r2reg Unnamed: 2_level_1,nb_r2reg_cap2 Unnamed: 3_level_1,nb_r2reg_cap4 Unnamed: 4_level_1,nbc_L4 Unnamed: 5_level_1,sbb_e4 Unnamed: 6_level_1,sbb_e8 Unnamed: 7_level_1,sbb_s25 Unnamed: 8_level_1,sbb_s34 Unnamed: 9_level_1
+nb_r2reg,0.731,0.983,0.964,0.981,0.907,0.922,0.753,0.704,0.856
+sbb_e4,0.636,0.849,0.79,0.843,0.884,0.894,0.779,0.72,0.87
+sbb_e8,0.57,0.676,0.624,0.668,0.774,0.723,0.814,0.756,0.76
+sbb_s25,0.564,0.668,0.616,0.659,0.752,0.711,0.768,0.71,0.746
+sbb_s34,0.609,0.788,0.725,0.78,0.861,0.849,0.796,0.736,0.859

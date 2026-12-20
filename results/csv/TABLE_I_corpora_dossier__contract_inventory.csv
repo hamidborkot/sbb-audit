@@ -1,0 +1,5 @@
+Unnamed: 0,release,windows,positives,employees,insiders,features,prevalence,windows_per_employee_median,windows_per_employee_min,positives_per_insider_mean,positives_per_insider_median,pooled_auc_ceiling,employee_audit_valid
+0,r4.2,66166,366,1000,70,40,0.00553,71.0,4,5.22857,3.0,0.50552,True
+1,r5.2,138125,694,2000,99,40,0.00502,73.0,4,7.0101,9.0,0.50501,True
+2,r6.2,279248,25,4000,5,40,9e-05,73.0,4,5.0,3.0,0.50009,False
+3,lanl,221766,155,10385,87,35,0.0007,21.0,12,1.78161,1.0,0.5007,True

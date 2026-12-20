@@ -1,0 +1,16 @@
+corpus,family,expected_in_data_book,recomputed,abs_diff,ok
+r4.2,capacity,0.031,0.030731,0.000269,True
+r4.2,poscap,0.070,0.070372,0.000372,True
+r4.2,rounds,0.049,0.048680,0.000320,True
+r4.2,count,-0.024,-0.024282,0.000282,True
+r4.2,distinct,-0.011,-0.010623,0.000377,True
+r5.2,capacity,0.089,0.088640,0.000360,True
+r5.2,poscap,0.035,0.035306,0.000306,True
+r5.2,rounds,0.079,0.078582,0.000418,True
+r5.2,count,0.062,0.061706,0.000294,True
+r5.2,distinct,0.123,0.122770,0.000230,True
+lanl,capacity,0.234,0.233891,0.000109,True
+lanl,poscap,0.263,0.262712,0.000288,True
+lanl,rounds,0.191,0.191405,0.000405,True
+lanl,count,0.263,0.262945,0.000055,True
+lanl,distinct,0.254,0.253949,0.000051,True

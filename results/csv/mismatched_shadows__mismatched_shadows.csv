@@ -1,0 +1,7 @@
+Unnamed: 0_level_0 release,shadows target,nb_base Unnamed: 2_level_1,nb_r2reg Unnamed: 3_level_1,sbb_e4 Unnamed: 4_level_1
+lanl,nb_r2reg,0.7308,0.983,0.9252
+lanl,sbb_e4,0.6357,0.8185,0.8779
+r4.2,nb_r2reg,0.5689,0.8644,0.6985
+r4.2,sbb_e4,0.5277,0.6585,0.6684
+r5.2,nb_r2reg,0.5809,0.8468,0.7081
+r5.2,sbb_e4,0.542,0.6543,0.7345

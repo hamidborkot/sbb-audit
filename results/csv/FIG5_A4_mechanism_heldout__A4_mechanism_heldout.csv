@@ -1,0 +1,7 @@
+Unnamed: 0,held_out,n,dMSE,rel_gain,mechanism
+0,r4.2,70,0.0506,0.5714,i
+1,r5.2,99,0.0521,0.7022,i
+2,lanl,87,0.0651,0.6102,i
+0,r4.2,70,0.058,0.6556,maxshare
+1,r5.2,99,0.0532,0.7172,maxshare
+2,lanl,87,0.0637,0.5974,maxshare

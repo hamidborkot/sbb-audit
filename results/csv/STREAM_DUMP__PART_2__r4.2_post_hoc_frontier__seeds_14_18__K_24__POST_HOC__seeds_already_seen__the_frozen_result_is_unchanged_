@@ -1,0 +1,2 @@
+games per defense: {'ctb_c12': 5, 'ctb_d18': 5, 'nb_r2reg': 5, 'nb_r2reg_cap4': 5, 'nbc_L4': 5, 'nbc_T75': 5, 'sbb_e4': 5, 'sbb_s34': 5, 'sbb_s50': 5}
+READING: positive gain = the SBB member leaks less than the control family at matched AP (interval 0.80-0.85 x same-game NB AP). sbb_s34 is the FROZEN choice; sbb_e4 and sbb_s50 are POST-HOC members shown only to document that a utility-feasible SBB point exists on r4.2. Report them as post-hoc, never as the confirmation.

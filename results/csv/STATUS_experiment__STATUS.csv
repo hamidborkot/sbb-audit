@@ -1,0 +1,7 @@
+Unnamed: 0,experiment,done,note
+0,"Phase 0 + reanalyses (RA,RB,RC,RD,RG,RH,RJ,A0,A4)",False,no training; takes ~2 min
+1,N1 fresh seeds 9-13 (27 jobs),False,0/27 jobs done
+2,A1 locked policy on fresh seeds,False,needs N1
+3,N2 canary r4.2 W=240,False,optional; read RJ_canary_source.txt first
+4,N3 K=24 seeds 4-8,False,optional
+5,EXP2 matched controls,False,33 jobs planned
