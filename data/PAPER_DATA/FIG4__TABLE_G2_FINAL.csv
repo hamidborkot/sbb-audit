@@ -1,0 +1,73 @@
+release,defense,subset,focus,n,controls,delta_R2,delta_lo,delta_hi,source,R2_controls,R2_full
+r4.2,nb_base,insiders,I,70,logn+pos_win+loss+struct+TRUE leverage,0.0803563591479544,0.015487847189482,0.2140419881172377,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,insiders,maxshare,70,logn+pos_win+loss+struct+TRUE leverage,0.0559958729490835,0.0093550680379762,0.1834609122310888,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,insiders,eci,70,logn+pos_win+loss+struct+TRUE leverage,0.1624658728958611,0.044729190593631,0.3690463365166667,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,ordinary,I,930,logn+pos_win+loss+struct+TRUE leverage,0.0006780606881778,8.712609099043036e-06,0.0177246719589453,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,ordinary,maxshare,930,logn+pos_win+loss+struct+TRUE leverage,0.0318183814149261,0.0003626001521782,0.1051620168343969,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,ordinary,eci,930,logn+pos_win+loss+struct+TRUE leverage,0.0862197887438639,0.0083449879590722,0.2067119025069296,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,all,I,1000,logn+pos_win+loss+struct+TRUE leverage,0.0899039252239011,0.0591310020678475,0.1249257032670536,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,all,maxshare,1000,logn+pos_win+loss+struct+TRUE leverage,0.1447559029148146,0.0958538260970972,0.1894576202009323,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_base,all,eci,1000,logn+pos_win+loss+struct+TRUE leverage,0.123702150497599,0.0377121393742718,0.2306074372563439,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,insiders,I,70,logn+pos_win+loss+struct+TRUE leverage,0.2692336265398051,0.1783499082933532,0.4156998728341603,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,insiders,maxshare,70,logn+pos_win+loss+struct+TRUE leverage,0.3439997420158988,0.211364462752134,0.4779407035425136,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,insiders,eci,70,logn+pos_win+loss+struct+TRUE leverage,0.4823633345088896,0.273639980182699,0.5984446246266613,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,ordinary,I,930,logn+pos_win+loss+struct+TRUE leverage,0.0225990540419097,0.0003593287954083,0.0552854730907643,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,ordinary,maxshare,930,logn+pos_win+loss+struct+TRUE leverage,0.230329004627421,0.1051964659050131,0.3544594109999042,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,ordinary,eci,930,logn+pos_win+loss+struct+TRUE leverage,0.053902032623466,0.0162858737005299,0.090808038478363,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,all,I,1000,logn+pos_win+loss+struct+TRUE leverage,0.0930617576643747,0.0426231834400461,0.176500360555735,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,all,maxshare,1000,logn+pos_win+loss+struct+TRUE leverage,0.2853711938078105,0.1801719925638181,0.3700877309096761,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r4.2,nb_r2reg,all,eci,1000,logn+pos_win+loss+struct+TRUE leverage,0.1491085815208291,0.0801881702575251,0.2133291570943856,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,insiders,I,99,logn+pos_win+loss+struct+TRUE leverage,0.0408698674900286,0.0104149228695575,0.1238706885809067,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,insiders,maxshare,99,logn+pos_win+loss+struct+TRUE leverage,0.0184439188469632,0.0041345649090401,0.0668952469724862,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,insiders,eci,99,logn+pos_win+loss+struct+TRUE leverage,0.1429409208440694,0.0397062301852517,0.3610277609610387,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,ordinary,I,1901,logn+pos_win+loss+struct+TRUE leverage,0.0358371367199613,2.798497963892865e-05,0.083632627679276,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,ordinary,maxshare,1901,logn+pos_win+loss+struct+TRUE leverage,0.153424614812252,0.0460305441456681,0.2367708229699562,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,ordinary,eci,1901,logn+pos_win+loss+struct+TRUE leverage,0.0400291125401307,0.0008548178499179,0.0925531031907081,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,all,I,2000,logn+pos_win+loss+struct+TRUE leverage,0.0232360861252624,0.0048301368815814,0.0613777557294049,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,all,maxshare,2000,logn+pos_win+loss+struct+TRUE leverage,0.0456691919087315,0.0154367699053523,0.1165591481512858,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_base,all,eci,2000,logn+pos_win+loss+struct+TRUE leverage,0.0710978411371999,0.0295806041033099,0.160014131661384,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,insiders,I,99,logn+pos_win+loss+struct+TRUE leverage,0.1682363103114151,0.0822676506928786,0.2421519640703631,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,insiders,maxshare,99,logn+pos_win+loss+struct+TRUE leverage,0.1888072159756235,0.1055271683247805,0.2636775028006984,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,insiders,eci,99,logn+pos_win+loss+struct+TRUE leverage,0.0799878254183132,0.002460126262555,0.1899545827066441,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,ordinary,I,1901,logn+pos_win+loss+struct+TRUE leverage,0.0369400263774105,0.0109854352944066,0.0684986581327121,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,ordinary,maxshare,1901,logn+pos_win+loss+struct+TRUE leverage,0.1250116147162708,0.0571576803432855,0.1974652395866248,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,ordinary,eci,1901,logn+pos_win+loss+struct+TRUE leverage,0.0139439987424001,0.0009126416412072,0.0454021295980331,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,all,I,2000,logn+pos_win+loss+struct+TRUE leverage,0.0245136196765765,0.0092022686712631,0.0526107222677001,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,all,maxshare,2000,logn+pos_win+loss+struct+TRUE leverage,0.179751875619428,0.0987400464581334,0.2536561994477336,saved e4_with_leverage.csv (CERT games no longer on disk),,
+r5.2,nb_r2reg,all,eci,2000,logn+pos_win+loss+struct+TRUE leverage,0.002585369501833,1.6353671272428818e-05,0.0195460802751602,saved e4_with_leverage.csv (CERT games no longer on disk),,
+lanl,nb_base,insiders,I,87,logn+pos_win+loss+struct (no leverage),0.06931360219556093,0.011307310092884448,0.25877933360303096,"computed here, 3 influence games",0.5627242351745421,0.632037837370103
+lanl,nb_base,insiders,I,87,logn+pos_win+loss+struct+TRUE leverage,0.07099775371889139,0.014034897535039708,0.25802209441650614,"computed here, 3 influence games",0.5664713353013964,0.6374690890202878
+lanl,nb_base,insiders,maxshare,87,logn+pos_win+loss+struct (no leverage),0.08366105044274641,0.03625564275737107,0.16010357493201902,"computed here, 3 influence games",0.5627242351745421,0.6463852856172885
+lanl,nb_base,insiders,maxshare,87,logn+pos_win+loss+struct+TRUE leverage,0.08841394981707795,0.038135704323619284,0.16716664955703,"computed here, 3 influence games",0.5664713353013964,0.6548852851184743
+lanl,nb_base,insiders,eci,87,logn+pos_win+loss+struct (no leverage),0.13400987623947347,0.06080118724266462,0.3071066669321713,"computed here, 3 influence games",0.5627242351745421,0.6967341114140155
+lanl,nb_base,insiders,eci,87,logn+pos_win+loss+struct+TRUE leverage,0.13725173079315145,0.06819401566945486,0.3195276441195464,"computed here, 3 influence games",0.5664713353013964,0.7037230660945478
+lanl,nb_base,ordinary,I,10298,logn+pos_win+loss+struct (no leverage),0.11002488919794717,0.03853781231732456,0.2591431849435884,"computed here, 3 influence games",0.008488489136985633,0.1185133783349328
+lanl,nb_base,ordinary,I,10298,logn+pos_win+loss+struct+TRUE leverage,0.1203628084129047,0.045924408455773204,0.1862868996632125,"computed here, 3 influence games",0.0356160103409483,0.155978818753853
+lanl,nb_base,ordinary,maxshare,10298,logn+pos_win+loss+struct (no leverage),0.12035045134505595,0.038311411766659316,0.1928230457275517,"computed here, 3 influence games",0.008488489136985633,0.1288389404820416
+lanl,nb_base,ordinary,maxshare,10298,logn+pos_win+loss+struct+TRUE leverage,0.1250912513073611,0.01404601055205721,0.23284646654821192,"computed here, 3 influence games",0.0356160103409483,0.1607072616483094
+lanl,nb_base,ordinary,eci,10298,logn+pos_win+loss+struct (no leverage),0.03185331020076965,0.0007482109654767289,0.05200244742180368,"computed here, 3 influence games",0.008488489136985633,0.04034179933775528
+lanl,nb_base,ordinary,eci,10298,logn+pos_win+loss+struct+TRUE leverage,0.010043191642441163,4.926817075675827e-05,0.03245643514719129,"computed here, 3 influence games",0.0356160103409483,0.045659201983389464
+lanl,nb_base,all,I,10385,logn+pos_win+loss+struct (no leverage),0.11721475070150789,0.04917125504987421,0.164823170293189,"computed here, 3 influence games",0.5720829790549987,0.6892977297565066
+lanl,nb_base,all,I,10385,logn+pos_win+loss+struct+TRUE leverage,0.11694027067370893,0.04891627526634651,0.16897828759163677,"computed here, 3 influence games",0.5725202649357818,0.6894605356094907
+lanl,nb_base,all,maxshare,10385,logn+pos_win+loss+struct (no leverage),0.09545387270584782,0.030478097409469076,0.13556512920336017,"computed here, 3 influence games",0.5720829790549987,0.6675368517608465
+lanl,nb_base,all,maxshare,10385,logn+pos_win+loss+struct+TRUE leverage,0.10150471501507696,0.03371015978558457,0.13711076192222266,"computed here, 3 influence games",0.5725202649357818,0.6740249799508587
+lanl,nb_base,all,eci,10385,logn+pos_win+loss+struct (no leverage),0.08586912201404984,0.03690716283186139,0.11944540431971229,"computed here, 3 influence games",0.5720829790549987,0.6579521010690486
+lanl,nb_base,all,eci,10385,logn+pos_win+loss+struct+TRUE leverage,0.08954073392297712,0.03611354583889783,0.119924504939226,"computed here, 3 influence games",0.5725202649357818,0.6620609988587589
+lanl,nb_r2reg,insiders,I,87,logn+pos_win+loss+struct (no leverage),0.10436985906640328,0.022075414187068827,0.25389980943332885,"computed here, 3 influence games",0.31676878862349656,0.42113864768989984
+lanl,nb_r2reg,insiders,I,87,logn+pos_win+loss+struct+TRUE leverage,0.10950148043645125,0.026472699412737912,0.25482945543366603,"computed here, 3 influence games",0.33265871469631836,0.4421601951327696
+lanl,nb_r2reg,insiders,maxshare,87,logn+pos_win+loss+struct (no leverage),0.1572166238830146,0.05871631455682323,0.30553096753085635,"computed here, 3 influence games",0.31676878862349656,0.47398541250651116
+lanl,nb_r2reg,insiders,maxshare,87,logn+pos_win+loss+struct+TRUE leverage,0.17326764150657326,0.06541372743102172,0.3068819433061026,"computed here, 3 influence games",0.33265871469631836,0.5059263562028916
+lanl,nb_r2reg,insiders,eci,87,logn+pos_win+loss+struct (no leverage),0.05780766776450663,0.0008702734206118168,0.27696346287072593,"computed here, 3 influence games",0.31676878862349656,0.3745764563880032
+lanl,nb_r2reg,insiders,eci,87,logn+pos_win+loss+struct+TRUE leverage,0.06177103215298707,0.0005839584967376688,0.2783552118874709,"computed here, 3 influence games",0.33265871469631836,0.39442974684930543
+lanl,nb_r2reg,ordinary,I,10298,logn+pos_win+loss+struct (no leverage),0.0729409796119933,0.005125839928094226,0.1770980218596374,"computed here, 3 influence games",0.004315330299000553,0.07725630991099386
+lanl,nb_r2reg,ordinary,I,10298,logn+pos_win+loss+struct+TRUE leverage,0.06273762183562248,0.005103723639739072,0.1434984828261146,"computed here, 3 influence games",0.02315995291464179,0.08589757475026427
+lanl,nb_r2reg,ordinary,maxshare,10298,logn+pos_win+loss+struct (no leverage),0.09190923035566156,0.004766375675749714,0.2323951317741113,"computed here, 3 influence games",0.004315330299000553,0.09622456065466212
+lanl,nb_r2reg,ordinary,maxshare,10298,logn+pos_win+loss+struct+TRUE leverage,0.08343445196553134,0.004942466713154648,0.19839295678481428,"computed here, 3 influence games",0.02315995291464179,0.10659440488017313
+lanl,nb_r2reg,ordinary,eci,10298,logn+pos_win+loss+struct (no leverage),0.000669515022174938,1.2451952505895814e-05,0.0025415977790759427,"computed here, 3 influence games",0.004315330299000553,0.004984845321175491
+lanl,nb_r2reg,ordinary,eci,10298,logn+pos_win+loss+struct+TRUE leverage,0.00011770832127988573,6.802871266226033e-07,0.0018968699300134144,"computed here, 3 influence games",0.02315995291464179,0.023277661235921676
+lanl,nb_r2reg,all,I,10385,logn+pos_win+loss+struct (no leverage),0.16559581000624846,0.06199205921509689,0.2684217998606012,"computed here, 3 influence games",0.34543809791075486,0.5110339079170033
+lanl,nb_r2reg,all,I,10385,logn+pos_win+loss+struct+TRUE leverage,0.16415468591247329,0.06973291327737857,0.2705405381542603,"computed here, 3 influence games",0.34734693583046805,0.5115016217429413
+lanl,nb_r2reg,all,maxshare,10385,logn+pos_win+loss+struct (no leverage),0.17044220857007708,0.06616229741648176,0.2562469604205688,"computed here, 3 influence games",0.34543809791075486,0.5158803064808319
+lanl,nb_r2reg,all,maxshare,10385,logn+pos_win+loss+struct+TRUE leverage,0.17093603493017795,0.07052698002835658,0.25933337647641774,"computed here, 3 influence games",0.34734693583046805,0.518282970760646
+lanl,nb_r2reg,all,eci,10385,logn+pos_win+loss+struct (no leverage),0.01670662807219736,0.002922837379007884,0.03207056977271009,"computed here, 3 influence games",0.34543809791075486,0.3621447259829522
+lanl,nb_r2reg,all,eci,10385,logn+pos_win+loss+struct+TRUE leverage,0.016356786231746745,0.0032701332880806628,0.03302693738433035,"computed here, 3 influence games",0.34734693583046805,0.3637037220622148

@@ -1,0 +1,22 @@
+# r6.2 SECTION LEDGER v2 (all numbers read from CSVs)
+- contract: 25 positive windows, 5 insiders, 4000 employees, prevalence 0.00009, pooled-AUC ceiling 0.50009
+- audit (5 games, DESCRIPTIVE) hgb_base: pooled 0.499, insider-employee 1.000
+- audit (5 games, DESCRIPTIVE) hgb_r2reg: pooled 0.500, insider-employee 1.000
+- audit (2 games, DESCRIPTIVE) nb_base: pooled 0.502, insider-employee 1.000
+- audit (5 games, DESCRIPTIVE) nb_r2reg: pooled 0.502, insider-employee 1.000
+- audit (2 games, DESCRIPTIVE) sbb_e4: pooled 0.500, insider-employee 0.651
+- audit (2 games, DESCRIPTIVE) sbb_e8: pooled 0.500, insider-employee 0.651
+- zero-shot r4.2 -> r6.2 hgb_base: employee AUC 0.923 (sd 0.000 over 5 fits); ensemble puts 2/3/3 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r4.2 -> r6.2 hgb_r2reg: employee AUC 0.935 (sd 0.000 over 5 fits); ensemble puts 2/3/3 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r4.2 -> r6.2 nb_r2reg: employee AUC 0.912 (sd 0.000 over 5 fits); ensemble puts 2/2/2 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r4.2 -> r6.2 sbb_e4: employee AUC 0.916 (sd 0.000 over 5 fits); ensemble puts 2/2/3 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r5.2 -> r6.2 hgb_base: employee AUC 0.714 (sd 0.000 over 5 fits); ensemble puts 1/2/2 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r5.2 -> r6.2 hgb_r2reg: employee AUC 0.784 (sd 0.000 over 5 fits); ensemble puts 1/1/2 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r5.2 -> r6.2 nb_r2reg: employee AUC 0.747 (sd 0.000 over 5 fits); ensemble puts 1/1/2 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r5.2 -> r6.2 sbb_e4: employee AUC 0.722 (sd 0.000 over 5 fits); ensemble puts 1/1/2 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r4.2+r5.2 -> r6.2 hgb_base: employee AUC 0.744 (sd 0.037 over 5 fits); ensemble puts 1/1/1 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r4.2+r5.2 -> r6.2 hgb_r2reg: employee AUC 0.769 (sd 0.009 over 5 fits); ensemble puts 1/1/3 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r4.2+r5.2 -> r6.2 nb_r2reg: employee AUC 0.765 (sd 0.034 over 5 fits); ensemble puts 0/2/3 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- zero-shot r4.2+r5.2 -> r6.2 sbb_e4: employee AUC 0.772 (sd 0.013 over 5 fits); ensemble puts 0/2/3 of 5 insiders in the top 1/5/10% (chance: 0.05/0.25/0.5)
+- ALLOWED: dilution showcase (pooled AUC at ceiling, insiders separable), boundary detection by transfer, canary sign replication, support-limited SBB regime
+- NOT ALLOWED: employee-level confidence intervals, significance claims, defense-gain claims, any statement that SBB works on r6.2

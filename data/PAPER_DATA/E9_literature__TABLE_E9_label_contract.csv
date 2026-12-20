@@ -1,0 +1,17 @@
+paper,venue_year,cert_release,label_construction,split_type,scenario_coverage,class_ratio,privacy_claim,audit_unit,dp_used,reported_metric,verified_from_full_text,note
+Alrawili & Allafi,IJAIML 2026,"CERT v6.2-inspired synthetic subset (400 users, 60k rows)",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,FL+DP+XAI testbed,pooled,yes,pooled MIA AUC 0.486-0.505,False,from the supplied audit document
+arXiv 2607.08092,2026,CERT r6.2 + NSL-KDD + MIMIC,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,FL+DP pipeline,aggregate,yes,aggregate MIA success 38.3%,False,from the supplied audit document
+PrivGITD,IEEE IoTJ 2026,CERT r6.2,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,DP graph model,TO VERIFY,yes,accuracy,False,abstract-level information only
+FedITD,IEEE Access 2024,"r4.2, r5.2",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,raw logs stay local,none,no,TO VERIFY,False,
+FedAT,arXiv 2024,"r4.2, r5.2, r6.2",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,raw logs stay local,none,no,TO VERIFY,False,
+LAN,IEEE TIFS 2024,"r4.2, r5.2",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,none,none,no,"ROC-AUC, DR, FPR",False,
+GMFITD,IEEE TIFS 2024,"r4.2, r6.2",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,none,none,no,few-shot accuracy,False,
+DD-GCN,IEEE TIFS 2023,"r4.2, r6.2",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,none,none,no,TO VERIFY,False,
+ISFL-AE,IEEE TIFS 2026,"r4.2, r6.2",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,none,none,no,TO VERIFY,False,
+DMFI,ICDM 2025,"r4.2, r5.2",TO VERIFY,TO VERIFY,TO VERIFY,artificial 8:2 benign:anomalous (to verify),none,none,no,precision,False,
+MV-Gate,arXiv 2026,"r4.2, r5.2",TO VERIFY,80/20 split (to verify),scenario 2 only (to verify),TO VERIFY,none,none,no,TO VERIFY,False,
+Le et al.,IEEE TNSM 2020,"r5.2, r6.2",TO VERIFY,temporal unseen-user (to verify),TO VERIFY,TO VERIFY,none,none,no,TO VERIFY,False,
+CRD,MDPI Computers 2026,r6.2,TO VERIFY,user-grouped,TO VERIFY,TO VERIFY,none,none,no,"AP 0.0008, AUROC 0.434 (to verify)",False,
+THIS WORK (r4.2),2026,r4.2,"official answer key, 14-day windows",employee-disjoint vs random-window,all scenarios,natural,audited,employee,no,AP 0.855 vs 0.982,True,measured anchor row
+THIS WORK (r5.2),2026,r5.2,"official answer key, 14-day windows",employee-disjoint vs random-window,all scenarios,natural,audited,employee,no,AP 0.842 vs 0.964,True,measured anchor row
+THIS WORK (identity-shortcut test),2026,r4.2/r5.2 legacy table,legacy employee-tag label,within-employee,-,-,-,-,-,AP 0.9998 vs 0.6051,True,plan reference value; re-run on your data before quoting

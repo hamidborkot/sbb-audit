@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-07 21:17",
+ "seeds": [
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "K": 24,
+ "T": 6,
+ "rule": "per corpus and family: the constraint-BINDING member with the lowest mean AUC on seeds 9-13 whose mean AP >= 0.85 x AP_ref(dev seeds 1-8)",
+ "analysis": "signed step frontier over [0.80,0.85]*AP_ref(dev) with 2-point baselines {REF, family choice} vs the sbb choice, plus paired per-game dAUC/dAP. No other analysis, no extra seeds, no stopping rule.",
+ "selection": {
+  "r4.2": {
+   "ap_ref_dev": 0.7397293274157025,
+   "tau": 0.6287699283033471,
+   "reference": "nb_r2reg",
+   "capacity": "nbc_L4",
+   "poscap": "nb_r2reg_cap4",
+   "rounds": "nbc_T75",
+   "sbb": "sbb_s34",
+   "count": "ctb_c12",
+   "distinct": "ctb_d18"
+  },
+  "r5.2": {
+   "ap_ref_dev": 0.7263314564943788,
+   "tau": 0.617381738020222,
+   "reference": "nb_r2reg",
+   "capacity": "nbc_L4",
+   "poscap": "nb_r2reg_cap1",
+   "rounds": "nbc_T50",
+   "sbb": "sbb_s25",
+   "count": "ctb_c04",
+   "distinct": "ctb_d36"
+  },
+  "lanl": {
+   "ap_ref_dev": 0.10760565231065417,
+   "tau": 0.09146480446405604,
+   "reference": "nb_r2reg",
+   "capacity": "nbc_L4",
+   "poscap": "nb_r2reg_cap2",
+   "rounds": "nbc_T50",
+   "sbb": "sbb_s25",
+   "count": "ctb_c05",
+   "distinct": "ctb_d96"
+  }
+ }
+}

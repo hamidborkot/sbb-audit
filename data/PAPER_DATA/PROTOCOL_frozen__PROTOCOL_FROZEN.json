@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-05 17:33",
+ "fresh_seeds": [
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "dev_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "baselines_capacity_only": [
+  "nb_r2reg",
+  "nbc_L4",
+  "nbc_M200",
+  "nbc_L4_M200"
+ ],
+ "baselines_all": [
+  "nb_r2reg",
+  "nbc_L4",
+  "nbc_M200",
+  "nbc_L4_M200",
+  "nb_r2reg_cap1",
+  "nb_r2reg_cap2",
+  "nb_r2reg_cap4"
+ ],
+ "new_sets": {
+  "e4": [
+   "sbb_e4"
+  ],
+  "envelope": [
+   "sbb_e4",
+   "sbb_s34"
+  ]
+ },
+ "reference": "nb_r2reg",
+ "primary": "locked policy: choose each set's config on dev seeds 1-8 (min dev AUC s.t. dev AP >= f*AP_ref), evaluate on fresh seeds 9-13; report signed paired AUC difference, achieved AP, share of games meeting the AP target; f in 0.95,0.90,0.85,0.80",
+ "secondary": "standalone signed step-frontier over fixed intervals [0.80,h]*AP_ref(dev), h in 0.85,0.90,0.95; games where a set cannot reach h are infeasible, never filled; union gain only as menu-expansion benefit",
+ "controls": "rounds-matched (nbc_T50/T75/T100), distinct-employee floor (ctb_d*), window-count share (ctb_c*), on the same fresh seeds",
+ "attacker": "K=24 shadow models on the fresh seeds for nb_r2reg, nbc_L4, sbb_e4, sbb_s34 (locked stronger-attacker evaluation)",
+ "canary": "r4.2, W=240 -> (240,1),(120,2),(48,5),(24,10),(12,20); employee-level AUC (all windows) vs window-level AUC (fixed query Q=1)",
+ "inference": "descriptive: mean, bootstrap percentile interval over games, number of positive games. NO sign-flip p-values, NO Stouffer/Holm.",
+ "K": 10,
+ "T": 6,
+ "boot": 200
+}
