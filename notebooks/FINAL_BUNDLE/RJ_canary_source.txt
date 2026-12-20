@@ -1,0 +1,13 @@
+def canary_cell(d, defense, m, k, kind, draw, K, T, B, cache_dir, seed=0):
+    X, y, emp, is_ins = d["X"], d["y"], d["emp"], d["is_ins"]; n_emp = len(is_ins); s0 = seed * 100 + draw
+    X2, yc, idx, pick = make_canary(X, y, emp, is_ins, m, k, kind, s0)
+    tok = hashlib.sha256(json.dumps([defense, d["info"]["sha256"], m, k, kind, draw, K, T, seed, VERSION, HB_BASE, HB_R2]).encode()).hexdigest()[:16]
+    g = run_game(X2, yc, emp, make_fitter(defense), s0, K, T, "employee", n_emp, Path(cache_dir) / f"{defense}_{kind}_m{m}_k{k}_d{draw}.npz", tok)
+    llr, M = llr_scores(g, yc, emp); s, mm = llr[:, idx].ravel(), M[:, idx].ravel()
+    row = dict(defense=defense, kind=kind, m=m, k=k, draw=draw, canary_win_auc=auc(s, mm), canary_win_tpr1=tpr_at_fpr(s, mm))
+    S = employee_scores(llr, emp, n_emp); se = S[:, pick].ravel(); me = g["Dt"][:, pick].ravel(); ee = np.tile(pick, S.shape[0])
+    row["canary_emp_auc"] = auc(se, me); row["canary_emp_tpr1"] = tpr_at_fpr(se, me)
+    row["canary_emp_ci_lo"], row["canary_emp_ci_hi"] = boot_ci(se, me, ee, auc, B, seed)
+    Mt = g["Dt"][:, emp]; excl = np.isin(emp, pick); ap = [ap_fn(g["dec_t"][t][~Mt[t] & ~excl], y[~Mt[t] & ~excl].astype(bool)) for t in range(len(Mt))]
+    row["AP_out_natural_excl_canary_emps"] = float(np.nanmean(ap)); row["_se"], row["_me"], row["_ee"] = se, me, ee
+    return row

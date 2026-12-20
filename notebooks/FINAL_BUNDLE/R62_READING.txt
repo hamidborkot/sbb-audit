@@ -1,0 +1,3 @@
+ctb_s50: paired seeds [1, 2, 3] | AP ratio vs nb_r2reg 0.30 | mean AUC 0.736 -> AP collapses: no defense claim possible on r6.2
+ctb_s34: paired seeds [1, 2, 3] | AP ratio vs nb_r2reg 0.16 | mean AUC 0.740 -> AP collapses: no defense claim possible on r6.2
+DESCRIPTIVE ONLY: 5 insiders, 25 positive windows; no intervals, no significance, no defense claim.

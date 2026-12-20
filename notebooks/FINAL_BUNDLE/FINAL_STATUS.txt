@@ -1,0 +1,67 @@
+2026-12-09 18:47
+EXPERIMENTS CLOSED.
+CELL11_PREREG.json sha256=4d932f178728088b
+CONFIRM_FROZEN.json sha256=c652915b515d18e9
+DIAL_PREREG.json sha256=c08309f3665d6d76
+PROTOCOL_FROZEN.json sha256=deea13f6bc383eb4
+
+{
+ "r42_posthoc": [
+  {
+   "defense": "ctb_c12K24",
+   "n_games": 5,
+   "AP_mean": 0.6862974190049543,
+   "AUC_mean": 0.7947755102040817,
+   "meets_AP_target": 5
+  },
+  {
+   "defense": "ctb_d18K24",
+   "n_games": 5,
+   "AP_mean": 0.6526881631382792,
+   "AUC_mean": 0.7516507936507936,
+   "meets_AP_target": 4
+  },
+  {
+   "defense": "nb_r2regK24",
+   "n_games": 5,
+   "AP_mean": 0.7371308840823081,
+   "AUC_mean": 0.8821950113378685,
+   "meets_AP_target": 5
+  },
+  {
+   "defense": "nb_r2reg_cap4K24",
+   "n_games": 5,
+   "AP_mean": 0.6885217107316681,
+   "AUC_mean": 0.847514739229025,
+   "meets_AP_target": 5
+  },
+  {
+   "defense": "nbc_L4K24",
+   "n_games": 5,
+   "AP_mean": 0.6644094910924626,
+   "AUC_mean": 0.8164625850340135,
+   "meets_AP_target": 4
+  },
+  {
+   "defense": "sbb_e4K24",
+   "n_games": 5,
+   "AP_mean": 0.6611193743518683,
+   "AUC_mean": 0.7376371882086168,
+   "meets_AP_target": 4
+  },
+  {
+   "defense": "sbb_s34K24",
+   "n_games": 5,
+   "AP_mean": 0.6271992226784413,
+   "AUC_mean": 0.7302721088435373,
+   "meets_AP_target": 2
+  },
+  {
+   "defense": "sbb_s50K24",
+   "n_games": 5,
+   "AP_mean": 0.710820208957058,
+   "AUC_mean": 0.8094149659863945,
+   "meets_AP_target": 5
+  }
+ ]
+}

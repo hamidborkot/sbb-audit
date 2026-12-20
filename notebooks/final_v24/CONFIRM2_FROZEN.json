@@ -1,0 +1,51 @@
+{
+ "created": "2026-12-10 17:19",
+ "seeds": [
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "K": 24,
+ "T": 6,
+ "rule": "per corpus and family: the constraint-BINDING member with the lowest mean AUC over seeds 1-13 whose mean AP >= 0.85 x AP_ref(dev 1-8); SBB pick restricted to side-condition-admissible {e4,s34}; s25 reported separately as a stress arm; analysis = signed step frontier over [0.80,0.85] x AP_ref with 2-point baselines {reference, family pick} vs {SBB pick}; games where the SBB pick misses tau are infeasible and counted; no other analysis, no extra seeds, no stopping rule",
+ "selection": {
+  "r4.2": {
+   "apref_dev": 0.7397293274157025,
+   "tau": 0.6287699283033471,
+   "reference": "nbr2reg",
+   "capacity": "nbcL4",
+   "poscap": "nbr2regcap4",
+   "rounds": "nbcT75",
+   "count": "ctbc12",
+   "distinct": "ctbd18",
+   "sbb": "sbbe4",
+   "sbb_stress": "sbbs25"
+  },
+  "r5.2": {
+   "apref_dev": 0.7263314564943788,
+   "tau": 0.617381738020222,
+   "reference": "nbr2reg",
+   "capacity": "nbcL4",
+   "poscap": "nbr2regcap1",
+   "rounds": "nbcT50",
+   "count": "ctbc04",
+   "distinct": "ctbd36",
+   "sbb": "sbbs34",
+   "sbb_stress": "sbbs25"
+  },
+  "lanl": {
+   "apref_dev": 0.10760565231065417,
+   "tau": 0.09146480446405604,
+   "reference": "nbr2reg",
+   "capacity": "nbcL4M200",
+   "poscap": null,
+   "rounds": "nbcT50",
+   "count": null,
+   "distinct": "ctbd96",
+   "sbb": "sbbs34",
+   "sbb_stress": "sbbs25"
+  }
+ }
+}

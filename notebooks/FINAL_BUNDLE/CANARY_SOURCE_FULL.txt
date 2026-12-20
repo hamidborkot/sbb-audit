@@ -1,0 +1,108 @@
+##### canary_cell
+def canary_cell(d, defense, m, k, kind, draw, K, T, B, cache_dir, seed=0):
+    X, y, emp, is_ins = d["X"], d["y"], d["emp"], d["is_ins"]; n_emp = len(is_ins); s0 = seed * 100 + draw
+    X2, yc, idx, pick = make_canary(X, y, emp, is_ins, m, k, kind, s0)
+    tok = hashlib.sha256(json.dumps([defense, d["info"]["sha256"], m, k, kind, draw, K, T, seed, VERSION, HB_BASE, HB_R2]).encode()).hexdigest()[:16]
+    g = run_game(X2, yc, emp, make_fitter(defense), s0, K, T, "employee", n_emp, Path(cache_dir) / f"{defense}_{kind}_m{m}_k{k}_d{draw}.npz", tok)
+    llr, M = llr_scores(g, yc, emp); s, mm = llr[:, idx].ravel(), M[:, idx].ravel()
+    row = dict(defense=defense, kind=kind, m=m, k=k, draw=draw, canary_win_auc=auc(s, mm), canary_win_tpr1=tpr_at_fpr(s, mm))
+    S = employee_scores(llr, emp, n_emp); se = S[:, pick].ravel(); me = g["Dt"][:, pick].ravel(); ee = np.tile(pick, S.shape[0])
+    row["canary_emp_auc"] = auc(se, me); row["canary_emp_tpr1"] = tpr_at_fpr(se, me)
+    row["canary_emp_ci_lo"], row["canary_emp_ci_hi"] = boot_ci(se, me, ee, auc, B, seed)
+    Mt = g["Dt"][:, emp]; excl = np.isin(emp, pick); ap = [ap_fn(g["dec_t"][t][~Mt[t] & ~excl], y[~Mt[t] & ~excl].astype(bool)) for t in range(len(Mt))]
+    row["AP_out_natural_excl_canary_emps"] = float(np.nanmean(ap)); row["_se"], row["_me"], row["_ee"] = se, me, ee
+    return row
+
+
+##### run_game
+def run_game(X, y_train, emp, fitter, seed, K, T, unit="employee", n_emp=None, cache=None, token="", infl=False, fitter_t=None):
+    if cache is not None and Path(cache).exists():
+        z = np.load(cache, allow_pickle=False)
+        if str(z["token"]) == token: return {k: z[k] for k in z.files}
+    rng = np.random.default_rng(seed); n_emp = int(emp.max() + 1) if n_emp is None else n_emp; ncol = n_emp if unit == "employee" else len(y_train); t0 = time.time()
+    Ds, Dt = balanced_design(ncol, K, rng), balanced_design(ncol, T, rng); rows = (lambda D, k: D[k][emp]) if unit == "employee" else (lambda D, k: D[k])
+    dec_s = np.stack([fitter(X, y_train, emp, rows(Ds, k), seed * 1000 + k).decision_function(X) for k in range(K)]).astype(np.float32)
+    dec_t, I_t = [], {k: [] for k in ("I", "maxshare", "eci", "struct")}
+    for k in range(T):
+        m = (fitter_t or fitter)(X, y_train, emp, rows(Dt, k), seed * 1000 + 500 + k); dec_t.append(m.decision_function(X))
+        if infl and hasattr(m, "influence"):
+            o = m.influence(n_emp)
+            for kk in I_t: I_t[kk].append(o[kk])
+    g = dict(Ds=Ds, Dt=Dt, dec_s=dec_s, dec_t=np.stack(dec_t).astype(np.float32), seed=np.array(seed), token=np.array(token), secs=np.array(time.time() - t0))
+    if infl and I_t["I"]:
+        for kk in I_t: g["infl_" + kk] = np.stack(I_t[kk]).astype(np.float32)
+    if cache is not None:
+        cache = Path(cache); cache.parent.mkdir(parents=True, exist_ok=True); tmp = cache.with_name(cache.stem + ".tmp.npz"); np.savez_compressed(tmp, **g); os.replace(tmp, cache)
+    return g
+
+
+##### auc
+def auc(s, m): return float(roc_auc_score(m, s)) if 0 < m.sum() < len(m) else np.nan
+
+
+##### llr_scores
+def llr_scores(g, y, emp):
+    sgn = (2 * y.astype(np.float32) - 1)[None, :]; st_s, st_t = g["dec_s"] * sgn, g["dec_t"] * sgn
+    Din, M = _members(g, y, emp); Dout = ~Din; K = st_s.shape[0]
+    mu_in = (st_s * Din).sum(0) / np.maximum(Din.sum(0), 1); mu_out = (st_s * Dout).sum(0) / np.maximum(Dout.sum(0), 1)
+    res = np.where(Din, st_s - mu_in, st_s - mu_out); half = max(K // 2, 2)
+    sd = np.array([max(float(res[:, y == c].std()) * np.sqrt(half / (half - 1)), 1e-3) if (y == c).any() else 1.0 for c in (0, 1)])[y]
+    return ((st_t - mu_out) ** 2 - (st_t - mu_in) ** 2) / (2 * sd ** 2), M
+
+
+##### tpr_at_fpr
+def tpr_at_fpr(s, m, fpr=0.01):
+    out = s[~m]; return float((s[m] > np.quantile(out, 1 - fpr)).mean()) if m.any() and len(out) else np.nan
+
+
+##### ap_fn
+def ap_fn(s, m): return float(average_precision_score(m, s)) if 0 < m.sum() < len(m) else np.nan
+
+
+##### make_canary
+def make_canary(X, y, emp, is_ins, m, k, kind, seed, shift_sd=2.0):
+    rng = np.random.default_rng(seed); cnt = np.bincount(emp, minlength=len(is_ins)); cand = np.flatnonzero((~is_ins) & (cnt >= k + 3))
+    if len(cand) < m: raise RuntimeError(f"only {len(cand)} eligible ordinary employees for m={m}, k={k}")
+    pick = rng.choice(cand, m, replace=False); yc = y.copy(); X2 = X.copy(); idx = []; ch, sd = signature_channels(X, y)
+    for e in pick:
+        ben = np.flatnonzero((emp == e) & (y == 0)); sel = rng.choice(ben, k, replace=False); yc[sel] = 1; idx.append(sel)
+    idx = np.concatenate(idx)
+    if kind == "L": X2[np.ix_(idx, ch)] += (shift_sd * sd[ch]).astype(np.float32)
+    return X2, yc, idx, pick
+
+
+##### employee_scores
+def employee_scores(llr, emp, n_emp):
+    cnt = np.maximum(np.bincount(emp, minlength=n_emp), 1).astype(np.float64)
+    return np.stack([np.bincount(emp, weights=llr[t], minlength=n_emp) / cnt for t in range(llr.shape[0])])
+
+
+##### boot_ci
+def boot_ci(s, m, e, fn, B=200, seed=0):
+    if not B or B < 20: return (np.nan, np.nan)
+    rng = np.random.default_rng(seed); ue, order, st, en = _blocks(e); vals = []
+    for _ in range(B):
+        pick = rng.integers(0, len(ue), len(ue)); ix = order[np.concatenate([np.arange(st[p], en[p]) for p in pick])]; v = fn(s[ix], m[ix])
+        if np.isfinite(v): vals.append(v)
+    return (float(np.percentile(vals, 2.5)), float(np.percentile(vals, 97.5))) if len(vals) > 20 else (np.nan, np.nan)
+
+
+##### balanced_design
+def balanced_design(n_cols, K, rng):
+    r = np.argsort(np.argsort(rng.random((K, n_cols), dtype=np.float32), axis=0), axis=0); return r < (K // 2)
+
+
+##### _members
+def _members(g, y, emp):
+    win = g["Ds"].shape[1] == len(y); return (g["Ds"], g["Dt"]) if win else (g["Ds"][:, emp], g["Dt"][:, emp])
+
+
+##### signature_channels
+def signature_channels(X, y, k=3):
+    if y.sum() == 0: return np.arange(min(k, X.shape[1])), X.std(0)
+    b = X[y == 0]; sd = b.std(0) + 1e-9; z = np.abs(X[y == 1].mean(0) - b.mean(0)) / sd; return np.argsort(-z)[:k], sd
+
+
+##### _blocks
+def _blocks(e):
+    ue = np.unique(e); order = np.argsort(e, kind="stable"); st = np.searchsorted(e[order], ue); return ue, order, st, np.r_[st[1:], len(e)]

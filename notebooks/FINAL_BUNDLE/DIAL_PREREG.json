@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-08 19:42",
+ "corpus": "r4.2",
+ "seeds": [
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "K": 10,
+ "T": 6,
+ "pos_cap_levels": [
+  5,
+  20,
+  50,
+  150
+ ],
+ "count_arms": [
+  "c15",
+  "c10",
+  "c07"
+ ],
+ "share_arms": [
+  "s50",
+  "s34",
+  "s25"
+ ],
+ "prediction": "As the insider gradient-over-count ratio rises with the positive-window weight, the signed frontier gain of the gradient-share family over the count-share family (both with the unconstrained model as fallback, interval [0.80,0.85]*AP of the unconstrained model in the same game) is non-decreasing in the ratio.",
+ "supported_if": "gain at the highest-ratio level exceeds gain at the lowest-ratio level by >= 0.03 AND Spearman(ratio, gain) > 0 across the 4 levels",
+ "not_supported_if": "otherwise; then the decoupling explanation is dropped and the three-corpus pattern is reported as unexplained"
+}
