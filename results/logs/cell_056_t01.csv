@@ -1,0 +1,9 @@
+Unnamed: 0,release,defense,AP_out,insider_emp_auc,matched_baseline,base_AP_out,base_insider_emp_auc,gain,gain_lo95,seeds,passes
+0,r4.2,sbb_s50,0.7093,0.7615,nb_r2reg_cap4,0.6976,0.8089,0.0474,-0.1236,3.0,False
+1,r4.2,sbb_s34,0.6419,0.7191,nb_r2reg_cap2,0.6439,0.7594,0.0403,-0.0763,3.0,False
+2,r4.2,sbb_s25,0.5947,0.7122,,,,,,,False
+3,r4.2,sbb_s20,0.5424,0.6844,nb_r2reg_cap1,0.5329,0.6236,-0.0608,-0.1441,3.0,False
+4,r4.2,sbb_e4,0.671,0.6684,,,,,,,False
+5,r4.2,sbb_bag50,0.7024,0.8656,nb_r2reg_cap4,0.6976,0.8089,-0.0566,-0.1153,3.0,False
+6,r4.2,sbb_s25_bag50,0.5543,0.6843,,,,,,,False
+7,r4.2,sbb_s25_cap4,0.5506,0.7065,nb_r2reg_cap1,0.5329,0.6236,-0.0829,-0.1589,3.0,False

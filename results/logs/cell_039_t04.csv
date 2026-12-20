@@ -1,0 +1,4 @@
+Unnamed: 0,defense,insider_mean_I,ordinary_mean_I,insider_mean_adv,insider_mean_maxshare
+0,nb_base,55.7262,1.7388,6.0129,0.6759
+1,nb_r2reg,17.8419,0.7756,2.1797,0.3912
+2,nb_r2reg_ecl2,17.082199,0.7787,2.1674,0.3865

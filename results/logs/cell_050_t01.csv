@@ -1,0 +1,61 @@
+Unnamed: 0,block,cumulative_R2,increment,n,release,defense,subset
+0,structure,0.2029,0.2029,70,r4.2,nb_base,insiders
+1,+loss,0.4149,0.2119,70,r4.2,nb_base,insiders
+2,+leverage x resid2,0.443,0.0281,70,r4.2,nb_base,insiders
+3,+influence I,0.5233,0.0804,70,r4.2,nb_base,insiders
+4,+max share,0.5233,0.0,70,r4.2,nb_base,insiders
+0,structure,0.1461,0.1461,930,r4.2,nb_base,ordinary
+1,+loss,0.4676,0.3214,930,r4.2,nb_base,ordinary
+2,+leverage x resid2,0.4856,0.0181,930,r4.2,nb_base,ordinary
+3,+influence I,0.4863,0.0007,930,r4.2,nb_base,ordinary
+4,+max share,0.5431,0.0568,930,r4.2,nb_base,ordinary
+0,structure,0.174,0.174,1000,r4.2,nb_base,all
+1,+loss,0.3055,0.1314,1000,r4.2,nb_base,all
+2,+leverage x resid2,0.3102,0.0047,1000,r4.2,nb_base,all
+3,+influence I,0.4001,0.0899,1000,r4.2,nb_base,all
+4,+max share,0.4797,0.0796,1000,r4.2,nb_base,all
+0,structure,0.1996,0.1996,70,r4.2,nb_r2reg,insiders
+1,+loss,0.202,0.0024,70,r4.2,nb_r2reg,insiders
+2,+leverage x resid2,0.2093,0.0073,70,r4.2,nb_r2reg,insiders
+3,+influence I,0.4785,0.2692,70,r4.2,nb_r2reg,insiders
+4,+max share,0.5534,0.0749,70,r4.2,nb_r2reg,insiders
+0,structure,0.1432,0.1432,930,r4.2,nb_r2reg,ordinary
+1,+loss,0.3125,0.1692,930,r4.2,nb_r2reg,ordinary
+2,+leverage x resid2,0.3195,0.007,930,r4.2,nb_r2reg,ordinary
+3,+influence I,0.3421,0.0226,930,r4.2,nb_r2reg,ordinary
+4,+max share,0.5872,0.2451,930,r4.2,nb_r2reg,ordinary
+0,structure,0.211,0.211,1000,r4.2,nb_r2reg,all
+1,+loss,0.2343,0.0233,1000,r4.2,nb_r2reg,all
+2,+leverage x resid2,0.2357,0.0013,1000,r4.2,nb_r2reg,all
+3,+influence I,0.3287,0.0931,1000,r4.2,nb_r2reg,all
+4,+max share,0.5507,0.222,1000,r4.2,nb_r2reg,all
+0,structure,0.3431,0.3431,99,r5.2,nb_base,insiders
+1,+loss,0.3603,0.0172,99,r5.2,nb_base,insiders
+2,+leverage x resid2,0.3607,0.0004,99,r5.2,nb_base,insiders
+3,+influence I,0.4016,0.0409,99,r5.2,nb_base,insiders
+4,+max share,0.4198,0.0182,99,r5.2,nb_base,insiders
+0,structure,0.0842,0.0842,1901,r5.2,nb_base,ordinary
+1,+loss,0.2464,0.1621,1901,r5.2,nb_base,ordinary
+2,+leverage x resid2,0.2743,0.0279,1901,r5.2,nb_base,ordinary
+3,+influence I,0.3101,0.0358,1901,r5.2,nb_base,ordinary
+4,+max share,0.4741,0.164,1901,r5.2,nb_base,ordinary
+0,structure,0.2434,0.2434,2000,r5.2,nb_base,all
+1,+loss,0.4034,0.16,2000,r5.2,nb_base,all
+2,+leverage x resid2,0.4091,0.0057,2000,r5.2,nb_base,all
+3,+influence I,0.4324,0.0232,2000,r5.2,nb_base,all
+4,+max share,0.4613,0.0289,2000,r5.2,nb_base,all
+0,structure,0.2977,0.2977,99,r5.2,nb_r2reg,insiders
+1,+loss,0.3247,0.027,99,r5.2,nb_r2reg,insiders
+2,+leverage x resid2,0.4181,0.0934,99,r5.2,nb_r2reg,insiders
+3,+influence I,0.5863,0.1682,99,r5.2,nb_r2reg,insiders
+4,+max share,0.6081,0.0218,99,r5.2,nb_r2reg,insiders
+0,structure,0.0543,0.0543,1901,r5.2,nb_r2reg,ordinary
+1,+loss,0.1147,0.0604,1901,r5.2,nb_r2reg,ordinary
+2,+leverage x resid2,0.1157,0.0009,1901,r5.2,nb_r2reg,ordinary
+3,+influence I,0.1526,0.0369,1901,r5.2,nb_r2reg,ordinary
+4,+max share,0.2503,0.0977,1901,r5.2,nb_r2reg,ordinary
+0,structure,0.2382,0.2382,2000,r5.2,nb_r2reg,all
+1,+loss,0.2835,0.0453,2000,r5.2,nb_r2reg,all
+2,+leverage x resid2,0.3353,0.0518,2000,r5.2,nb_r2reg,all
+3,+influence I,0.3598,0.0245,2000,r5.2,nb_r2reg,all
+4,+max share,0.5611,0.2012,2000,r5.2,nb_r2reg,all

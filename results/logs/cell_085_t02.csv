@@ -1,0 +1,13 @@
+Unnamed: 0_level_0 defense,AP_out Unnamed: 1_level_1,insider_emp_auc Unnamed: 2_level_1
+nb_r2reg,0.7283,0.8355
+nb_r2reg_cap1,0.6585,0.6703
+nb_r2reg_cap2,0.6933,0.7507
+nb_r2reg_cap4,0.7174,0.7965
+nbc_L4,0.6798,0.7326
+nbc_L4_M200,0.6694,0.7361
+nbc_M200,0.7187,0.8409
+sbb_e4,0.7069,0.7266
+sbb_e6,0.681,0.6877
+sbb_e8,0.6617,0.6685
+sbb_s25,0.6642,0.6467
+sbb_s34,0.688,0.6864

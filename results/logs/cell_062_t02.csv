@@ -1,0 +1,4 @@
+Unnamed: 0,release,defense,seeds,skipped,gain,gain_lo95,p,passes
+0,r5.2,sbb_s34,5,0,0.0515,0.021,0.0611,True
+1,r5.2,sbb_e4,5,0,0.05,-0.0072,0.1933,False
+2,r5.2,sbb_s25,3,2,0.0644,-0.0808,0.2076,False

@@ -1,0 +1,7 @@
+Unnamed: 0,release,defense,seeds,skipped,gain,gain_lo95,p,passes,AP_out,insider_emp_auc
+0,lanl,sbb_e2,3,0,0.0042,-0.0677,0.8684,False,0.1151,0.9516
+1,lanl,sbb_e3,3,0,0.0191,-0.0483,0.7211,False,0.1154,0.9361
+2,lanl,sbb_e4,3,0,0.0703,0.0296,0.0254,True,0.1076,0.8779
+3,lanl,sbb_e6,3,0,0.1111,0.0765,0.0049,True,0.1119,0.8553
+4,lanl,sbb_e8,3,0,0.1348,0.0391,0.0211,True,0.1121,0.8306
+5,lanl,sbb_e12,2,1,0.3476,0.2404,0.0085,True,0.0899,0.5577

@@ -1,0 +1,19 @@
+Unnamed: 0,release,frontier,defense,seeds,skipped,gain,gain_lo95,p,passes
+0,r4.2,caps + capacity,sbb_e4,5,0,0.0574,0.0349,0.014,True
+1,r4.2,caps + capacity,sbb_s34,5,0,0.0392,0.0016,0.2664,True
+2,r4.2,caps + capacity,sbb_s25,4,1,-0.0081,-0.0619,0.9454,False
+3,r5.2,caps + capacity,sbb_e4,5,0,0.0445,-0.0057,0.2339,False
+4,r5.2,caps + capacity,sbb_s34,5,0,0.0475,0.0111,0.1269,True
+5,r5.2,caps + capacity,sbb_s25,3,2,0.052,-0.0223,0.1653,False
+6,lanl,caps + capacity,sbb_e4,3,2,0.0087,-0.0134,0.9732,False
+7,lanl,caps + capacity,sbb_s34,3,2,0.0421,-0.0484,0.3119,False
+8,lanl,caps + capacity,sbb_s25,5,0,0.1927,0.123,0.0015,True
+9,r4.2,capacity only,sbb_e4,2,3,0.0452,-0.0679,0.1688,False
+10,r4.2,capacity only,sbb_s34,0,5,,,,False
+11,r4.2,capacity only,sbb_s25,0,5,,,,False
+12,r5.2,capacity only,sbb_e4,5,0,0.0655,0.0092,0.0775,True
+13,r5.2,capacity only,sbb_s34,5,0,0.0633,0.023,0.0417,True
+14,r5.2,capacity only,sbb_s25,0,5,,,,False
+15,lanl,capacity only,sbb_e4,0,5,,,,False
+16,lanl,capacity only,sbb_s34,0,5,,,,False
+17,lanl,capacity only,sbb_s25,0,5,,,,False

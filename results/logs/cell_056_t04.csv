@@ -1,0 +1,22 @@
+Unnamed: 0,release,defense,AP_out,insider_emp_auc,on_pareto_front
+15,r5.2,sbb_s20,0.6479,0.6141,True
+16,r5.2,sbb_s25,0.6595,0.6352,True
+2,r5.2,nb_r2reg_cap1,0.6552,0.6703,False
+18,r5.2,sbb_s25_cap4,0.6699,0.6743,True
+17,r5.2,sbb_s25_bag50,0.5993,0.6752,False
+19,r5.2,sbb_s34,0.6825,0.7094,True
+20,r5.2,sbb_s50,0.7025,0.7326,True
+14,r5.2,sbb_e4,0.6944,0.7345,False
+3,r5.2,nb_r2reg_cap2,0.677,0.7411,False
+4,r5.2,nb_r2reg_cap4,0.7047,0.7972,True
+6,r5.2,nb_r2reg_ecgb5,0.7195,0.8129,True
+7,r5.2,nb_r2reg_ecl1,0.7131,0.8274,False
+8,r5.2,nb_r2reg_ecl2,0.72,0.8385,True
+9,r5.2,nb_r2reg_ecl4,0.7198,0.8412,False
+5,r5.2,nb_r2reg_ecgb25,0.7172,0.8449,False
+1,r5.2,nb_r2reg,0.7231,0.8468,True
+11,r5.2,nb_r2reg_wt10,0.7192,0.8484,False
+12,r5.2,nb_r2reg_wt5,0.7225,0.8497,False
+10,r5.2,nb_r2reg_ecl8,0.7228,0.852,False
+13,r5.2,sbb_bag50,0.6486,0.8673,False
+0,r5.2,nb_base,0.76,0.9292,True

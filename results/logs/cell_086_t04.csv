@@ -1,0 +1,7 @@
+policy defense,alerts@0.001 Unnamed: 1_level_1,alerts@0.01 Unnamed: 2_level_1,clamp@0.001 Unnamed: 3_level_1,clamp@0.01 Unnamed: 4_level_1,clamp@0.02 Unnamed: 5_level_1,scores Unnamed: 6_level_1,"tiers@0.01,0.001 Unnamed: 7_level_1"
+hgb_base,1.0,0.986,0.99,0.952,0.934,1.0,1.0
+hgb_r2reg,1.0,1.0,0.986,0.95,0.929,1.0,1.0
+nb_base,1.0,0.998,0.975,0.959,0.948,1.0,1.0
+nb_r2reg,1.0,1.0,1.0,1.0,0.992,1.0,1.0
+sbb_e4,0.5,0.5,0.651,0.651,0.651,0.651,0.5
+sbb_e8,0.5,0.5,0.651,0.651,0.651,0.651,0.5

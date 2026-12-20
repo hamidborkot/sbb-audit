@@ -1,0 +1,7 @@
+Unnamed: 0_level_0 policy defense,insider_emp_auc alerts@0.001 Unnamed: 1_level_2,insider_emp_auc alerts@0.01 Unnamed: 2_level_2,insider_emp_auc clamp@0.001 Unnamed: 3_level_2,insider_emp_auc clamp@0.01 Unnamed: 4_level_2,insider_emp_auc clamp@0.02 Unnamed: 5_level_2,insider_emp_auc scores Unnamed: 6_level_2,"insider_emp_auc tiers@0.01,0.001 Unnamed: 7_level_2",AP_out alerts@0.001 Unnamed: 8_level_2,AP_out alerts@0.01 Unnamed: 9_level_2,AP_out clamp@0.001 Unnamed: 10_level_2,AP_out clamp@0.01 Unnamed: 11_level_2,AP_out clamp@0.02 Unnamed: 12_level_2,AP_out scores Unnamed: 13_level_2,"AP_out tiers@0.01,0.001 Unnamed: 14_level_2"
+hgb_base,1.0,0.986,0.99,0.952,0.934,1.0,1.0,0.0,0.0,0.001,0.001,0.001,0.001,0.0
+hgb_r2reg,1.0,1.0,0.986,0.95,0.929,1.0,1.0,0.0,0.0,0.001,0.001,0.001,0.001,0.0
+nb_base,1.0,0.998,0.975,0.959,0.948,1.0,1.0,0.0,0.0,0.001,0.001,0.001,0.003,0.0
+nb_r2reg,1.0,1.0,1.0,1.0,0.992,1.0,1.0,0.0,0.0,0.001,0.001,0.001,0.001,0.0
+sbb_e4,0.5,0.5,0.651,0.651,0.651,0.651,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sbb_e8,0.5,0.5,0.651,0.651,0.651,0.651,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0

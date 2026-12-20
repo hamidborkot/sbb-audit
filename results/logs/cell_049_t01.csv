@@ -1,0 +1,25 @@
+Unnamed: 0_level_0 release,Unnamed: 1_level_0 target,Unnamed: 2_level_0 attack,insider_emp_auc Unnamed: 3_level_1,insider_emp_tpr1 Unnamed: 4_level_1,insider_window_auc Unnamed: 5_level_1
+r4.2,hgb_r2reg,matched_shadows,0.8156,0.1702,0.8612
+r4.2,hgb_r2reg,undefended_shadows,0.5482,0.0619,0.8103
+r4.2,hgb_r2reg_cap2,matched_shadows,0.7151,0.0833,0.7332
+r4.2,hgb_r2reg_cap2,undefended_shadows,0.5611,0.056,0.6973
+r4.2,hgb_r2reg_cap4,matched_shadows,0.7728,0.0976,0.7964
+r4.2,hgb_r2reg_cap4,undefended_shadows,0.5543,0.056,0.7531
+r4.2,nb_r2reg,matched_shadows,0.8644,0.1349,0.8713
+r4.2,nb_r2reg,undefended_shadows,0.5689,0.0603,0.8268
+r4.2,nb_r2reg_cap2,matched_shadows,0.7594,0.0667,0.7554
+r4.2,nb_r2reg_cap2,undefended_shadows,0.5888,0.0508,0.7122
+r4.2,nb_r2reg_cap4,matched_shadows,0.8089,0.0857,0.8204
+r4.2,nb_r2reg_cap4,undefended_shadows,0.5775,0.0476,0.7772
+r5.2,hgb_r2reg,matched_shadows,0.8376,0.1608,0.8549
+r5.2,hgb_r2reg,undefended_shadows,0.5622,0.0581,0.7467
+r5.2,hgb_r2reg_cap2,matched_shadows,0.7378,0.0892,0.7446
+r5.2,hgb_r2reg_cap2,undefended_shadows,0.5778,0.0455,0.6367
+r5.2,hgb_r2reg_cap4,matched_shadows,0.7845,0.0926,0.8104
+r5.2,hgb_r2reg_cap4,undefended_shadows,0.5708,0.0513,0.6942
+r5.2,nb_r2reg,matched_shadows,0.8468,0.1975,0.8609
+r5.2,nb_r2reg,undefended_shadows,0.5809,0.0505,0.7759
+r5.2,nb_r2reg_cap2,matched_shadows,0.7411,0.0943,0.724
+r5.2,nb_r2reg_cap2,undefended_shadows,0.6134,0.064,0.6484
+r5.2,nb_r2reg_cap4,matched_shadows,0.7972,0.1021,0.8017
+r5.2,nb_r2reg_cap4,undefended_shadows,0.5933,0.0774,0.7111

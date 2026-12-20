@@ -1,0 +1,4 @@
+Unnamed: 0,frontier,defense,corpora,mean_gain,min_gain,z_combined,p_combined,corpora_passing,p_holm
+0,capacity only,sbb_e4,2,0.0553,0.0452,1.6839,0.0461,1,0.0834
+1,capacity only,sbb_s25,0,,,,,0,
+2,capacity only,sbb_s34,1,0.0633,0.0633,1.7316,0.0417,1,0.0834
