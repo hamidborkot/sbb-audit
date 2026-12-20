@@ -1,0 +1,14 @@
+Unnamed: 0,paper,cert_release,audit_unit,dp_used,verified_from_full_text
+0,Alrawili & Allafi (IJAIML),CERT v6.2-inspired synthetic subset (400 users...,pooled,yes,False
+1,arXiv 2607.08092,CERT r6.2 + NSL-KDD + MIMIC,aggregate,yes,False
+2,PrivGITD (IEEE IoTJ),CERT r6.2,TO VERIFY,yes,False
+3,FedITD / FedAT,"r4.2, r5.2 (FedAT also r6.2)",none,no,False
+4,LAN (IEEE TIFS),"r4.2, r5.2",none,no,False
+5,GMFITD (IEEE TIFS),"r4.2, r6.2",none,no,False
+6,DD-GCN (IEEE TIFS),"r4.2, r6.2",none,no,False
+7,ISFL-AE (IEEE TIFS),"r4.2, r6.2",none,no,False
+8,DMFI (ICDM),"r4.2, r5.2",none,no,False
+9,Le et al. (IEEE TNSM),"r5.2, r6.2",none,no,False
+10,CRD (MDPI Computers),r6.2,none,no,False
+11,THIS WORK (r4.2),r4.2,employee,no,True
+12,THIS WORK (r5.2),r5.2,employee,no,True

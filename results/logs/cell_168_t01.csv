@@ -1,0 +1,12 @@
+Unnamed: 0,check,passed,detail
+0,8 seeds for headline+capacity on every corpus,True,"27/27 (corpus, defense) cells complete; gaps: []"
+1,negative control at chance (>= 95% of values i...,True,[source: frontier/summary tables] r4.2: 1.000 ...
+2,r6.2 pooled AUC at/below the Corollary-1 ceili...,True,max pooled 0.5020 <= ceiling 0.50009+0.01
+3,"C1 contrast: pooled <= 0.56, insider >= 0.90, ...",True,"max pooled 0.550, min insider 0.920, min contr..."
+4,Prop 1 residual < 1e-9 on every corpus,True,max 5.20e-18
+5,"G2 (nb_r2reg, TRUE leverage): delta R2 >= 0.05...",True,"{'r4.2': True, 'r5.2': True, 'lanl': True}"
+6,"G1 dose-response formal (gap >= 0.10, t-CI > 0...",True,"{'lanl': True, 'r4.2': True, 'r5.2': True}"
+7,frontier primary family: all lo95 > 0 on every...,True,"[{'new': 'sbb_e4', 'mean_auc_reduction': 0.035..."
+8,sbb_e4 per-scenario side condition (max recall...,True,max drop 0.050
+9,adaptive attacker claws back <= 0.02 AUC again...,True,max gain 0.011
+10,E9 literature table (INFORMATIONAL - manual re...,False,54 cells still TO VERIFY

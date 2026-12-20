@@ -1,0 +1,4 @@
+Unnamed: 0,prevalence,simulated_worst_case_auc,se,ceiling_formula,within_3se
+0,0.05,0.54873,0.00031,0.54875,True
+1,0.01,0.5102,0.00029,0.50995,True
+2,0.005,0.50465,0.00024,0.50499,True

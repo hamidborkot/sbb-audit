@@ -1,0 +1,16 @@
+Unnamed: 0,n,dMSE_mean,dMSE_sd_over_repeats,rel_gain_mean,rank,release,mechanism,scope
+0,70,3.1099,0.2494,0.5529,False,r4.2,i,insiders
+1,70,0.053,0.0035,0.5928,True,r4.2,i,insiders
+2,70,2.1086,0.2546,0.3745,False,r4.2,maxshare,insiders
+3,70,0.0639,0.0041,0.715,True,r4.2,maxshare,insiders
+4,1000,0.3501,0.0159,0.4353,False,r4.2,i,all employees
+5,99,6.571,0.8633,0.4703,False,r5.2,i,insiders
+6,99,0.0266,0.0018,0.568,True,r5.2,i,insiders
+7,99,4.4328,0.5856,0.3173,False,r5.2,maxshare,insiders
+8,99,0.0249,0.0017,0.5326,True,r5.2,maxshare,insiders
+9,2000,0.465,0.0254,0.4742,False,r5.2,i,all employees
+10,87,0.9686,0.5663,0.1031,False,lanl,i,insiders
+11,87,0.0429,0.0038,0.5,True,lanl,i,insiders
+12,87,1.3882,0.3574,0.1481,False,lanl,maxshare,insiders
+13,87,0.0394,0.0034,0.4588,True,lanl,maxshare,insiders
+14,10385,0.0435,0.008,0.2517,False,lanl,i,all employees

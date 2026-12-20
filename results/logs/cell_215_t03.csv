@@ -1,0 +1,7 @@
+Unnamed: 0,release,model,n_trees,root_only_trees,root_only_frac,effective_split_trees,max_leaf_share,cap,secs
+0,r4.2,sbb_e4,200,151,0.755,49,0.434601,,4.0
+1,r4.2,sbb_s34,200,141,0.705,59,0.339788,0.34,4.0
+2,r5.2,sbb_e4,200,128,0.64,72,0.462908,,8.4
+3,r5.2,sbb_s34,200,168,0.84,32,0.338908,0.34,8.6
+4,lanl,sbb_e4,200,148,0.74,52,0.481839,,13.6
+5,lanl,sbb_s34,200,135,0.675,65,0.33983,0.34,14.0

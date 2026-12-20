@@ -1,0 +1,12 @@
+Unnamed: 0,check,passed,detail
+0,8 seeds for headline + capacity baselines on e...,True,27/27 complete; gaps: []
+1,negative control at chance (>= 95% of games in...,True,r4.2: 1.000 of 168; r5.2: 1.000 of 168; lanl: ...
+2,r6.2 pooled AUC found,False,no pooled scope in the r6.2 long files; read i...
+3,Prop 1 identity residual < 1e-9 on every corpus,True,max 5.20e-18
+4,"G2 (nb_r2reg, TRUE leverage): delta R2 >= 0.05...",True,"{'r4.2': True, 'r5.2': True, 'lanl': True}"
+5,"G1 formal (gap >= 0.10, t-interval > 0) on >= ...",True,"{'lanl': True, 'r4.2': True, 'r5.2': True}"
+6,frontier primary family: lo95 > 0 on every cor...,True,"[{'new': 'sbb_e4', 'mean_auc_reduction': 0.035..."
+7,sbb_e4 side condition (max recall drop <= 0.15),True,max drop 0.050
+8,adaptive attacker claws back <= 0.02 AUC again...,True,max 0.011
+9,"F2 real-data bound check (0 violations, ratio ...",True,8 rows
+10,E9 literature table (INFORMATIONAL - manual fu...,False,54 cells still TO VERIFY

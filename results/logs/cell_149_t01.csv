@@ -1,0 +1,19 @@
+Unnamed: 0,release,defense,kind,draws,gap_mean,gap_min_draw,all_draws_ge_0p10,saturated
+0,lanl,hgb_base,L,3,0.3189,0.2303,True,False
+1,lanl,hgb_base,U,3,0.0006,0.0002,False,True
+2,lanl,hgb_r2reg,L,3,0.2874,0.2565,True,False
+3,lanl,hgb_r2reg,U,3,0.0553,0.047,False,False
+4,lanl,nb_r2reg,L,3,0.3661,0.3438,True,False
+5,lanl,sbb_e4,L,3,0.3165,0.2387,True,False
+6,r4.2,hgb_base,L,3,0.3273,0.2136,True,False
+7,r4.2,hgb_base,U,3,0.0619,0.0564,False,False
+8,r4.2,hgb_r2reg,L,3,0.3467,0.2894,True,False
+9,r4.2,hgb_r2reg,U,3,0.2162,0.2089,True,False
+10,r4.2,nb_r2reg,L,3,0.3453,0.2747,True,False
+11,r4.2,sbb_e4,L,3,0.252,0.1696,True,False
+12,r5.2,hgb_base,L,3,0.1419,0.1344,True,False
+13,r5.2,hgb_base,U,3,0.0642,0.0563,False,False
+14,r5.2,hgb_r2reg,L,3,0.2246,0.1954,True,False
+15,r5.2,hgb_r2reg,U,3,0.2909,0.282,True,False
+16,r5.2,nb_r2reg,L,3,0.2617,0.22,True,False
+17,r5.2,sbb_e4,L,3,0.1577,0.0513,False,False

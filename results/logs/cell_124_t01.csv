@@ -1,0 +1,10 @@
+Unnamed: 0,release,defense,train_s,infer_us_per_window,shadows,targets,audit_cost_min,audit_cost_K24_min
+0,r4.2,hgb_r2reg,3.32,2.11,12,8,1.11,1.77
+1,r4.2,nb_r2reg,12.18,3.6,10,6,3.25,6.09
+2,r4.2,sbb_e4,6.96,1.58,10,6,1.86,3.48
+3,r5.2,hgb_r2reg,4.84,1.71,12,8,1.61,2.58
+4,r5.2,nb_r2reg,18.81,3.41,10,6,5.02,9.4
+5,r5.2,sbb_e4,17.2,2.4,10,6,4.59,8.6
+6,lanl,hgb_r2reg,6.2,1.93,12,8,2.07,3.3
+7,lanl,nb_r2reg,29.04,5.49,10,6,7.74,14.52
+8,lanl,sbb_e4,30.33,5.35,10,6,8.09,15.16

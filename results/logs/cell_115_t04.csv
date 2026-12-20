@@ -1,0 +1,37 @@
+Unnamed: 0,release,target,attacker,seeds,benefit_vs_nb_r2reg,lo95,passes_0p02
+0,r4.2,sbb_e4,matched (worst case),8,0.1517,0.1128,True
+1,r4.2,sbb_e4,wrong config,8,0.0935,0.0527,True
+2,r4.2,sbb_e4,any shadow defense,8,0.1289,0.0879,True
+3,r4.2,sbb_s34,matched (worst case),8,0.1423,0.1206,True
+4,r4.2,sbb_s34,wrong config,8,0.092,0.0691,True
+5,r4.2,sbb_s34,any shadow defense,8,0.1393,0.121,True
+6,r4.2,sbb_s25,matched (worst case),8,0.1416,0.1214,True
+7,r4.2,sbb_s25,wrong config,8,0.0786,0.0585,True
+8,r4.2,sbb_s25,any shadow defense,8,0.1381,0.1193,True
+9,r4.2,sbb_e8,matched (worst case),8,0.159,0.1347,True
+10,r4.2,sbb_e8,wrong config,8,0.078,0.048,True
+11,r4.2,sbb_e8,any shadow defense,8,0.1484,0.1215,True
+12,r5.2,sbb_e4,matched (worst case),8,0.1102,0.0881,True
+13,r5.2,sbb_e4,wrong config,8,0.0548,0.0378,True
+14,r5.2,sbb_e4,any shadow defense,8,0.1046,0.089,True
+15,r5.2,sbb_s34,matched (worst case),8,0.1447,0.1252,True
+16,r5.2,sbb_s34,wrong config,8,0.0572,0.039,True
+17,r5.2,sbb_s34,any shadow defense,8,0.141,0.1241,True
+18,r5.2,sbb_s25,matched (worst case),8,0.1974,0.1779,True
+19,r5.2,sbb_s25,wrong config,8,0.087,0.0685,True
+20,r5.2,sbb_s25,any shadow defense,8,0.1891,0.1751,True
+21,r5.2,sbb_e8,matched (worst case),8,0.1882,0.159,True
+22,r5.2,sbb_e8,wrong config,8,0.0773,0.066,True
+23,r5.2,sbb_e8,any shadow defense,8,0.177,0.1609,True
+24,lanl,sbb_e4,matched (worst case),8,0.0886,0.0699,True
+25,lanl,sbb_e4,wrong config,8,0.1112,0.0883,True
+26,lanl,sbb_e4,any shadow defense,8,0.0861,0.0683,True
+27,lanl,sbb_s34,matched (worst case),8,0.1238,0.0915,True
+28,lanl,sbb_s34,wrong config,8,0.1301,0.1026,True
+29,lanl,sbb_s34,any shadow defense,8,0.1117,0.0855,True
+30,lanl,sbb_s25,matched (worst case),8,0.2734,0.2223,True
+31,lanl,sbb_s25,wrong config,8,0.2101,0.1875,True
+32,lanl,sbb_s25,any shadow defense,8,0.2073,0.1818,True
+33,lanl,sbb_e8,matched (worst case),8,0.1688,0.1191,True
+34,lanl,sbb_e8,wrong config,8,0.2093,0.1684,True
+35,lanl,sbb_e8,any shadow defense,8,0.1561,0.131,True

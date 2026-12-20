@@ -1,0 +1,9 @@
+Unnamed: 0,baseline,new,corpora,mean_auc_reduction,min_corpus_reduction,stouffer_p,corpora_with_lo95_above_0
+0,all_baselines,sbb_all,3,0.0722,0.0332,0.0,3
+1,all_baselines,sbb_e4,3,0.0239,0.0182,0.0,3
+2,all_baselines,sbb_headline,3,0.0397,0.0291,0.0,3
+3,all_baselines,sbb_s34,3,0.0275,0.0152,0.0,3
+4,capacity_only,sbb_all,3,0.0701,0.0506,0.0,3
+5,capacity_only,sbb_e4,3,0.0352,0.0169,0.0,3
+6,capacity_only,sbb_headline,3,0.0502,0.0456,0.0,3
+7,capacity_only,sbb_s34,3,0.0325,0.0238,0.0,3

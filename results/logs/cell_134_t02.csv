@@ -1,0 +1,5 @@
+Unnamed: 0,release,defense,n,delta_R2,delta_lo,delta_hi
+0,r4.2,nb_base,70,0.0804,0.0155,0.214
+9,r4.2,nb_r2reg,70,0.2692,0.1783,0.4157
+18,r5.2,nb_base,99,0.0409,0.0104,0.1239
+27,r5.2,nb_r2reg,99,0.1682,0.0823,0.2422

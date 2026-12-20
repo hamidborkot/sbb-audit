@@ -1,0 +1,10 @@
+Unnamed: 0,release,config,AP_out,insider_auc,dominates
+0,r4.2,sbb_e4,0.6661,0.6979,"sbb_s34, sbb_s25"
+1,r4.2,sbb_s34,0.6239,0.7074,sbb_s25
+2,r4.2,sbb_s25,0.5547,0.7081,none
+3,r5.2,sbb_e4,0.7022,0.7295,nbc_L4
+4,r5.2,sbb_s34,0.6859,0.6951,nbc_L4
+5,r5.2,sbb_s25,0.6624,0.6424,"nb_r2reg_cap1, sbb_e8"
+6,lanl,sbb_e4,0.109,0.8944,nb_r2reg
+7,lanl,sbb_s34,0.1135,0.8591,"nb_base, nb_r2reg, nb_r2reg_cap1, sbb_e4"
+8,lanl,sbb_s25,0.0974,0.7095,nb_r2reg_cap1

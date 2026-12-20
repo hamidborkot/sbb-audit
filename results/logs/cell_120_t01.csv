@@ -1,0 +1,9 @@
+Unnamed: 0,paper,venue_year,CERT_release,label_construction,split_type,scenario_coverage,privacy_claim,audit_unit,DP_used,reported_metric,reported_value,status
+0,THIS WORK (measured),r4.2,r4.2,"official answer key, 14-day windows",employee-disjoint vs random-window,all scenarios,none,employee,no,AP,0.855 vs 0.982 (random-window inflation +0.126),measured
+1,THIS WORK (measured),r5.2,r5.2,"official answer key, 14-day windows",employee-disjoint vs random-window,all scenarios,none,employee,no,AP,0.842 vs 0.964 (random-window inflation +0.122),measured
+2,Alrawili & Allafi,IJAIML (SvedbergOpen) 2026,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,unread
+3,Ye et al.,Scientific Reports 2025,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,unread
+4,Privacy-preserving FL for insider threat detec...,Springer 10.1007/978-3-032-30005-8_26 (2026),TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,unread
+5,Privacy-aware FL for insider threat detection,IEEE 11352913,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,unread
+6,ISFL-AE (Kim & Kim),"IEEE TIFS vol. 21, 2026",TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,unread
+7,Le et al.,IEEE TNSM 2020,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,TO VERIFY,unread

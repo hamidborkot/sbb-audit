@@ -1,0 +1,13 @@
+Unnamed: 0,release,baselines,new,lo,hi,n_games,signed_gain,ci_lo,ci_hi,n_positive,union_gain_menu_expansion,note
+0,r4.2,capacity_only,e4,0.5918,0.6317,8.0,0.0701,0.0415,0.0988,8.0,0.0701,
+1,r4.2,capacity_only,envelope,0.5918,0.6317,8.0,0.0776,0.0544,0.1018,8.0,0.0776,
+2,r4.2,all_baselines,e4,0.5918,0.6317,8.0,0.0549,0.0279,0.0804,7.0,0.0569,
+3,r4.2,all_baselines,envelope,0.5918,0.6317,8.0,0.0624,0.0411,0.0831,8.0,0.0636,
+4,r5.2,capacity_only,e4,0.5811,0.6816,8.0,0.0058,-0.0139,0.0246,5.0,0.018,
+5,r5.2,capacity_only,envelope,0.5811,0.6816,8.0,0.0435,0.0274,0.0606,8.0,0.0435,
+6,r5.2,all_baselines,e4,0.5811,0.6816,8.0,-0.0442,-0.0605,-0.0271,1.0,0.0042,
+7,r5.2,all_baselines,envelope,0.5811,0.6816,8.0,-0.0066,-0.0283,0.0128,5.0,0.0134,
+8,lanl,capacity_only,e4,,,,,,,,,"no mutually feasible interval (lo=0.086, hi=0...."
+9,lanl,capacity_only,envelope,,,,,,,,,"no mutually feasible interval (lo=0.086, hi=0...."
+10,lanl,all_baselines,e4,,,,,,,,,"no mutually feasible interval (lo=0.086, hi=0...."
+11,lanl,all_baselines,envelope,,,,,,,,,"no mutually feasible interval (lo=0.086, hi=0...."

@@ -1,0 +1,5 @@
+Unnamed: 0,release,games,prevalence,auc_ceiling,max_abs_identity_residual,max_abs_common_weight_residual
+0,lanl,41,0.000699,0.500699,0.0,0.0
+1,r4.2,41,0.005532,0.505516,0.0,0.0
+2,r5.2,41,0.005024,0.505012,0.0,0.0
+3,r6.2,12,9e-05,0.50009,0.0,0.0

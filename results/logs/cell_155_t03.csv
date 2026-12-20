@@ -1,0 +1,5 @@
+Unnamed: 0,release,insiders,insiders_in_training_fold,need_2_employees_per_leaf(s=0.5),need_3_employees_per_leaf(s=0.34),need_4_employees_per_leaf(s=0.25),in_release_SBB_detection_AUC,in_release_SBB_detection_AP
+0,r4.2,70,56,True,True,True,0.992736,0.807453
+1,r5.2,99,79,True,True,True,0.989608,0.724682
+2,r6.2,5,4,True,True,True,0.299213,6.7e-05
+3,lanl,87,70,True,True,True,0.960849,0.132345

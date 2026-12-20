@@ -1,0 +1,7 @@
+Unnamed: 0,release,target,matched_auc,strongest_mismatch_auc,strongest_shadow,nb_r2reg_matched_auc,benefit_vs_nb_r2reg,passes_0p02
+0,r4.2,sbb_e4,0.6979,0.7091,nbc_L4,0.8497,0.1406,True
+1,r4.2,sbb_s34,0.7074,0.7074,sbb_s34,0.8497,0.1423,True
+2,r5.2,sbb_e4,0.7295,0.7295,sbb_e4,0.8397,0.1102,True
+3,r5.2,sbb_s34,0.6951,0.6951,sbb_s34,0.8397,0.1447,True
+4,lanl,sbb_e4,0.8944,0.8944,sbb_e4,0.9829,0.0886,True
+5,lanl,sbb_s34,0.8591,0.8614,nbc_L4,0.9829,0.1215,True
