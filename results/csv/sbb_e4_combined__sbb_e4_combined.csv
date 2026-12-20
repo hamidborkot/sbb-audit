@@ -1,0 +1,4 @@
+Unnamed: 0,defense,corpora,mean_gain,min_gain,z_combined,p_combined,corpora_passing,p_holm
+0,sbb_e4,3,0.0595,0.05,3.1727,0.0008,2,0.0023
+1,sbb_s25,3,0.0943,-0.0081,1.3338,0.0911,1,0.0911
+2,sbb_s34,3,0.0628,0.0476,2.3781,0.0087,2,0.0174

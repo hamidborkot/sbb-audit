@@ -1,0 +1,13 @@
+Unnamed: 0_level_0 release,Unnamed: 1_level_0 defense,pooled_obs_auc Unnamed: 2_level_1,mean_per_target_auc Unnamed: 3_level_1,diff Unnamed: 4_level_1
+lanl,nb_r2reg,0.9829,0.9834,-0.0004
+lanl,nbcL4,0.9291,0.9282,0.0009
+lanl,sbb_e4,0.8944,0.893,0.0014
+lanl,sbb_s34,0.8591,0.8623,-0.0031
+r4.2,nb_r2reg,0.8497,0.8483,0.0014
+r4.2,nbcL4,0.7707,0.7698,0.0009
+r4.2,sbb_e4,0.6979,0.7028,-0.0049
+r4.2,sbb_s34,0.7074,0.7179,-0.0106
+r5.2,nb_r2reg,0.8397,0.8416,-0.0018
+r5.2,nbcL4,0.7308,0.7319,-0.0011
+r5.2,sbb_e4,0.7295,0.7342,-0.0046
+r5.2,sbb_s34,0.6951,0.6995,-0.0044

@@ -1,0 +1,25 @@
+Unnamed: 0_level_0 release,Unnamed: 1_level_0 defense,Unnamed: 2_level_0 cohort,share_windows Unnamed: 3_level_1,TPR Unnamed: 4_level_1,FPR Unnamed: 5_level_1,contribution_exact Unnamed: 6_level_1
+r4.2,hgb_base,insider_benign,0.0411,0.0864,0.0303,0.0023
+r4.2,hgb_base,insider_positive,0.0055,0.3689,0.0077,0.002
+r4.2,hgb_base,ordinary_benign,0.9534,0.0288,0.0092,0.0188
+r4.2,hgb_r2reg,insider_benign,0.0411,0.059,0.0143,0.0018
+r4.2,hgb_r2reg,insider_positive,0.0055,0.3071,0.0219,0.0016
+r4.2,hgb_r2reg,ordinary_benign,0.9534,0.0195,0.0097,0.0093
+r4.2,nb_base,insider_benign,0.0411,0.0825,0.029,0.0022
+r4.2,nb_base,insider_positive,0.0055,0.4174,0.0118,0.0022
+r4.2,nb_base,ordinary_benign,0.9534,0.0276,0.0092,0.0175
+r4.2,nb_r2reg,insider_benign,0.0411,0.0559,0.0138,0.0017
+r4.2,nb_r2reg,insider_positive,0.0055,0.344,0.0264,0.0018
+r4.2,nb_r2reg,ordinary_benign,0.9534,0.0179,0.0097,0.0078
+r5.2,hgb_base,insider_benign,0.0343,0.108,0.0305,0.0027
+r5.2,hgb_base,insider_positive,0.005,0.3975,0.0106,0.0019
+r5.2,hgb_base,ordinary_benign,0.9607,0.0168,0.0093,0.0072
+r5.2,hgb_r2reg,insider_benign,0.0343,0.0797,0.0161,0.0022
+r5.2,hgb_r2reg,insider_positive,0.005,0.2912,0.018,0.0014
+r5.2,hgb_r2reg,ordinary_benign,0.9607,0.0118,0.0097,0.002
+r5.2,nb_base,insider_benign,0.0343,0.1136,0.0305,0.0029
+r5.2,nb_base,insider_positive,0.005,0.4436,0.0122,0.0022
+r5.2,nb_base,ordinary_benign,0.9607,0.0159,0.0093,0.0063
+r5.2,nb_r2reg,insider_benign,0.0343,0.0928,0.0202,0.0025
+r5.2,nb_r2reg,insider_positive,0.005,0.3314,0.0213,0.0016
+r5.2,nb_r2reg,ordinary_benign,0.9607,0.0112,0.0096,0.0016

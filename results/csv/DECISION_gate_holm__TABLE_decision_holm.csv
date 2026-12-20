@@ -1,0 +1,5 @@
+Unnamed: 0,family,new,corpora,mean_auc_reduction,min_corpus_reduction,stouffer_p,corpora_with_lo95_above_0,p_holm_family
+0,primary: capacity_only,sbb_e4,3,0.0352,0.0169,<1e-4,3,<1e-4
+1,primary: capacity_only,sbb_headline,3,0.0502,0.0456,<1e-4,3,<1e-4
+2,secondary: all_baselines,sbb_e4,3,0.0239,0.0182,<1e-4,3,<1e-4
+3,secondary: all_baselines,sbb_headline,3,0.0397,0.0291,<1e-4,3,<1e-4

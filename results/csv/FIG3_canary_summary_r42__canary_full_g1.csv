@@ -1,0 +1,7 @@
+Unnamed: 0,defense,kind,cells,mean_excess,mean_lo,mean_hi,passes
+0,hgb_base,L,6,0.0932,-0.037,0.2249,False
+1,hgb_base,U,2,-0.0062,-0.0178,0.0004,False
+2,hgb_r2reg,L,6,0.1557,0.019,0.2871,True
+3,hgb_r2reg,U,4,-0.0022,-0.0275,0.0238,False
+4,hgb_r2reg_cap2,U,3,-0.0482,-0.1053,-0.0042,False
+5,nb_r2reg_ecl2,U,3,-0.0263,-0.0663,0.0033,False

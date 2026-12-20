@@ -1,0 +1,118 @@
+paper,field,value,status
+Alrawili & Allafi,cert_release,"VERIFIED-ONLINE (abstract, DOI 10.51483/IJAIML.2879): 'a reduced-scale, CERT Insider Threat Dataset v6.2-inspired synthetic corpus (400 users, 60000+ behavioral items per day, with 15 CERT-consistent insider-threat scenario archetypes represented in 2.5% of users)'. NOTE: it is a v6.2-INSPIRED synthetic corpus, NOT the actual CERT r6.2 release - the Table II cell must say 'v6.2-inspired (synthetic)'.",VERIFIED-ONLINE
+Alrawili & Allafi,label_construction,PARTIAL (abstract): user-level labels via '15 CERT-consistent insider-threat scenario archetypes represented in 2.5% of users'; activity/window granularity needs the PDF.,TO VERIFY
+Alrawili & Allafi,split_type,PARTIAL (abstract): 'on a hold-out test partition with cross-validation over five random seeds'; temporal vs random split NOT stated in the abstract.,TO VERIFY
+Alrawili & Allafi,scenario_coverage,TO VERIFY,TO VERIFY
+Alrawili & Allafi,class_ratio,"VERIFIED-ONLINE (abstract): insider scenario archetypes 'represented in 2.5% of users' (user-level positives, 400 users).",VERIFIED-ONLINE
+Alrawili & Allafi,privacy_claim,VERIFIED-ONLINE (title + abstract): Federated-Learning-plus-Differential-Privacy (FL+DP) detection layer.,VERIFIED-ONLINE
+Alrawili & Allafi,audit_unit,"VERIFIED-ONLINE (abstract): pooled membership-inference attack AUC 0.486-0.505 across all privacy budgets, 'consistent with random guessing'. Aggregate unit; no employee-level audit.",VERIFIED-ONLINE
+Alrawili & Allafi,dp_used,"VERIFIED-ONLINE (abstract): 'seven privacy-budget values (epsilon = 0.5, 1, 2, 5, 10, 20, infinity)'.",VERIFIED-ONLINE
+Alrawili & Allafi,reported_metric,VERIFIED-ONLINE (abstract): MIA AUC 0.486-0.505 (all budgets); F1 0.988+/-0.027 best baseline (Autoencoder); FL+DP model 0.334+/-0.253 (eps 0.5) to 0.727+/-0.217 (eps 20); eps=5 gives 0.602+/-0.190 = 84.3% of the maximal value.,VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),cert_release,"VERIFIED-ONLINE [v25 2026-12-02] (abstract): 'The framework is evaluated on three privacy-sensitive datasets: NSL-KDD, CERT Insider Threat v6.2, and a synthetic MIMIC-III clinical dataset.' CERT used as a generic clustering dataset; 'insider' never appears in the body (prior session check).",VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),label_construction,"[v27 2026-12-02] VERIFIED-ONLINE (full text): CERT v6.2 used as ""a synthetic behavioral dataset modeling 1,000 users’ organizational activities over 18 months"", selected ""to evaluate anomaly detection performance under user-level privacy constraints""; no finer label construction stated.",VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),split_type,"[v27 2026-12-02] VERIFIED-ABSENT (full text fetched directly this session): no train/test split stated anywhere in the full text (clustering-based evaluation, not classification).",VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),scenario_coverage,[v27 2026-12-02] VERIFIED-ABSENT (full text fetched directly this session): CERT described generically; no scenario enumeration.,VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),class_ratio,[v27 2026-12-02] VERIFIED-ABSENT (full text fetched directly this session): no per-dataset class ratio reported; only generic mention of class imbalance criticism.,VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),privacy_claim,"CORRECTED-ONLINE: DP confirmed (epsilon=1.0, delta=1e-5) BUT the audit-doc claim 'FL+DP pipeline' is NOT supported - 'federated' does not appear anywhere in the full text",CORRECTED-ONLINE
+arXiv 2607.08092 (EQC-DP),audit_unit,VERIFIED-ONLINE (abstract): aggregate membership-inference attack,VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),dp_used,"VERIFIED-ONLINE (abstract): yes, DP with epsilon=1.0, delta=1e-5",VERIFIED-ONLINE
+arXiv 2607.08092 (EQC-DP),reported_metric,"VERIFIED-ONLINE [v25 2026-12-02] (abstract re-fetched): 'On the NSL-KDD benchmark, EQC achieves 79.3% clustering accuracy while reducing membership inference attack success to 38.3% under a privacy budget of epsilon = 1.0 and delta = 10^-5.' MIA number is TIED TO NSL-KDD, NOT CERT; CERT-specific results TO VERIFY in the PDF. Full title: 'Equivariant Quantum Clustering with Differential Privacy' (quantum clustering; 'federated' 0 hits in abstract); journal ref Journal of AI ML DL 1(1) 2025, related DOI 10.25163/ai.1110790.",VERIFIED-ONLINE
+PrivGITD,cert_release,"TO VERIFY [v25 2026-12-02]: abstract names NO dataset; paper verified as IEEE Internet of Things Journal 2026, DOI 10.1109/JIOT.2026.3672783; Unpaywall is_oa=False - no open copy. Use your PDF or drop the row.",TO VERIFY
+PrivGITD,label_construction,TO VERIFY,TO VERIFY
+PrivGITD,split_type,TO VERIFY,TO VERIFY
+PrivGITD,scenario_coverage,TO VERIFY,TO VERIFY
+PrivGITD,class_ratio,TO VERIFY,TO VERIFY
+PrivGITD,privacy_claim,VERIFIED-ONLINE (abstract): local differential privacy (LDP) feature encoding + label perturbation with denoising learning,VERIFIED-ONLINE
+PrivGITD,audit_unit,TO VERIFY [v25 2026-12-02]: abstract mentions no MIA (LDP feature encoding + label perturbation only); confirm absence in the PDF.,TO VERIFY
+PrivGITD,dp_used,"VERIFIED-ONLINE (abstract): yes, LDP",VERIFIED-ONLINE
+PrivGITD,reported_metric,"accuracy (abstract, no values) - values TO VERIFY",TO VERIFY
+FedITD,cert_release,"TO VERIFY [v25 2026-12-02]: abstract names no dataset; paper verified as IEEE Access 2024, DOI 10.1109/ACCESS.2024.3482988; OA location dead (403) - no open copy. Use your PDF or drop the row.",TO VERIFY
+FedITD,label_construction,TO VERIFY,TO VERIFY
+FedITD,split_type,TO VERIFY,TO VERIFY
+FedITD,scenario_coverage,TO VERIFY,TO VERIFY
+FedITD,class_ratio,TO VERIFY,TO VERIFY
+FedITD,privacy_claim,VERIFIED-ONLINE (abstract): FL 'to protect privacy ... without central data transfer',VERIFIED-ONLINE
+FedITD,audit_unit,NOT-CLAIMED: no MIA in abstract (confirm absence in PDF),NOT-CLAIMED
+FedITD,dp_used,NOT-CLAIMED: DP not mentioned in abstract (confirm absence in PDF),NOT-CLAIMED
+FedITD,reported_metric,abstract: 'outperforms other federated learning methods ... very close to the best centrally trained method' (no values) - values TO VERIFY,TO VERIFY
+FedAT,cert_release,"CORRECTED-ONLINE (full text arXiv 2409.13083, fetched 2026-12-02): CERT v4.2 + v5.2 ONLY. v4.2: '70 insiders from 1000 users over 500 days'; v5.2: '2000 users and 30 insiders from five scenarios'. NOTE: FedAT says 30 insiders for v5.2; the project answer key says 99 - record as an observed cross-paper discrepancy.",CORRECTED-ONLINE
+FedAT,label_construction,TO VERIFY (generative augmentation described; exact labels TO VERIFY),TO VERIFY
+FedAT,split_type,"VERIFIED-ABSENT [v27 2026-12-02]: full text fetched and searched — no train/test split statement anywhere; write ""not reported"".",VERIFIED-ONLINE
+FedAT,scenario_coverage,"VERIFIED-ONLINE (full text): v4.2 = three scenarios; v5.2 = five scenarios; non-IID clients = insider scenarios: 'Due to the scarcity of the data, we choose two options with the number of clients to generate the non-IID data; K={3,5}.'",VERIFIED-ONLINE
+FedAT,class_ratio,VERIFIED-ONLINE (full text): 'extreme data skewness arising from the non-IID data distribution among the clients'; minority class augmented by ACGAN-generated synthetic samples.,VERIFIED-ONLINE
+FedAT,privacy_claim,VERIFIED-ONLINE (abstract): FL (raw logs stay local); no DP,VERIFIED-ONLINE
+FedAT,audit_unit,NOT-CLAIMED (full text): no MIA experiment; only a passing remark that MIA 'becomes difficult' because synthetic data is mixed in,NOT-CLAIMED
+FedAT,dp_used,NOT-CLAIMED (abstract + full text): no DP,NOT-CLAIMED
+FedAT,reported_metric,"VERIFIED-ONLINE (full text): FedAT P 68.16%/74.21%, R 67.74%/73.68%, F 67.95%/73.94% on CERT v4.2/v5.2 (classical FL baseline: P 64.05%/51.09%, R 64.00%/51.25%, F 64.02%/51.17%).",VERIFIED-ONLINE
+LAN (Cai et al.),cert_release,"VERIFIED-ONLINE (abstract): 'We evaluate the performance of LAN on two widely used datasets, i.e., CERT r4.2 and CERT r5.2'",VERIFIED-ONLINE
+LAN (Cai et al.),label_construction,"VERIFIED-ONLINE [v25 2026-12-02] (full text, Sec IV-A-1): 'CERT r4.2 contains 1,000 employees with 32,770,222 user activities, among which 7,316 activities of 70 employees were manually injected as abnormal activities by domain experts. Similarly, CERT r5.2 contains 2,000 employees with 79,856,664 activities, and 10,306 activities of 99 employees were manually injected as abnormal activities.' Activity-level labels. NOTE: v24's phrase 'manually injected by domain experts' is a paraphrase; quote the sentence above.",VERIFIED-ONLINE
+LAN (Cai et al.),split_type,"VERIFIED-ONLINE [v25 2026-12-02] (full text arXiv 2403.09209v2, Sec IV-A-2): 'we use the user activity data in 2010 for training and validation, and use the data from January 2011 to June 2011 for evaluating all methods.' Temporal split; NO employee hold-out ('held out'/'exclude' 0 hits in full text; Table I populations sum to the full employee counts). v24's fill-in CONFIRMED. DOI 10.1109/TIFS.2024.3488527.",VERIFIED-ONLINE
+LAN (Cai et al.),scenario_coverage,"[v27 2026-12-02] VERIFIED-ABSENT (full text fetched directly this session): no CERT scenario discussion anywhere in the full text (only generic uses of the word ""scenarios"" for real-time vs post-hoc ITD).",VERIFIED-ONLINE
+LAN (Cai et al.),class_ratio,"VERIFIED-ONLINE [v25 2026-12-02] (full text, Table I): Normal 930 / Abnormal 70 employees, IR 13 (r4.2); 1,901 / 99, IR 19 (r5.2); abnormal activities 7,316 / 10,306, IR 4,478 / 7,748; after preprocessing IR 1,048 / 2,645. v24's fill-in CONFIRMED.",VERIFIED-ONLINE
+LAN (Cai et al.),privacy_claim,NOT-CLAIMED (full text): no privacy/DP discussion anywhere in the arXiv HTML (only match = footer privacy-policy link),NOT-CLAIMED
+LAN (Cai et al.),audit_unit,NOT-CLAIMED: no MIA,NOT-CLAIMED
+LAN (Cai et al.),dp_used,NOT-CLAIMED: no DP,NOT-CLAIMED
+LAN (Cai et al.),reported_metric,VERIFIED-ONLINE [v25 2026-12-02]: arXiv v2 abstract + Sec IV-B: 'LAN surpasses the baselines by at least 9.92% and 6.35% in AUC on CERT r4.2 and r5.2'. IEEE published abstract (via OpenAlex/S2): 8.43% and 6.35%. VERSION DISCREPANCY - cite the published TIFS page (8.43%) for the final number.,VERIFIED-ONLINE
+GMFITD (Li et al.),cert_release,"TO VERIFY [v25 2026-12-02]: abstract names no dataset; paper verified as IEEE TIFS 2024, DOI 10.1109/TIFS.2024.3430106 (Li, Xi-Ming et al.); no open copy. Use your PDF or drop the row.",TO VERIFY
+GMFITD (Li et al.),label_construction,TO VERIFY,TO VERIFY
+GMFITD (Li et al.),split_type,VERIFIED-ONLINE (abstract): episodic meta-learning (MAML) few-shot episodes,VERIFIED-ONLINE
+GMFITD (Li et al.),scenario_coverage,TO VERIFY,TO VERIFY
+GMFITD (Li et al.),class_ratio,VERIFIED-ONLINE (abstract): few-shot setting ('leading to a few-shot learning situation'),VERIFIED-ONLINE
+GMFITD (Li et al.),privacy_claim,NOT-CLAIMED (abstract): none,NOT-CLAIMED
+GMFITD (Li et al.),audit_unit,NOT-CLAIMED: no MIA in abstract,NOT-CLAIMED
+GMFITD (Li et al.),dp_used,NOT-CLAIMED: no DP in abstract,NOT-CLAIMED
+GMFITD (Li et al.),reported_metric,few-shot accuracy; audit-doc numbers 97.78-98.98% TO VERIFY against your PDF,TO VERIFY
+DD-GCN (Li et al.),cert_release,"TO VERIFY [v25 2026-12-02]: abstract says only 'two real-world datasets', names none; paper verified as IEEE TIFS 2023, DOI 10.1109/TIFS.2023.3245413, full title 'A High Accuracy and Adaptive Anomaly Detection Model With Dual-Domain Graph Convolutional Network for Insider Threat Detection'; no open copy. Use your PDF or drop the row.",TO VERIFY
+DD-GCN (Li et al.),label_construction,TO VERIFY,TO VERIFY
+DD-GCN (Li et al.),split_type,TO VERIFY,TO VERIFY
+DD-GCN (Li et al.),scenario_coverage,TO VERIFY,TO VERIFY
+DD-GCN (Li et al.),class_ratio,TO VERIFY,TO VERIFY
+DD-GCN (Li et al.),privacy_claim,NOT-CLAIMED (abstract): none,NOT-CLAIMED
+DD-GCN (Li et al.),audit_unit,NOT-CLAIMED: no MIA in abstract,NOT-CLAIMED
+DD-GCN (Li et al.),dp_used,NOT-CLAIMED: no DP in abstract,NOT-CLAIMED
+DD-GCN (Li et al.),reported_metric,"accuracy (abstract, no values) - values TO VERIFY",TO VERIFY
+ISFL-AE (Kim & Kim),cert_release,"VERIFIED-ONLINE [v25 2026-12-02] (abstract via S2, DOI 10.1109/TIFS.2026.3659000): 'We evaluated ISFL-AE using the CERT r4.2 and r6.2 datasets.' Full text closed (Unpaywall is_oa=False).",VERIFIED-ONLINE
+ISFL-AE (Kim & Kim),label_construction,USER-PDF: your matrix notes session-level features (121/242 dims) - pin page in your PDF,USER-PDF
+ISFL-AE (Kim & Kim),split_type,TO VERIFY,TO VERIFY
+ISFL-AE (Kim & Kim),scenario_coverage,TO VERIFY,TO VERIFY
+ISFL-AE (Kim & Kim),class_ratio,TO VERIFY,TO VERIFY
+ISFL-AE (Kim & Kim),privacy_claim,NOT-CLAIMED (abstract): none,NOT-CLAIMED
+ISFL-AE (Kim & Kim),audit_unit,NOT-CLAIMED: no MIA in abstract,NOT-CLAIMED
+ISFL-AE (Kim & Kim),dp_used,NOT-CLAIMED: no DP in abstract,NOT-CLAIMED
+ISFL-AE (Kim & Kim),reported_metric,VERIFIED-ONLINE (abstract): 'ISFL-AE delivered markedly higher detection accuracy ... outperformed other machine learning models in detection accuracy and processing speed' (qualitative; numeric values TO VERIFY in PDF).,VERIFIED-ONLINE
+DMFI (Kong et al.),cert_release,"VERIFIED-ONLINE [v25 2026-12-02] (full text arXiv 2508.05694v2, Sec IV-A-1): 'The r4.2 dataset comprises over 32 million activity records from 1,000 users between January 2010 and May 2011, including 7,323 labeled anomalies. The r5.2 dataset contains nearly 80 million records from 2,000 users over a similar period, with 10,328 labeled anomalies.' NOTE: 7,323 / 10,328 and 'May 2011' differ from LAN's 7,316 / 10,306 and 'June 2011' - SECOND observed cross-paper discrepancy. Venue: ICDM 2025, DOI 10.1109/icdm65498.2025.00046.",VERIFIED-ONLINE
+DMFI (Kong et al.),label_construction,"VERIFIED-ONLINE [v25 2026-12-02] (full text): session-level binary labels: 'y in {0,1} denotes the ground-truth label for each session'.",VERIFIED-ONLINE
+DMFI (Kong et al.),split_type,"VERIFIED-ONLINE [v25 2026-12-02] (full text): 'The dataset is partitioned into 70% training and 30% testing, with no user overlap to avoid data leakage.' IMPORTANT: DMFI claims a USER hold-out - unlike LAN's temporal split without employee hold-out. v24's claim (b) ('random/temporal split without employee hold-out') must exclude DMFI.",VERIFIED-ONLINE
+DMFI (Kong et al.),scenario_coverage,[v27 2026-12-02] VERIFIED-ABSENT (full text fetched directly this session): no CERT scenario discussion in the full text.,VERIFIED-ONLINE
+DMFI (Kong et al.),class_ratio,"VERIFIED-ONLINE [v25 2026-12-02] (full text): artificial via undersampling: 'limiting the number of benign sessions to 20,000 during training. We maintain a consistent session-level benign-to-anomalous ratio of approximately 8:2'.",VERIFIED-ONLINE
+DMFI (Kong et al.),privacy_claim,NOT-CLAIMED (abstract): none,NOT-CLAIMED
+DMFI (Kong et al.),audit_unit,"NOT-CLAIMED [v27 2026-12-02] (full text, direct fetch): the word ""membership"" appears 0 times in the full text — no MIA experiment. Receipt upgraded from abstract-level to full-text-level.",NOT-CLAIMED
+DMFI (Kong et al.),dp_used,NOT-CLAIMED: no DP in abstract,NOT-CLAIMED
+DMFI (Kong et al.),reported_metric,"VERIFIED-ONLINE [v25 2026-12-02] (full text, Table I): DMFI-B (Ours) Prec 0.953 / DR 0.929 / FPR 0.009 / Acc 0.981 (r4.2); 0.945 / 0.938 / 0.011 / 0.981 (r5.2).",VERIFIED-ONLINE
+MV-Gate (Kong et al.),cert_release,"VERIFIED-ONLINE [v25 2026-12-02] (abstract via S2, DOI 10.1109/cscwd68734.2026.11581710, CSCWD 2026): 'Experiments on CERT r4.2, CERT r5.2, and ADFA-LD show that MV-Gate consistently outperforms classical, deep-learning, and domain-specific baselines.' ADFA-LD contradicts the 'CERT-only' audit note.",VERIFIED-ONLINE
+MV-Gate (Kong et al.),label_construction,TO VERIFY,TO VERIFY
+MV-Gate (Kong et al.),split_type,UNVERIFIED: audit-doc hints '80/20 split' and 'scenario 2 only' have 0 hits in the full-text HTML - treat hints as unsupported,TO VERIFY
+MV-Gate (Kong et al.),scenario_coverage,UNVERIFIED (same as split_type),TO VERIFY
+MV-Gate (Kong et al.),class_ratio,TO VERIFY,TO VERIFY
+MV-Gate (Kong et al.),privacy_claim,NOT-CLAIMED (abstract): none,NOT-CLAIMED
+MV-Gate (Kong et al.),audit_unit,NOT-CLAIMED: no MIA in abstract,NOT-CLAIMED
+MV-Gate (Kong et al.),dp_used,NOT-CLAIMED: no DP in abstract,NOT-CLAIMED
+MV-Gate (Kong et al.),reported_metric,"abstract: gains over classical/DL baselines, no numbers - values TO VERIFY",TO VERIFY
+Le et al. (TNSM 2020),cert_release,"USER-PDF [v25 2026-12-02]: CORRECT citation confirmed via Crossref: Le, Zincir-Heywood, Heywood, 'Analyzing Data Granularity Levels for Insider Threat Detection Using Machine Learning', IEEE TNSM 17(1):30-44, 2020, DOI 10.1109/TNSM.2020.2967721. WARNING: the old matrix DOI 10.1109/TNSM.2019.2954507 is DEAD (HTTP 404). CERT r5.1 / r6.2 not named in abstract - pin the page in your PDF.",USER-PDF
+Le et al. (TNSM 2020),label_construction,USER-PDF: granularity levels (session/day/week) - pin page,USER-PDF
+Le et al. (TNSM 2020),split_type,USER-PDF: scaffold hint 'temporal unseen-user'; matrix says 'strict non-stationary constraints' - pin page,USER-PDF
+Le et al. (TNSM 2020),scenario_coverage,USER-PDF: matrix says Scenario 1 (exfiltration) and Scenario 3 (IT sabotage) near-100% UDR with session data - pin page,USER-PDF
+Le et al. (TNSM 2020),class_ratio,TO VERIFY,TO VERIFY
+Le et al. (TNSM 2020),privacy_claim,NOT-CLAIMED (abstract): none,NOT-CLAIMED
+Le et al. (TNSM 2020),audit_unit,NOT-CLAIMED: no MIA,NOT-CLAIMED
+Le et al. (TNSM 2020),dp_used,NOT-CLAIMED: no DP,NOT-CLAIMED
+Le et al. (TNSM 2020),reported_metric,"VERIFIED-ONLINE [v25 2026-12-02] (abstract via S2, DOI 10.1109/TNSM.2020.2967721): 'up to 85% of malicious insiders are detected at only 0.78% false positive rate. The system is also able to quickly detect the malicious behaviours, as low as 14 minutes after the first malicious action.'",VERIFIED-ONLINE
+CRD (Bowie et al.),cert_release,"VERIFIED-ONLINE (MDPI Computers 15(10):701, Sec 4.1, fetched 2026-12-02): 'Release 6.2 was transformed in this study into 559,516 user-day observations representing 4000 users.' And: 'CERT r6.2 contains five synthetic malicious-insider instances corresponding to five scripted threat scenarios.'",VERIFIED-ONLINE
+CRD (Bowie et al.),label_construction,"VERIFIED-ONLINE (Sec 4.1): 140 risk-window positive user-days, 'corresponding to a prevalence of approximately 0.025%'; labels are user-day observations inside insider-risk windows.",VERIFIED-ONLINE
+CRD (Bowie et al.),split_type,"VERIFIED-ONLINE (Sec 4.7): three complete-user folds ('Users, rather than individual user-days, were assigned to folds') + 'a forward temporal holdout was used to assess prospective performance'.",VERIFIED-ONLINE
+CRD (Bowie et al.),scenario_coverage,VERIFIED-ONLINE (abstract): Scenario 4 accounts for 135 of 140 positive user-days (96.4%),VERIFIED-ONLINE
+CRD (Bowie et al.),class_ratio,"VERIFIED-ONLINE (Sec 4.1): 'The resulting evaluation set contained 140 risk-window positive user-days, corresponding to a prevalence of approximately 0.025%.'",VERIFIED-ONLINE
+CRD (Bowie et al.),privacy_claim,NOT-CLAIMED (abstract): none,NOT-CLAIMED
+CRD (Bowie et al.),audit_unit,VERIFIED-ONLINE (Sec 4.1 + 4.7): user-day observation unit; complete-user grouped validation.,VERIFIED-ONLINE
+CRD (Bowie et al.),dp_used,NOT-CLAIMED (abstract): no DP,NOT-CLAIMED
+CRD (Bowie et al.),reported_metric,"VERIFIED-ONLINE (Sec 4.8 + 5.1): best score AUROC 0.755 (95% bootstrap CI 0.725-0.788), AP 0.000801, Precision@100 = 0.01; complete-user grouped AUROC 0.434; forward temporal holdout AUROC 0.678.",VERIFIED-ONLINE

@@ -1,0 +1,5 @@
+Unnamed: 0,defense,n_cells,emp_AUC_k1,emp_AUC_k20,emp_slope_per_doubling,win_AUC_k1,win_AUC_k20,win_slope_per_doubling,aggregation_gain_k20
+0,hgb_r2reg,15,0.5337,0.8768,0.0859,0.5894,0.8451,0.0689,0.0317
+1,nb_r2reg,15,0.5418,0.8665,0.0847,0.5827,0.8372,0.0696,0.0293
+2,sbb_e4,15,0.5318,0.7788,0.0576,0.5687,0.7873,0.0559,-0.0085
+3,sbb_s34,15,0.5157,0.7631,0.0599,0.5525,0.7575,0.0548,0.0056
